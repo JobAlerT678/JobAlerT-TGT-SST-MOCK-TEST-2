@@ -1,0 +1,3990 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>UP TGT 2026 Social Science Mock Test-3 (180Q Mixed) - JobAlerT</title>
+<style>
+  :root {
+    --primary: #1e3a8a;
+    --primary-light: #3b82f6;
+    --accent: #f59e0b;
+    --success: #16a34a;
+    --danger: #dc2626;
+    --bg: #f8fafc;
+    --card: #ffffff;
+    --text: #1e293b;
+    --border: #e2e8f0;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; }
+  body { background-color: var(--bg); color: var(--text); line-height: 1.65; }
+
+  #jobalert-mock-wrapper {
+    max-width: 1120px;
+    margin: 15px auto;
+    background: var(--card);
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    overflow: hidden;
+    border: 1px solid var(--border);
+    position: relative;
+  }
+
+  .ja-header {
+    background: linear-gradient(135deg, var(--primary), #1d4ed8);
+    color: white;
+    padding: 18px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  .ja-brand h1 { font-size: 1.35rem; font-weight: 700; margin: 0; color: #fff; }
+  .ja-brand p { font-size: 0.85rem; opacity: 0.92; margin: 2px 0 0; }
+  .ja-badge {
+    background: var(--accent);
+    color: #000;
+    padding: 3px 10px;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    display: inline-block;
+    margin-bottom: 4px;
+  }
+
+  .ja-timer-box {
+    background: rgba(255,255,255,0.15);
+    padding: 8px 16px;
+    border-radius: 8px;
+    text-align: center;
+    border: 1px solid rgba(255,255,255,0.3);
+  }
+  .ja-timer-label { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.5px; }
+  .ja-timer-val { font-size: 1.3rem; font-weight: 800; font-family: monospace; color: #fde047; }
+
+  .ja-sec-tabs {
+    display: flex;
+    gap: 8px;
+    padding: 10px 20px;
+    background: #eff6ff;
+    border-bottom: 1px solid var(--border);
+    overflow-x: auto;
+  }
+  .ja-sec-btn {
+    padding: 6px 14px;
+    border-radius: 20px;
+    border: 1px solid #bfdbfe;
+    background: #fff;
+    color: var(--primary);
+    font-size: 0.82rem;
+    font-weight: 600;
+    cursor: pointer;
+    white-space: nowrap;
+  }
+  .ja-sec-btn.active { background: var(--primary); color: #fff; border-color: var(--primary); }
+
+  #ja-start-screen { padding: 32px 24px; text-align: center; }
+  .ja-rules-box {
+    max-width: 720px;
+    margin: 20px auto;
+    text-align: left;
+    background: #f1f5f9;
+    padding: 20px;
+    border-radius: 10px;
+    border-left: 4px solid var(--primary);
+  }
+  .ja-rules-box h3 { margin-bottom: 10px; color: var(--primary); font-size: 1.1rem; }
+  .ja-rules-box ul { padding-left: 20px; font-size: 0.95rem; }
+  .ja-rules-box li { margin-bottom: 8px; }
+
+  .ja-input-group { margin: 20px auto; max-width: 400px; }
+  .ja-input-group input {
+    width: 100%;
+    padding: 12px 15px;
+    border: 2px solid var(--border);
+    border-radius: 8px;
+    font-size: 1rem;
+    outline: none;
+  }
+  .ja-input-group input:focus { border-color: var(--primary-light); }
+
+  .ja-btn {
+    padding: 11px 22px;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 0.95rem;
+    transition: all 0.2s;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .ja-btn-primary { background: var(--primary); color: white; }
+  .ja-btn-primary:hover { background: #1e40af; }
+  .ja-btn-success { background: var(--success); color: white; }
+  .ja-btn-success:hover { background: #15803d; }
+  .ja-btn-outline { background: white; border: 1.5px solid var(--border); color: var(--text); }
+  .ja-btn-outline:hover { background: #f1f5f9; }
+  .ja-btn-danger { background: var(--danger); color: white; }
+
+  #ja-quiz-screen { display: none; }
+  .ja-main-grid {
+    display: grid;
+    grid-template-columns: 1fr 310px;
+    min-height: 540px;
+  }
+  @media (max-width: 850px) {
+    .ja-main-grid { grid-template-columns: 1fr; }
+    .ja-sidebar { border-top: 2px solid var(--border); border-left: none !important; }
+  }
+
+  .ja-q-area { padding: 24px; display: flex; flex-direction: column; justify-content: space-between; }
+  .ja-q-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--border);
+    margin-bottom: 18px;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .ja-sub-tag {
+    background: #dbeafe;
+    color: var(--primary);
+    padding: 4px 12px;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 0.85rem;
+  }
+  .ja-type-tag {
+    background: #fef3c7;
+    color: #92400e;
+    padding: 4px 10px;
+    border-radius: 6px;
+    font-weight: 700;
+    font-size: 0.78rem;
+  }
+  .ja-marks-tag { font-size: 0.85rem; color: #64748b; font-weight: 600; }
+
+  .ja-q-text { font-size: 1.06rem; font-weight: 600; margin-bottom: 16px; color: #0f172a; }
+  .ja-q-en { display: block; font-size: 0.94rem; color: #475569; font-weight: 500; margin-top: 6px; }
+
+  .ja-match-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 12px 0 18px;
+    font-size: 0.95rem;
+    background: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    overflow: hidden;
+  }
+  .ja-match-table th {
+    background: #eff6ff;
+    color: var(--primary);
+    font-weight: 700;
+    text-align: left;
+    padding: 10px 14px;
+    border-bottom: 1.5px solid #cbd5e1;
+    width: 50%;
+  }
+  .ja-match-table td {
+    padding: 9px 14px;
+    border-bottom: 1px solid #e2e8f0;
+    vertical-align: top;
+  }
+  .ja-match-table tr:last-child td { border-bottom: none; }
+  .ja-match-table tr:nth-child(even) td { background: #f8fafc; }
+
+  .ja-options { display: flex; flex-direction: column; gap: 11px; margin-bottom: 24px; }
+  .ja-opt {
+    padding: 13px 16px;
+    border: 1.5px solid var(--border);
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.15s;
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    background: #fff;
+  }
+  .ja-opt:hover { border-color: var(--primary-light); background: #f8fafc; }
+  .ja-opt.selected { border-color: var(--primary); background: #eff6ff; font-weight: 600; }
+  .ja-opt-circle {
+    width: 26px; height: 26px;
+    border-radius: 50%;
+    border: 1.5px solid #94a3b8;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 0.85rem; font-weight: 700; flex-shrink: 0;
+  }
+  .ja-opt.selected .ja-opt-circle { background: var(--primary); color: white; border-color: var(--primary); }
+
+  .ja-controls {
+    display: flex;
+    justify-content: space-between;
+    padding-top: 16px;
+    border-top: 1px solid var(--border);
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .ja-sidebar {
+    background: #f8fafc;
+    border-left: 1px solid var(--border);
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  .ja-legend {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    font-size: 0.78rem;
+    margin-bottom: 14px;
+    background: white;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+  }
+  .ja-leg-item { display: flex; align-items: center; gap: 6px; }
+  .ja-dot { width: 14px; height: 14px; border-radius: 4px; display: inline-block; }
+
+  .ja-palette-grid {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 6px;
+    max-height: 320px;
+    overflow-y: auto;
+    padding-right: 4px;
+  }
+  .ja-p-btn {
+    padding: 6px 0;
+    border: 1px solid #cbd5e1;
+    border-radius: 5px;
+    background: white;
+    font-weight: 600;
+    font-size: 0.8rem;
+    cursor: pointer;
+    text-align: center;
+  }
+  .ja-p-btn.current { outline: 2px solid var(--primary); }
+  .ja-p-btn.answered { background: var(--success); color: white; border-color: var(--success); }
+  .ja-p-btn.marked { background: #9333ea; color: white; border-color: #9333ea; }
+  .ja-p-btn.visited { background: #fee2e2; color: var(--danger); border-color: #fca5a5; }
+
+  #ja-result-screen { display: none; padding: 28px 24px; position: relative; }
+  .ja-watermark {
+    position: fixed;
+    top: 50%; left: 50%;
+    transform: translate(-50%, -50%) rotate(-30deg);
+    font-size: 4rem;
+    font-weight: 900;
+    color: rgba(30, 58, 138, 0.05);
+    pointer-events: none;
+    z-index: 0;
+    white-space: nowrap;
+  }
+  .ja-score-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 14px;
+    margin: 20px 0;
+  }
+  .ja-sc-card {
+    background: #f8fafc;
+    border: 1px solid var(--border);
+    padding: 16px;
+    border-radius: 10px;
+    text-align: center;
+  }
+  .ja-sc-card h4 { font-size: 0.82rem; color: #64748b; text-transform: uppercase; }
+  .ja-sc-card .val { font-size: 1.6rem; font-weight: 800; margin-top: 4px; color: var(--primary); }
+
+  .ja-review-item {
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 18px;
+    margin-bottom: 16px;
+    background: #fff;
+    position: relative;
+    z-index: 1;
+  }
+  .ja-exp-box {
+    margin-top: 12px;
+    padding: 12px 15px;
+    background: #f0fdf4;
+    border-left: 4px solid var(--success);
+    border-radius: 6px;
+    font-size: 0.92rem;
+  }
+
+  @media print {
+    body * { visibility: hidden; }
+    #ja-result-screen, #ja-result-screen * { visibility: visible; }
+    #ja-result-screen { position: absolute; left: 0; top: 0; width: 100%; }
+    .no-print { display: none !important; }
+  }
+</style>
+</head>
+<body>
+
+<div id="jobalert-mock-wrapper">
+  <div class="ja-header">
+    <div class="ja-brand">
+      <span class="ja-badge">JobAlerT Official • Mock Test 3 (Mixed)</span>
+      <h1>UP TGT 2026: Social Science Mock Test - 3 (180 Questions)</h1>
+      <p>Each Section (45Q Mixed): 22 One-Liner + 14 Statement-Based (4 & 5 Statements) + 9 Side-by-Side Match</p>
+    </div>
+    <div class="ja-timer-box" id="ja-timer-container" style="display:none;">
+      <div class="ja-timer-label">Time Remaining</div>
+      <div class="ja-timer-val" id="ja-timer">90:00</div>
+    </div>
+  </div>
+
+  <!-- 1. Start Screen -->
+  <div id="ja-start-screen">
+    <h2>परीक्षा निर्देश / Exam Instructions</h2>
+    <div class="ja-rules-box">
+      <h3>UP TGT 2026 मिश्रित प्रश्न पैटर्न एवं नियम:</h3>
+      <ul>
+        <li><strong>कुल प्रश्न (Total Questions):</strong> 180 बहुविकल्पीय प्रश्न — इतिहास (45), भूगोल (45), नागरिक शास्त्र (45), अर्थशास्त्र (45)।</li>
+        <li><strong>प्रत्येक विषय का मिश्रित प्रारूप:</strong> हर सेक्शन में <strong>22 One-Liner + 14 Statement-Based (4 एवं 5 कथन वाले मिश्रित प्रश्न) + 9 Match the Following (आमने-सामने सूची तालिका)</strong> प्रश्न <strong>मिश्रित क्रम</strong> में दिए गए हैं।</li>
+        <li><strong>अंकन प्रणाली:</strong> प्रत्येक सही उत्तर पर <strong>+3 अंक</strong> और प्रत्येक गलत उत्तर पर <strong>-1 अंक</strong>। अधिकतम अंक: 540।</li>
+        <li><strong>समय अवधि:</strong> 90 मिनट। परिणाम के बाद विस्तृत व्याख्या और <strong>Print / Save Result PDF</strong> उपलब्ध होगा।</li>
+      </ul>
+    </div>
+    <div class="ja-input-group">
+      <input type="text" id="ja-candidate-name" placeholder="अपना नाम दर्ज करें / Enter Your Name" required>
+    </div>
+    <button class="ja-btn ja-btn-primary" onclick="startTest()">Start 180 Questions Mixed Mock Test ▶</button>
+  </div>
+
+  <!-- 2. Quiz Screen -->
+  <div id="ja-quiz-screen">
+    <div class="ja-sec-tabs">
+      <button class="ja-sec-btn active" id="tab-0" onclick="jumpSection(0)">1. History (Q1–45)</button>
+      <button class="ja-sec-btn" id="tab-1" onclick="jumpSection(45)">2. Geography (Q46–90)</button>
+      <button class="ja-sec-btn" id="tab-2" onclick="jumpSection(90)">3. Civics (Q91–135)</button>
+      <button class="ja-sec-btn" id="tab-3" onclick="jumpSection(135)">4. Economics (Q136–180)</button>
+    </div>
+
+    <div class="ja-main-grid">
+      <div class="ja-q-area">
+        <div>
+          <div class="ja-q-meta">
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+              <span class="ja-sub-tag" id="ja-q-subject">History / इतिहास</span>
+              <span class="ja-type-tag" id="ja-q-type">One-Liner</span>
+            </div>
+            <span class="ja-marks-tag">Marks: +3 | Negative: -1</span>
+          </div>
+          <div id="ja-q-number" style="font-size:0.85rem; color:#64748b; margin-bottom:8px; font-weight:700;">Question 1 of 180</div>
+          <div class="ja-q-text" id="ja-q-text"></div>
+          <div id="ja-match-table-box"></div>
+          <div class="ja-options" id="ja-options-box"></div>
+        </div>
+
+        <div class="ja-controls">
+          <div style="display:flex; gap:8px; flex-wrap:wrap;">
+            <button class="ja-btn ja-btn-outline" onclick="prevQuestion()">◀ Previous</button>
+            <button class="ja-btn ja-btn-outline" onclick="clearResponse()">Clear Response</button>
+            <button class="ja-btn ja-btn-outline" style="border-color:#9333ea; color:#9333ea;" onclick="markForReview()">Mark for Review</button>
+          </div>
+          <button class="ja-btn ja-btn-primary" onclick="nextQuestion()">Save & Next ▶</button>
+        </div>
+      </div>
+
+      <div class="ja-sidebar">
+        <div>
+          <h4 style="margin-bottom:10px; font-size:0.95rem;">Question Palette (1–180)</h4>
+          <div class="ja-legend">
+            <div class="ja-leg-item"><span class="ja-dot" style="background:#16a34a;"></span> Answered</div>
+            <div class="ja-leg-item"><span class="ja-dot" style="background:#fee2e2; border:1px solid #fca5a5;"></span> Not Answered</div>
+            <div class="ja-leg-item"><span class="ja-dot" style="background:#9333ea;"></span> Marked</div>
+            <div class="ja-leg-item"><span class="ja-dot" style="background:#fff; border:1px solid #cbd5e1;"></span> Not Visited</div>
+          </div>
+          <div class="ja-palette-grid" id="ja-palette"></div>
+        </div>
+        <button class="ja-btn ja-btn-danger" style="width:100%; justify-content:center; margin-top:16px;" onclick="confirmSubmit()">Submit Test / परीक्षा समाप्त करें</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 3. Result Screen -->
+  <div id="ja-result-screen">
+    <div class="ja-watermark">JobAlerT Official</div>
+    <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px;">
+      <div>
+        <h2 style="color:var(--primary);">UP TGT 2026 Mixed Mock Scorecard (180 Questions)</h2>
+        <p id="ja-res-candidate" style="font-weight:600; color:#475569;"></p>
+      </div>
+      <button class="ja-btn ja-btn-success no-print" onclick="window.print()">🖨️ Print / Save Result PDF</button>
+    </div>
+
+    <div class="ja-score-cards">
+      <div class="ja-sc-card"><h4>Total Score</h4><div class="val" id="res-score">0</div></div>
+      <div class="ja-sc-card"><h4>Correct (+3)</h4><div class="val" style="color:var(--success);" id="res-correct">0</div></div>
+      <div class="ja-sc-card"><h4>Incorrect (-1)</h4><div class="val" style="color:var(--danger);" id="res-wrong">0</div></div>
+      <div class="ja-sc-card"><h4>Unattempted</h4><div class="val" style="color:#64748b;" id="res-unattempted">0</div></div>
+      <div class="ja-sc-card"><h4>Accuracy</h4><div class="val" id="res-accuracy">0%</div></div>
+    </div>
+
+    <div class="no-print" style="margin: 16px 0; display:flex; gap:8px; flex-wrap:wrap;">
+      <button class="ja-btn ja-btn-outline" onclick="filterSolutions('all')">All (180)</button>
+      <button class="ja-btn ja-btn-outline" onclick="filterSolutions('wrong')">Incorrect Only</button>
+      <button class="ja-btn ja-btn-outline" onclick="filterSolutions('correct')">Correct Only</button>
+    </div>
+
+    <h3 style="margin:18px 0 14px; border-bottom:2px solid var(--border); padding-bottom:8px;">Detailed Solutions & Explanations</h3>
+    <div id="ja-solutions-list"></div>
+  </div>
+</div>
+
+<script>
+const questions = [
+  {
+    "subject": "History / इतिहास",
+    "type": "One-Liner",
+    "q_hi": "मुगल काल में 'मदद-ए-माश' भूमि अनुदान किसे दिया जाता था?",
+    "q_en": "To whom were 'Madad-i-Maash' land grants given during the Mughal period?",
+    "match_table": null,
+    "options": [
+      "विद्वानों, धार्मिक व्यक्तियों व संतों को",
+      "मनसबदारों को वेतन के बदले",
+      "विदेशी राजदूतों को",
+      "नौसेना अधिकारियों को"
+    ],
+    "ans": 0,
+    "exp": "मदद-ए-माश (सुयूर्घल) कर-मुक्त भूमि अनुदान था जो विद्वानों, काजियों और संतों को आजीविका हेतु दिया जाता था।"
+  },
+  {
+    "subject": "History / इतिहास",
+    "type": "One-Liner",
+    "q_hi": "1939 में कांग्रेस अध्यक्ष पद से त्यागपत्र देने के बाद सुभाष चंद्र बोस ने किस संगठन की स्थापना की?",
+    "q_en": "Which organization did Subhas Chandra Bose found after resigning from INC presidentship in 1939?",
+    "match_table": null,
+    "options": [
+      "फॉरवर्ड ब्लॉक / Forward Bloc",
+      "स्वराज पार्टी / Swaraj Party",
+      "कांग्रेस सोशलिस्ट पार्टी / CSP",
+      "आजाद हिंद फौज / INA"
+    ],
+    "ans": 0,
+    "exp": "मई 1939 में सुभाष चंद्र बोस ने कांग्रेस के भीतर 'फॉरवर्ड ब्लॉक' का गठन किया।"
+  },
+  {
+    "subject": "History / इतिहास",
+    "type": "One-Liner",
+    "q_hi": "शेरशाह सूरी ने चांदी का जो मानक सिक्का चलाया था, उसे क्या नाम दिया गया?",
+    "q_en": "What was the standard silver coin introduced by Sher Shah Suri called?",
+    "match_table": null,
+    "options": [
+      "रुपया / Rupiya",
+      "दाम / Dam",
+      "मुहर / Mohur",
+      "टंका / Tanka"
+    ],
+    "ans": 0,
+    "exp": "शेरशाह सूरी ने 178 ग्रेन शुद्ध चांदी का 'रुपया' और तांबे का 'दाम' प्रचलित किया।"
+  },
+  {
+    "subject": "History / इतिहास",
+    "type": "Statement-Based",
+    "q_hi": "मुगल स्थापत्य कला के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:<br>1. हुमायूँ के मकबरे (दिल्ली) में चारबाग शैली और दोहरे गुंबद का प्रारंभिक उत्कृष्ट प्रयोग दिखता है।<br>2. अकबर ने फतेहपुर सीकरी में बुलंद दरवाजा, पंचमहल और जोधाबाई महल का निर्माण कराया।<br>3. एतमादुद्दौला के मकबरे (आगरा) में बड़े पैमाने पर 'पिएत्रा ड्यूरा' तकनीक का प्रयोग हुआ।<br>4. शाहजहाँ के काल को मुगल स्थापत्य कला का चरमोत्कर्ष माना जाता है।<br>उपर्युक्त में से कौन-से कथन सही हैं?",
+    "q_en": "Consider Mughal architecture:<br>1. Humayun's Tomb in Delhi shows early mastery of Charbagh layout and double dome.<br>2. Akbar built Buland Darwaza, Panch Mahal and Jodha Bai Palace at Fatehpur Sikri.<br>3. Tomb of Itimad-ud-Daulah introduced large-scale Pietra Dura inlay work.<br>4. Shah Jahan's reign is regarded as the zenith of Mughal architecture.<br>Which of the statements given above are correct?",
+    "match_table": null,
+    "options": [
+      "केवल 1, 2 और 3 / Only 1, 2 and 3",
+      "केवल 1 और 4 / Only 1 and 4",
+      "केवल 2, 3 और 4 / Only 2, 3 and 4",
+      "1, 2, 3 और 4 सभी / All 1, 2, 3 and 4"
+    ],
+    "ans": 3,
+    "exp": "सभी चारों कथन सही हैं।"
+  },
+  {
+    "subject": "History / इतिहास",
+    "type": "Statement-Based",
+    "q_hi": "बौद्ध संगीतियों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:<br>1. प्रथम बौद्ध संगीति राजगृह में अजातशत्रु व महाकस्सप की अध्यक्षता में हुई।<br>2. द्वितीय बौद्ध संगीति वैशाली में कालाशोक के समय आयोजित हुई।<br>3. तृतीय बौद्ध संगीति पाटलिपुत्र में अशोक व मोग्गलिपुत्त तिस्स की अध्यक्षता में हुई।<br>4. चतुर्थ बौद्ध संगीति कुंडलवन में कनिष्क के काल में हुई जिसमें हीनयान व महायान विभाजन स्पष्ट हुआ।<br>5. तृतीय बौद्ध संगीति में 'अभिधम्म पिटक' का संकलन पूरा हुआ।<br>उपर्युक्त में से कौन-से कथन सही हैं?",
+    "q_en": "Consider Buddhist Councils:<br>1. First Council was held at Rajagriha under Ajatashatru and Mahakassapa.<br>2. Second Council took place at Vaishali during Kalashoka's reign.<br>3. Third Council was held at Pataliputra under Ashoka and Moggaliputta Tissa.<br>4. Fourth Council at Kundalavana under Kanishka saw the Hinayana-Mahayana split.<br>5. Compilation of 'Abhidhamma Pitaka' was completed at the Third Council.<br>Which of the statements given above are correct?",
+    "match_table": null,
+    "options": [
+      "केवल 1, 2 और 3 / Only 1, 2 and 3",
+      "केवल 1, 3, 4 और 5 / Only 1, 3, 4 and 5",
+      "केवल 2, 4 और 5 / Only 2, 4 and 5",
+      "1, 2, 3, 4 और 5 सभी / All 1, 2, 3, 4 and 5"
+    ],
+    "ans": 3,
+    "exp": "सभी पाँचों कथन चारों बौद्ध संगीतियों के संदर्भ में सही हैं।"
+  },
+  {
+    "subject": "History / इतिहास",
+    "type": "Statement-Based",
+    "q_hi": "क्रांतिकारी राष्ट्रवाद एवं आजाद हिंद फौज (INA) के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:<br>1. 1924 में कानपुर में हिंदुस्तान रिपब्लिकन एसोसिएशन (HRA) का गठन हुआ।<br>2. 1928 में दिल्ली के फिरोजशाह कोटला में इसका नाम बदलकर HSRA रखा गया।<br>3. 1930 में सूर्य सेन ('मास्टर दा') के नेतृत्व में चटगाँव शस्त्रागार छापा डाला गया।<br>4. सुभाष चंद्र बोस ने 1943 में सिंगापुर में स्वतंत्र भारत की अस्थायी सरकार का गठन किया।<br>5. 1945 में लाल किले में INA के अधिकारियों (सहगल, ढिल्लों, शाहनवाज) पर मुकदमा चलाया गया।<br>उपर्युक्त में से कौन-से कथन सही हैं?",
+    "q_en": "Consider revolutionary nationalism and the INA:<br>1. HRA was formed in Kanpur in 1924.<br>2. In 1928 at Feroz Shah Kotla, it became HSRA.<br>3. Surya Sen ('Masterda') led the Chittagong Armoury Raid in 1930.<br>4. Subhas Chandra Bose formed the Provisional Government of Free India in Singapore in 1943.<br>5. Historic Red Fort trials of INA officers occurred in 1945.<br>Which of the statements given above are correct?",
+    "match_table": null,
+    "options": [
+      "केवल 1, 2, 3 और 4 / Only 1, 2, 3 and 4",
+      "केवल 2, 3 और 5 / Only 2, 3 and 5",
+      "केवल 1, 4 और 5 / Only 1, 4 and 5",
+      "1, 2, 3, 4 और 5 सभी / All 1, 2, 3, 4 and 5"
+    ],
+    "ans": 3,
+    "exp": "सभी पाँचों कथन क्रांतिकारी आंदोलन और आजाद हिंद फौज के इतिहास के संदर्भ में सही हैं।"
+  },
+  {
+    "subject": "History / इतिहास",
+    "type": "Match the Following",
+    "q_hi": "सूची-I (सामाजिक-धार्मिक संगठन) को सूची-II (संस्थापक) से सुमेलित कीजिए:",
+    "q_en": "Match List-I (Reform Organizations) with List-II (Founders):",
+    "match_table": [
+      [
+        "A. प्रार्थना समाज (1867)",
+        "1. ज्योतिबा फुले"
+      ],
+      [
+        "B. सत्यशोधक समाज (1873)",
+        "2. डॉ. आत्माराम पांडुरंग"
+      ],
+      [
+        "C. सर्वेंट्स ऑफ इंडिया सोसाइटी (1905)",
+        "3. एनी बेसेंट"
+      ],
+      [
+        "D. सेंट्रल हिंदू कॉलेज, बनारस (1898)",
+        "4. गोपाल कृष्ण गोखले"
+      ]
+    ],
+    "options": [
+      "A-3, B-1, C-4, D-2",
+      "A-2, B-4, C-1, D-3",
+      "A-1, B-2, C-3, D-4",
+      "A-2, B-1, C-4, D-3"
+    ],
+    "ans": 3,
+    "exp": "प्रार्थना समाज — आत्माराम पांडुरंग; सत्यशोधक समाज — ज्योतिबा फुले; सर्वेंट्स ऑफ इंडिया सोसाइटी — गोखले; सेंट्रल हिंदू कॉलेज — एनी बेसेंट।"
+  },
+  {
+    "subject": "History / इतिहास",
+    "type": "Statement-Based",
+    "q_hi": "सिंधु घाटी सभ्यता की नगर योजना एवं समाज के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:<br>1. अधिकांश नगर दो भागों—पश्चिमी ऊँचा दुर्ग (Citadel) और पूर्वी निचला नगर—में विभाजित थे।<br>2. सड़कें एक-दूसरे को समकोण पर काटती हुई ग्रिड पद्धति बनाती थीं।<br>3. घरों से गंदे पानी की निकासी के लिए ढकी हुई पक्की नालियों की व्यवस्था थी।<br>4. मोहनजोदड़ो का 'विशाल स्नानागार' आनुष्ठानिक स्नान के लिए प्रयुक्त होता था।<br>5. लोथल व चन्हूदड़ो से मनके बनाने के कारखानों के प्रमाण मिले हैं।<br>उपर्युक्त में से कौन-से कथन सही हैं?",
+    "q_en": "Consider town planning and society of the Indus Valley Civilization:<br>1. Most cities were divided into a higher western Citadel and a Lower Town.<br>2. Streets intersected at right angles forming a grid pattern.<br>3. Covered brick drains carried wastewater from houses.<br>4. The Great Bath at Mohenjo-daro was likely used for ritual bathing.<br>5. Bead-making factories have been found at Lothal and Chanhudaro.<br>Which of the statements given above are correct?",
+    "match_table": null,
+    "options": [
+      "केवल 1, 2, 3 और 4 / Only 1, 2, 3 and 4",
+      "केवल 2, 3 और 5 / Only 2, 3 and 5",
+      "केवल 1, 4 और 5 / Only 1, 4 and 5",
+      "1, 2, 3, 4 और 5 सभी / All 1, 2, 3, 4 and 5"
+    ],
+    "ans": 3,
+    "exp": "सभी पाँचों कथन हड़प्पा सभ्यता की पुरातात्विक विशेषताओं के संदर्भ में पूर्णतः सही हैं।"
+  },
+  {
+    "subject": "History / इतिहास",
+    "type": "Match the Following",
+    "q_hi": "सूची-I (गुप्तकालीन उपाधि/शासक) को सूची-II (संबंधित व्यक्ति) से सुमेलित कीजिए:",
+    "q_en": "Match List-I (Gupta Titles) with List-II (Rulers):",
+    "match_table": [
+      [
+        "A. महाराजाधिराज (प्रथम गुप्त शासक)",
+        "1. समुद्रगुप्त / Samudragupta"
+      ],
+      [
+        "B. कविराज व भारत का नेपोलियन",
+        "2. चंद्रगुप्त प्रथम / Chandragupta I"
+      ],
+      [
+        "C. शकारि व विक्रमादित्य",
+        "3. स्कंदगुप्त / Skandagupta"
+      ],
+      [
+        "D. हूणों को पराजित करने वाला शासक",
+        "4. चंद्रगुप्त द्वितीय / Chandragupta II"
+      ]
+    ],
+    "options": [
+      "A-1, B-2, C-3, D-4",
+      "A-2, B-4, C-1, D-3",
+      "A-2, B-1, C-4, D-3",
+      "A-3, B-1, C-4, D-2"
+    ],
+    "ans": 2,
+    "exp": "चंद्रगुप्त प्रथम — महाराजाधिराज; समुद्रगुप्त — कविराज; चंद्रगुप्त द्वितीय — शकारि; स्कंदगुप्त — हूण विजेता।"
+  },
+  {
+    "subject": "History / इतिहास",
+    "type": "Statement-Based",
+    "q_hi": "असहयोग आंदोलन (1920–22) के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:<br>1. सितंबर 1920 के कलकत्ता विशेष अधिवेशन और दिसंबर 1920 के नागपुर अधिवेशन में इसकी पुष्टि हुई।<br>2. इसमें सरकारी उपाधियों, विधान परिषदों, अदालतों व विदेशी वस्तुओं के बहिष्कार का कार्यक्रम शामिल था।<br>3. राष्ट्रीय विद्यालयों (काशी विद्यापीठ, जामिया मिलिया इस्लामिया, गुजरात विद्यापीठ) की स्थापना हुई।<br>4. फरवरी 1922 में चौरी-चौरा की हिंसक घटना के बाद गांधीजी ने आंदोलन स्थगित कर दिया।<br>उपर्युक्त में से कौन-से कथन सही हैं?",
+    "q_en": "Consider the Non-Cooperation Movement (1920–22):<br>1. Endorsed at Calcutta Special Session and Nagpur Session.<br>2. Included boycott of titles, legislatures, courts and foreign cloth.<br>3. National institutions like Kashi Vidyapith, Jamia Millia Islamia and Gujarat Vidyapith were founded.<br>4. Gandhiji suspended the movement after the Chauri Chaura violence in February 1922.<br>Which of the statements given above are correct?",
+    "match_table": null,
+    "options": [
+      "केवल 1, 2 और 3 / Only 1, 2 and 3",
+      "केवल 1 और 4 / Only 1 and 4",
+      "केवल 2, 3 और 4 / Only 2, 3 and 4",
+      "1, 2, 3 और 4 सभी / All 1, 2, 3 and 4"
+    ],
+    "ans": 3,
+    "exp": "सभी चारों कथन असहयोग आंदोलन के संदर्भ में सही हैं।"
+  },
+  {
+    "subject": "History / इतिहास",
+    "type": "Match the Following",
+    "q_hi": "सूची-I (विश्व इतिहास की घटना) को सूची-II (वर्ष) से सुमेलित कीजिए:",
+    "q_en": "Match List-I (World History Events) with List-II (Years):",
+    "match_table": [
+      [
+        "A. अमेरिकी स्वतंत्रता की घोषणा",
+        "1. 1914"
+      ],
+      [
+        "B. फ्रांसीसी क्रांति का आरंभ",
+        "2. 1776"
+      ],
+      [
+        "C. प्रथम विश्व युद्ध की शुरुआत",
+        "3. 1945"
+      ],
+      [
+        "D. संयुक्त राष्ट्र संघ (UNO) की स्थापना",
+        "4. 1789"
+      ]
+    ],
+    "options": [
+      "A-4, B-2, C-1, D-3",
+      "A-2, B-1, C-4, D-3",
+      "A-1, B-2, C-3, D-4",
+      "A-2, B-4, C-1, D-3"
+    ],
+    "ans": 3,
+    "exp": "अमेरिकी स्वतंत्रता घोषणा — 1776; फ्रांसीसी क्रांति — 1789; प्रथम विश्व युद्ध — 1914; UNO स्थापना — 1945।"
+  },
+  {
+    "subject": "History / इतिहास",
+    "type": "One-Liner",
+    "q_hi": "मौर्य काल में 'सीताध्यक्ष' किस विभाग का प्रमुख अधिकारी होता था?",
+    "q_en": "In the Mauryan period, 'Sitadhyaksha' was the head of which department?",
+    "match_table": null,
+    "options": [
+      "राजकीय कृषि भूमि / Crown Agricultural Lands",
+      "टंकण एवं मुद्रा / Mint",
+      "वन संपदा / Forests",
+      "बंदरगाह / Ports"
+    ],
+    "ans": 0,
+    "exp": "कौटिल्य के अर्थशास्त्र के अनुसार सीताध्यक्ष राजकीय कृषि भूमि की देखरेख करता था।"
+  },
+  {
+    "subject": "History / इतिहास",
+    "type": "One-Liner",
+    "q_hi": "शुंग वंश के संस्थापक पुष्यमित्र शुंग ने किस मौर्य शासक की हत्या कर सत्ता प्राप्त की थी?",
+    "q_en": "Which Mauryan ruler was assassinated by Pushyamitra Shunga to found the Shunga dynasty?",
+    "match_table": null,
+    "options": [
+      "दशरथ / Dasharatha",
+      "बृहद्रथ / Brihadratha",
+      "संप्रति / Samprati",
+      "शालिशुक / Shalishuka"
+    ],
+    "ans": 1,
+    "exp": "लगभग 185 ई.पू. में सेनापति पुष्यमित्र शुंग ने अंतिम मौर्य शासक बृहद्रथ का वध कर शुंग वंश की स्थापना की।"
+  },
+  {
+    "subject": "History / इतिहास",
+    "type": "Match the Following",
+    "q_hi": "सूची-I (आधुनिक भारत की पुस्तक) को सूची-II (लेखक) से सुमेलित कीजिए:",
+    "q_en": "Match List-I (Modern Indian Books) with List-II (Authors):",
+    "match_table": [
+      [
+        "A. हिंद स्वराज / Hind Swaraj",
+        "1. मौलाना अबुल कलाम आजाद"
+      ],
+      [
+        "B. इंडिया विंस फ्रीडम / India Wins Freedom",
+        "2. महात्मा गांधी"
+      ],
+      [
+        "C. अनहैप्पी इंडिया / Unhappy India",
+        "3. राजेंद्र प्रसाद"
+      ],
+      [
+        "D. इंडिया डिवाइडेड / India Divided",
+        "4. लाला लाजपत राय"
+      ]
+    ],
+    "options": [
+      "A-3, B-1, C-4, D-2",
+      "A-1, B-2, C-3, D-4",
+      "A-2, B-4, C-1, D-3",
+      "A-2, B-1, C-4, D-3"
+    ],
+    "ans": 3,
+    "exp": "हिंद स्वराज — गांधीजी; इंडिया विंस फ्रीडम — अबुल कलाम आजाद; अनहैप्पी इंडिया — लाला लाजपत राय; इंडिया डिवाइडेड — राजेंद्र प्रसाद।"
+  },
+  {
+    "subject": "History / इतिहास",
+    "type": "One-Liner",
+    "q_hi": "मराठा प्रशासन में चौथ और सरदेशमुखी करों में 'चौथ' कुल उपज/राजस्व का कितना भाग होता था?",
+    "q_en": "In Maratha taxation, 'Chauth' constituted what fraction of the standard revenue?",
+    "match_table": null,
+    "options": [
+      "एक-दसवाँ (1/10)",
+      "एक-चौथाई (1/4)",
+      "एक-तिहाई (1/3)",
+      "आधा (1/2)"
+    ],
+    "ans": 1,
+    "exp": "चौथ 1/4 (25%) कर था, जबकि सरदेशमुखी 1/10 (10%) था।"
+  },
+  {
+    "subject": "History / इतिहास",
+    "type": "One-Liner",
+    "q_hi": "गौतम बुद्ध ने अपना प्रथम उपदेश ('धर्मचक्रप्रवर्तन') किस स्थान पर दिया था?",
+    "q_en": "At which place did Gautama Buddha deliver his first sermon ('Dharmachakrapravartana')?",
+    "match_table": null,
+    "options": [
+      "बोधगया / Bodh Gaya",
+      "सारनाथ (ऋषिपत्तन) / Sarnath",
+      "कुशीनगर / Kushinagar",
+      "श्रावस्ती / Shravasti"
+    ],
+    "ans": 1,
+    "exp": "बुद्ध ने सारनाथ (मृगदाव/ऋषिपत्तन) में पाँच तपस्वियों को अपना प्रथम उपदेश दिया था।"
+  },
+  {
+    "subject": "History / इतिहास",
+    "type": "Statement-Based",
+    "q_hi": "गुप्तकालीन विज्ञान, साहित्य एवं कला के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:<br>1. आर्यभट्ट ने 'आर्यभट्टीयम' में शून्य, दशमलव प्रणाली और पृथ्वी के अपनी धुरी पर घूमने की व्याख्या की।<br>2. वराहमिहिर ने 'बृहत्संहिता' और 'पंचसिद्धांतिका' की रचना की।<br>3. देवगढ़ का दशावतार मंदिर शिखरयुक्त मंदिर स्थापत्य का प्रारंभिक उदाहरण है।<br>4. महरौली का लौह स्तंभ धातुकर्म की उन्नत तकनीक का प्रमाण है।<br>5. कालिदास ने 'अभिज्ञानशाकुंतलम्' और 'मेघदूतम्' की रचना की।<br>उपर्युक्त में से कौन-से कथन सही हैं?",
+    "q_en": "Consider science, literature and art in the Gupta period:<br>1. Aryabhata explained zero, decimal system and Earth's rotation in 'Aryabhatiya'.<br>2. Varahamihira authored 'Brihat Samhita' and 'Panchasiddhantika'.<br>3. Dashavatara Temple at Deogarh is an early example of Gupta temple with a Shikhara.<br>4. Mehrauli Iron Pillar demonstrates advanced metallurgy.<br>5. Kalidasa composed 'Abhijnanashakuntalam' and 'Meghadutam'.<br>Which of the statements given above are correct?",
+    "match_table": null,
+    "options": [
+      "केवल 1, 2, 3 और 4 / Only 1, 2, 3 and 4",
+      "केवल 2, 3 और 5 / Only 2, 3 and 5",
+      "केवल 1, 4 और 5 / Only 1, 4 and 5",
+      "1, 2, 3, 4 और 5 सभी / All 1, 2, 3, 4 and 5"
+    ],
+    "ans": 3,
+    "exp": "सभी पाँचों कथन गुप्त काल की सांस्कृतिक एवं वैज्ञानिक उपलब्धियों के संदर्भ में सही हैं।"
+  },
+  {
+    "subject": "History / इतिहास",
+    "type": "One-Liner",
+    "q_hi": "हड़प्पा सभ्यता के किस पुरास्थल से 'जुते हुए खेत' (Ploughed Field) के साक्ष्य प्राप्त हुए हैं?",
+    "q_en": "From which Harappan site have evidences of a 'Ploughed Field' been found?",
+    "match_table": null,
+    "options": [
+      "कालीबंगा / Kalibangan",
+      "बनावली / Banawali",
+      "रंगपुर / Rangpur",
+      "आलमगीरपुर / Alamgirpur"
+    ],
+    "ans": 0,
+    "exp": "राजस्थान स्थित कालीबंगा से प्राक्-हड़प्पा स्तर पर जुते हुए खेत की दोहरी फसल प्रणाली के साक्ष्य मिले हैं।"
+  },
+  {
+    "subject": "History / इतिहास",
+    "type": "One-Liner",
+    "q_hi": "1793 में बंगाल, बिहार और उड़ीसा में 'स्थायी बंदोबस्त' किसने लागू किया?",
+    "q_en": "Who introduced the 'Permanent Settlement' in Bengal, Bihar and Orissa in 1793?",
+    "match_table": null,
+    "options": [
+      "वारेन हेस्टिंग्स / Warren Hastings",
+      "लॉर्ड कॉर्नवालिस / Lord Cornwallis",
+      "लॉर्ड वेलेजली / Lord Wellesley",
+      "सर जॉन शोर / Sir John Shore"
+    ],
+    "ans": 1,
+    "exp": "लॉर्ड कॉर्नवालिस ने 1793 में जमींदारी/इस्तमरारी (स्थायी) बंदोबस्त लागू किया।"
+  },
+  {
+    "subject": "History / इतिहास",
+    "type": "Match the Following",
+    "q_hi": "सूची-I (गवर्नर जनरल / वायसराय) को सूची-II (प्रमुख कार्य/घटना) से सुमेलित कीजिए:",
+    "q_en": "Match List-I (Viceroys/Governor-Generals) with List-II (Key Events):",
+    "match_table": [
+      [
+        "A. लॉर्ड लिटन / Lord Lytton",
+        "1. इल्बर्ट बिल विवाद व स्थानीय स्वशासन"
+      ],
+      [
+        "B. लॉर्ड रिपन / Lord Ripon",
+        "2. वर्नाक्यूलर प्रेस एक्ट (1878)"
+      ],
+      [
+        "C. लॉर्ड कर्जन / Lord Curzon",
+        "3. भारतीय राष्ट्रीय कांग्रेस की स्थापना (1885)"
+      ],
+      [
+        "D. लॉर्ड डफरिन / Lord Dufferin",
+        "4. बंगाल का विभाजन (1905)"
+      ]
+    ],
+    "options": [
+      "A-2, B-1, C-4, D-3",
+      "A-2, B-4, C-1, D-3",
+      "A-3, B-1, C-4, D-2",
+      "A-1, B-2, C-3, D-4"
+    ],
+    "ans": 0,
+    "exp": "लिटन — वर्नाक्यूलर प्रेस एक्ट; रिपन — स्थानीय स्वशासन; कर्जन — बंगाल विभाजन; डफरिन — कांग्रेस स्थापना।"
+  },
+  {
+    "subject": "History / इतिहास",
+    "type": "Match the Following",
+    "q_hi": "सूची-I (महाजनपद) को सूची-II (राजधानी) से सुमेलित कीजिए:",
+    "q_en": "Match List-I (Mahajanapadas) with List-II (Capitals):",
+    "match_table": [
+      [
+        "A. कोसल / Kosala",
+        "1. कौशाम्बी / Kaushambi"
+      ],
+      [
+        "B. वत्स / Vatsa",
+        "2. श्रावस्ती / Shravasti"
+      ],
+      [
+        "C. अवंति / Avanti",
+        "3. विराटनगर / Viratanagara"
+      ],
+      [
+        "D. मत्स्य / Matsya",
+        "4. उज्जयिनी / Ujjayini"
+      ]
+    ],
+    "options": [
+      "A-1, B-2, C-3, D-4",
+      "A-2, B-1, C-4, D-3",
+      "A-3, B-1, C-4, D-2",
+      "A-2, B-4, C-1, D-3"
+    ],
+    "ans": 1,
+    "exp": "कोसल — श्रावस्ती; वत्स — कौशाम्बी; अवंति — उज्जयिनी; मत्स्य — विराटनगर।"
+  },
+  {
+    "subject": "History / इतिहास",
+    "type": "Match the Following",
+    "q_hi": "सूची-I (हड़प्पा पुरास्थल) को सूची-II (संबंधित नदी) से सुमेलित कीजिए:",
+    "q_en": "Match List-I (Harappan Sites) with List-II (Associated Rivers):",
+    "match_table": [
+      [
+        "A. हड़प्पा / Harappa",
+        "1. भोगवा / Bhogava"
+      ],
+      [
+        "B. मोहनजोदड़ो / Mohenjo-daro",
+        "2. रावी / Ravi"
+      ],
+      [
+        "C. लोथल / Lothal",
+        "3. घग्गर / Ghaggar"
+      ],
+      [
+        "D. कालीबंगा / Kalibangan",
+        "4. सिंधु / Indus"
+      ]
+    ],
+    "options": [
+      "A-2, B-4, C-1, D-3",
+      "A-2, B-1, C-4, D-3",
+      "A-4, B-2, C-1, D-3",
+      "A-1, B-2, C-3, D-4"
+    ],
+    "ans": 0,
+    "exp": "हड़प्पा — रावी; मोहनजोदड़ो — सिंधु; लोथल — भोगवा; कालीबंगा — घग्गर।"
+  },
+  {
+    "subject": "History / इतिहास",
+    "type": "One-Liner",
+    "q_hi": "तालीकोटा (राक्षसी-तंगड़ी) का युद्ध किस वर्ष लड़ा गया था जिसमें विजयनगर साम्राज्य को भारी क्षति हुई?",
+    "q_en": "In which year was the Battle of Talikota fought, severely weakening Vijayanagara?",
+    "match_table": null,
+    "options": [
+      "1556",
+      "1565",
+      "1576",
+      "1527"
+    ],
+    "ans": 1,
+    "exp": "जनवरी 1565 में दक्कन सल्तनतों के गठबंधन और विजयनगर के बीच तालीकोटा का युद्ध हुआ।"
+  },
+  {
+    "subject": "History / इतिहास",
+    "type": "One-Liner",
+    "q_hi": "द्वितीय गोलमेज सम्मेलन (1931) में भारतीय राष्ट्रीय कांग्रेस के एकमात्र प्रतिनिधि के रूप में किसने भाग लिया?",
+    "q_en": "Who participated in the Second Round Table Conference (1931) as the sole representative of INC?",
+    "match_table": null,
+    "options": [
+      "जवाहरलाल नेहरू / Jawaharlal Nehru",
+      "महात्मा गांधी / Mahatma Gandhi",
+      "सरोजिनी नायडू / Sarojini Naidu",
+      "मदन मोहन मालवीय / Madan Mohan Malaviya"
+    ],
+    "ans": 1,
+    "exp": "गांधी-इरविन समझौते के पश्चात महात्मा गांधी कांग्रेस के एकमात्र आधिकारिक प्रतिनिधि के रूप में लंदन गए थे।"
+  },
+  {
+    "subject": "History / इतिहास",
+    "type": "One-Liner",
+    "q_hi": "मुहम्मद बिन तुगलक ने कृषि के विकास के लिए किस नए विभाग की स्थापना की थी?",
+    "q_en": "Which new department did Muhammad bin Tughlaq establish for the improvement of agriculture?",
+    "match_table": null,
+    "options": [
+      "दीवान-ए-खैरात / Diwan-i-Khairat",
+      "दीवान-ए-अमीर-कोही / Diwan-i-Amir-i-Kohi",
+      "दीवान-ए-बंदगान / Diwan-i-Bandagan",
+      "दीवान-ए-इश्तियाक / Diwan-i-Ishtiaq"
+    ],
+    "ans": 1,
+    "exp": "मुहम्मद बिन तुगलक ने परती भूमि को कृषि योग्य बनाने व फसल चक्र सुधारने हेतु दीवान-ए-अमीर-कोही की स्थापना की।"
+  },
+  {
+    "subject": "History / इतिहास",
+    "type": "One-Liner",
+    "q_hi": "प्रयाग प्रशस्ति (इलाहाबाद स्तंभ अभिलेख) की रचना समुद्रगुप्त के किस दरबारी कवि ने की थी?",
+    "q_en": "Which court poet of Samudragupta composed the Prayag Prashasti (Allahabad Pillar Inscription)?",
+    "match_table": null,
+    "options": [
+      "हरिषेण / Harishena",
+      "वीरसेन / Virasena",
+      "रविकीर्ति / Ravikirti",
+      "वसुबंधु / Vasubandhu"
+    ],
+    "ans": 0,
+    "exp": "संधिविग्रहिक और महादंडनायक हरिषेण ने चंपू शैली में प्रयाग प्रशस्ति लिखी।"
+  },
+  {
+    "subject": "History / इतिहास",
+    "type": "Statement-Based",
+    "q_hi": "ऋग्वैदिक काल की राजनीतिक एवं सामाजिक स्थिति के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:<br>1. 'सभा' और 'समिति' राजा की शक्तियों पर नियंत्रण रखने वाली संस्थाएँ थीं।<br>2. समाज मुख्यतः पशुपालक और कबीलाई था जिसमें गाय संपत्ति का प्रमुख मापदंड थी।<br>3. इस काल में स्त्रियों को सभा व विदथ में भाग लेने तथा शिक्षा प्राप्त करने का अधिकार था।<br>4. ऋग्वैदिक काल में लोहे (श्याम अयस) का व्यापक उपयोग कृषि व हथियारों में शुरू हो चुका था।<br>उपर्युक्त में से कौन-से कथन सही हैं?",
+    "q_en": "Consider Rigvedic polity and society:<br>1. 'Sabha' and 'Samiti' were key assemblies checking royal authority.<br>2. Society was predominantly pastoral and tribal with cattle as chief wealth.<br>3. Women participated in Sabha and Vidatha and received education.<br>4. Widespread use of iron (Shyama Ayas) in agriculture had begun in the Rigvedic era.<br>Which of the statements given above are correct?",
+    "match_table": null,
+    "options": [
+      "केवल 1, 2 और 3 / Only 1, 2 and 3",
+      "केवल 1 और 4 / Only 1 and 4",
+      "केवल 2, 3 और 4 / Only 2, 3 and 4",
+      "1, 2, 3 और 4 सभी / All 1, 2, 3 and 4"
+    ],
+    "ans": 0,
+    "exp": "कथन 1, 2 और 3 सही हैं। भारत में लोहे का प्रयोग लगभग 1000 ई.पू. (उत्तर वैदिक काल) से प्रारंभ हुआ।"
+  },
+  {
+    "subject": "History / इतिहास",
+    "type": "Statement-Based",
+    "q_hi": "चोल साम्राज्य की स्थानीय स्वशासन एवं नौसैनिक शक्ति के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:<br>1. राजराज प्रथम और राजेंद्र प्रथम के काल में चोल नौसेना ने श्रीलंका और श्रीविजय तक अभियान किए।<br>2. उत्तरमेरुर अभिलेख से ग्राम सभा की समितियों (वारियम) के निर्वाचन की जानकारी मिलती है।<br>3. तंजावुर का बृहदीश्वर मंदिर द्रविड़ स्थापत्य शैली का उत्कृष्ट उदाहरण है।<br>4. चोल काल में नटराज की कांस्य प्रतिमाएँ 'लॉस्ट-वैक्स' (मधुच्छिष्ट) विधि से बनाई जाती थीं।<br>उपर्युक्त में से कौन-से कथन सही हैं?",
+    "q_en": "Consider local self-government and naval power of the Cholas:<br>1. Under Rajaraja I and Rajendra I, Chola navy launched expeditions to Sri Lanka and Srivijaya.<br>2. Uttaramerur inscription gives details of village committee (Variyam) elections.<br>3. Brihadisvara Temple at Thanjavur is a masterpiece of Dravida architecture.<br>4. Chola bronze Nataraja images were cast using the lost-wax technique.<br>Which of the statements given above are correct?",
+    "match_table": null,
+    "options": [
+      "केवल 1, 2 और 3 / Only 1, 2 and 3",
+      "केवल 1 और 4 / Only 1 and 4",
+      "केवल 2, 3 और 4 / Only 2, 3 and 4",
+      "1, 2, 3 और 4 सभी / All 1, 2, 3 and 4"
+    ],
+    "ans": 3,
+    "exp": "सभी चारों कथन चोल साम्राज्य के संदर्भ में सही हैं।"
+  },
+  {
+    "subject": "History / इतिहास",
+    "type": "One-Liner",
+    "q_hi": "1829 में सती प्रथा को अवैध घोषित करने वाला नियम-XVII किस गवर्नर जनरल ने पारित किया?",
+    "q_en": "Which Governor-General passed Regulation XVII in 1829 declaring Sati illegal?",
+    "match_table": null,
+    "options": [
+      "लॉर्ड विलियम बेंटिंक / Lord William Bentinck",
+      "लॉर्ड डलहौजी / Lord Dalhousie",
+      "लॉर्ड ऑकलैंड / Lord Auckland",
+      "लॉर्ड हार्डिंग / Lord Hardinge"
+    ],
+    "ans": 0,
+    "exp": "राजाराममोहन राय के प्रयासों से लॉर्ड विलियम बेंटिंक ने दिसंबर 1829 में सती प्रथा पर प्रतिबंध लगाया।"
+  },
+  {
+    "subject": "History / इतिहास",
+    "type": "One-Liner",
+    "q_hi": "1917 की रूसी क्रांति के दौरान बोल्शेविक दल का प्रमुख नेता कौन था?",
+    "q_en": "Who was the principal leader of the Bolshevik Party during the Russian Revolution of 1917?",
+    "match_table": null,
+    "options": [
+      "व्लादिमीर लेनिन / Vladimir Lenin",
+      "जोसेफ स्टालिन / Joseph Stalin",
+      "अलेक्जेंडर करेंस्की / Alexander Kerensky",
+      "निकोलस द्वितीय / Nicholas II"
+    ],
+    "ans": 0,
+    "exp": "व्लादिमीर लेनिन के नेतृत्व में बोल्शेविकों ने अक्टूबर 1917 की क्रांति संपन्न की।"
+  },
+  {
+    "subject": "History / इतिहास",
+    "type": "One-Liner",
+    "q_hi": "ऋग्वेद में 'अघन्या' (वध न करने योग्य) शब्द का प्रयोग मुख्यतः किस पशु के लिए किया गया है?",
+    "q_en": "In the Rigveda, the term 'Aghanya' (not to be killed) is primarily used for which animal?",
+    "match_table": null,
+    "options": [
+      "अश्व / Horse",
+      "गाय / Cow",
+      "हाथी / Elephant",
+      "मेष / Sheep"
+    ],
+    "ans": 1,
+    "exp": "ऋग्वेद में गाय को आर्थिक एवं पवित्र महत्व के कारण 'अघन्या' कहा गया है।"
+  },
+  {
+    "subject": "History / इतिहास",
+    "type": "One-Liner",
+    "q_hi": "निम्नलिखित में से किसने 1857 के विद्रोह को 'भारत का प्रथम स्वतंत्रता संग्राम' कहा?",
+    "q_en": "Who among the following called the Revolt of 1857 'The First War of Indian Independence'?",
+    "match_table": null,
+    "options": [
+      "आर. सी. मजूमदार / R. C. Majumdar",
+      "वी. डी. सावरकर / V. D. Savarkar",
+      "एस. एन. सेन / S. N. Sen",
+      "सर सैयद अहमद खान / Sir Syed Ahmad Khan"
+    ],
+    "ans": 1,
+    "exp": "विनायक दामोदर सावरकर ने अपनी पुस्तक में 1857 की क्रांति को भारत का प्रथम स्वतंत्रता संग्राम कहा।"
+  },
+  {
+    "subject": "History / इतिहास",
+    "type": "Statement-Based",
+    "q_hi": "अलाउद्दीन खिलजी के आर्थिक एवं सैन्य सुधारों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:<br>1. उसने सैनिकों को नकद वेतन देने की प्रथा प्रारंभ की।<br>2. उसने 'दाग' और 'हुलिया' प्रणाली लागू की।<br>3. दिल्ली में अलग-अलग बाजार स्थापित कर 'शहना-ए-मंडी' नियुक्त किए।<br>4. उसने दोआब क्षेत्र में भू-राजस्व घटाकर उपज का केवल 1/10 भाग कर दिया था।<br>उपर्युक्त में से कौन-से कथन सही हैं?",
+    "q_en": "Consider Alauddin Khalji's economic and military reforms:<br>1. He introduced payment of cash salaries to soldiers.<br>2. He implemented 'Dagh' and 'Huliya' system.<br>3. Separate markets in Delhi were supervised by 'Shahna-i-Mandi'.<br>4. He reduced land revenue in the Doab to just 1/10th of the produce.<br>Which of the statements given above are correct?",
+    "match_table": null,
+    "options": [
+      "केवल 1, 2 और 3 / Only 1, 2 and 3",
+      "केवल 1 और 4 / Only 1 and 4",
+      "केवल 2, 3 और 4 / Only 2, 3 and 4",
+      "1, 2, 3 और 4 सभी / All 1, 2, 3 and 4"
+    ],
+    "ans": 0,
+    "exp": "कथन 1, 2 और 3 सही हैं। अलाउद्दीन ने दोआब में भू-राजस्व बढ़ाकर उपज का 50% (1/2) कर दिया था।"
+  },
+  {
+    "subject": "History / इतिहास",
+    "type": "One-Liner",
+    "q_hi": "हर्षवर्धन के शासनकाल में नालंदा महाविहार का कुलपति कौन था जब ह्वेनसांग वहाँ अध्ययन कर रहा था?",
+    "q_en": "Who was the Abbot of Nalanda Mahavihara when Xuanzang studied there during Harsha's reign?",
+    "match_table": null,
+    "options": [
+      "शीलभद्र / Shilabhadra",
+      "दिङ्नाग / Dignaga",
+      "धर्मकीर्ति / Dharmakirti",
+      "अतिश दीपंकर / Atisha"
+    ],
+    "ans": 0,
+    "exp": "ह्वेनसांग के नालंदा प्रवास के समय आचार्य शीलभद्र नालंदा विश्वविद्यालय के कुलपति थे।"
+  },
+  {
+    "subject": "History / इतिहास",
+    "type": "One-Liner",
+    "q_hi": "दिल्ली सल्तनत में 'दीवान-ए-मुस्तखराज' (बकाया राजस्व वसूली विभाग) की स्थापना किसने की थी?",
+    "q_en": "Who established 'Diwan-i-Mustakhraj' (department of revenue arrears) in the Delhi Sultanate?",
+    "match_table": null,
+    "options": [
+      "बलबन / Balban",
+      "अलाउद्दीन खिलजी / Alauddin Khalji",
+      "मुहम्मद बिन तुगलक / Muhammad bin Tughlaq",
+      "सिकंदर लोदी / Sikandar Lodi"
+    ],
+    "ans": 1,
+    "exp": "अलाउद्दीन खिलजी ने राजस्व अधिकारियों से बकाया वसूली तथा भ्रष्टाचार रोकने हेतु दीवान-ए-मुस्तखराज बनाया।"
+  },
+  {
+    "subject": "History / इतिहास",
+    "type": "Statement-Based",
+    "q_hi": "सविनय अवज्ञा आंदोलन (1930–34) के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:<br>1. 12 मार्च 1930 को साबरमती आश्रम से दांडी तक 78 अनुयायियों के साथ नमक मार्च शुरू हुआ।<br>2. 6 अप्रैल 1930 को दांडी में नमक कानून तोड़कर आंदोलन का औपचारिक प्रारंभ किया गया।<br>3. उत्तर-पश्चिम सीमांत प्रांत में खान अब्दुल गफ्फार खान के नेतृत्व में 'खुदाई खिदमतगार' सक्रिय रहे।<br>4. तमिलनाडु में सी. राजगोपालाचारी ने त्रिचिरापल्ली से वेदारण्यम तक नमक यात्रा का नेतृत्व किया।<br>5. इस आंदोलन में स्त्रियों की भागीदारी नगण्य रही और किसी भी महिला ने गिरफ्तारी नहीं दी।<br>उपर्युक्त में से कौन-से कथन सही हैं?",
+    "q_en": "Consider the Civil Disobedience Movement (1930–34):<br>1. Salt March began on 12 March 1930 from Sabarmati to Dandi with 78 followers.<br>2. Salt law was broken at Dandi on 6 April 1930.<br>3. Khan Abdul Ghaffar Khan led 'Khudai Khidmatgars' in NWFP.<br>4. C. Rajagopalachari led a salt march from Trichinopoly to Vedaranyam in Tamil Nadu.<br>5. Women's participation was negligible and no women were arrested.<br>Which of the statements given above are correct?",
+    "match_table": null,
+    "options": [
+      "केवल 1, 2, 3 और 4 / Only 1, 2, 3 and 4",
+      "केवल 1, 3 और 5 / Only 1, 3 and 5",
+      "केवल 2, 4 और 5 / Only 2, 4 and 5",
+      "1, 2, 3, 4 और 5 सभी / All 1, 2, 3, 4 and 5"
+    ],
+    "ans": 0,
+    "exp": "कथन 1, 2, 3 और 4 सही हैं। सविनय अवज्ञा आंदोलन में महिलाओं ने अभूतपूर्व संख्या में धरनों व जुलूसों में भाग लिया।"
+  },
+  {
+    "subject": "History / इतिहास",
+    "type": "Match the Following",
+    "q_hi": "सूची-I (मध्यकालीन ग्रंथ) को सूची-II (लेखक) से सुमेलित कीजिए:",
+    "q_en": "Match List-I (Medieval Works) with List-II (Authors):",
+    "match_table": [
+      [
+        "A. तबकात-ए-नासिरी / Tabaqat-i-Nasiri",
+        "1. जियाउद्दीन बरनी / Ziauddin Barani"
+      ],
+      [
+        "B. तारीख-ए-फिरोजशाही / Tarikh-i-Firuz Shahi",
+        "2. मिनहाज-उस-सिराज / Minhaj-us-Siraj"
+      ],
+      [
+        "C. अकबरनामा / Akbarnama",
+        "3. गुलबदन बेगम / Gulbadan Begum"
+      ],
+      [
+        "D. हुमायूँनामा / Humayun-nama",
+        "4. अबुल फजल / Abul Fazl"
+      ]
+    ],
+    "options": [
+      "A-2, B-4, C-1, D-3",
+      "A-3, B-1, C-4, D-2",
+      "A-2, B-1, C-4, D-3",
+      "A-1, B-2, C-3, D-4"
+    ],
+    "ans": 2,
+    "exp": "तबकात-ए-नासिरी — मिनहाज-उस-सिराज; तारीख-ए-फिरोजशाही — बरनी; अकबरनामा — अबुल फजल; हुमायूँनामा — गुलबदन बेगम।"
+  },
+  {
+    "subject": "History / इतिहास",
+    "type": "One-Liner",
+    "q_hi": "चोल प्रशासन में 'उर' (Ur) किस प्रकार की ग्राम सभा थी?",
+    "q_en": "In Chola administration, what type of village assembly was 'Ur'?",
+    "match_table": null,
+    "options": [
+      "सामान्य करदाता कृषकों की ग्राम सभा",
+      "ब्राह्मण भूस्वामियों की सभा",
+      "व्यापारियों की श्रेणी",
+      "सैन्य छावनी परिषद"
+    ],
+    "ans": 0,
+    "exp": "चोल काल में 'उर' सामान्य ग्रामवासियों की सभा थी, जबकि 'सभा/महासभा' अग्रहार (ब्राह्मण) ग्रामों की सभा थी।"
+  },
+  {
+    "subject": "History / इतिहास",
+    "type": "One-Liner",
+    "q_hi": "1928 के 'बारदोली सत्याग्रह' का सफल नेतृत्व किसने किया था?",
+    "q_en": "Who successfully led the 'Bardoli Satyagraha' of 1928?",
+    "match_table": null,
+    "options": [
+      "वल्लभभाई पटेल / Vallabhbhai Patel",
+      "राजेंद्र प्रसाद / Rajendra Prasad",
+      "आचार्य कृपलानी / Acharya Kripalani",
+      "मोरारजी देसाई / Morarji Desai"
+    ],
+    "ans": 0,
+    "exp": "बारदोली सत्याग्रह के सफल नेतृत्व के बाद वहाँ की महिलाओं ने पटेल को 'सरदार' की उपाधि दी।"
+  },
+  {
+    "subject": "History / इतिहास",
+    "type": "One-Liner",
+    "q_hi": "1875 में बंबई में 'आर्य समाज' की स्थापना किसने की थी?",
+    "q_en": "Who founded the 'Arya Samaj' in Bombay in 1875?",
+    "match_table": null,
+    "options": [
+      "स्वामी विवेकानंद / Swami Vivekananda",
+      "स्वामी दयानंद सरस्वती / Swami Dayananda Saraswati",
+      "आत्माराम पांडुरंग / Atmaram Pandurang",
+      "केशवचंद्र सेन / Keshab Chandra Sen"
+    ],
+    "ans": 1,
+    "exp": "स्वामी दयानंद सरस्वती ने 1875 में बंबई में आर्य समाज की स्थापना की और 'वेदों की ओर लौटो' का नारा दिया।"
+  },
+  {
+    "subject": "History / इतिहास",
+    "type": "Statement-Based",
+    "q_hi": "भक्ति आंदोलन के संतों एवं उनकी विचारधाराओं के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:<br>1. रामानंद ने उत्तर भारत में भक्ति आंदोलन का प्रसार किया और सभी जातियों के शिष्यों को अपनाया।<br>2. गुरु नानक देव ने एकेश्वरवाद, 'संगत' और 'पंगत' (लंगर) की परंपरा को सुदृढ़ किया।<br>3. मीराबाई ने सगुण कृष्ण भक्ति के पदों की रचना की।<br>4. महाराष्ट्र में नामदेव, एकनाथ, तुकाराम और रामदास ने वारकरी एवं धरकरी परंपराओं को समृद्ध किया।<br>5. चैतन्य महाप्रभु ने बंगाल में 'अचिंत्य भेदाभेद' दर्शन और संकीर्तन परंपरा को लोकप्रिय बनाया।<br>उपर्युक्त में से कौन-से कथन सही हैं?",
+    "q_en": "Consider Bhakti saints and their philosophies:<br>1. Ramananda spread Bhakti in North India and accepted disciples from all castes.<br>2. Guru Nanak strengthened monotheism, 'Sangat' and 'Pangat' (langar).<br>3. Mirabai composed devotional hymns dedicated to Saguna Krishna.<br>4. Namdev, Eknath, Tukaram and Ramdas enriched Bhakti traditions in Maharashtra.<br>5. Chaitanya Mahaprabhu popularized Sankirtana and Achintya Bhedabheda in Bengal.<br>Which of the statements given above are correct?",
+    "match_table": null,
+    "options": [
+      "केवल 1, 2, 3 और 4 / Only 1, 2, 3 and 4",
+      "केवल 2, 3 और 5 / Only 2, 3 and 5",
+      "केवल 1, 4 और 5 / Only 1, 4 and 5",
+      "1, 2, 3, 4 और 5 सभी / All 1, 2, 3, 4 and 5"
+    ],
+    "ans": 3,
+    "exp": "सभी पाँचों कथन भारतीय भक्ति आंदोलन के संदर्भ में सही हैं।"
+  },
+  {
+    "subject": "History / इतिहास",
+    "type": "Statement-Based",
+    "q_hi": "19वीं सदी के सामाजिक-धार्मिक सुधार आंदोलनों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:<br>1. राजा राममोहन राय ने 1828 में ब्रह्म समाज की स्थापना की और एकेश्वरवाद का समर्थन किया।<br>2. केशवचंद्र सेन के प्रयासों से 1872 का सिविल मैरिज एक्ट पारित हुआ।<br>3. स्वामी विवेकानंद ने 1893 में शिकागो विश्व धर्म संसद में भाग लिया और 1897 में रामकृष्ण मिशन की स्थापना की।<br>4. थियोसोफिकल सोसाइटी का अंतर्राष्ट्रीय मुख्यालय मद्रास के निकट अड्यार में स्थापित हुआ।<br>उपर्युक्त में से कौन-से कथन सही हैं?",
+    "q_en": "Consider 19th-century socio-religious reform movements:<br>1. Raja Ram Mohan Roy founded Brahmo Samaj in 1828.<br>2. Keshab Chandra Sen's efforts helped pass the Native Marriage Act of 1872.<br>3. Swami Vivekananda spoke at the 1893 Chicago Parliament of Religions and founded Ramakrishna Mission in 1897.<br>4. Theosophical Society established its international headquarters at Adyar near Madras.<br>Which of the statements given above are correct?",
+    "match_table": null,
+    "options": [
+      "केवल 1, 2 और 3 / Only 1, 2 and 3",
+      "केवल 1 और 4 / Only 1 and 4",
+      "केवल 2, 3 और 4 / Only 2, 3 and 4",
+      "1, 2, 3 और 4 सभी / All 1, 2, 3 and 4"
+    ],
+    "ans": 3,
+    "exp": "सभी चारों कथन सही हैं।"
+  },
+  {
+    "subject": "History / इतिहास",
+    "type": "Statement-Based",
+    "q_hi": "लॉर्ड डलहौजी की नीतियों एवं प्रशासनिक सुधारों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:<br>1. उसने 'व्यपगत का सिद्धांत' के तहत सतारा, संभलपुर, उदयपुर, झांसी और नागपुर का विलय किया।<br>2. अवध का विलय 1856 में 'कुशासन' के आरोप के आधार पर किया गया।<br>3. 1853 में बंबई से ठाणे के बीच भारत की पहली रेलवे लाइन बिछाई गई।<br>4. 1854 का 'वुड डिस्पैच' भारतीय शिक्षा के 'मैग्ना कार्टा' के रूप में प्रसिद्ध है।<br>5. उसने लोक निर्माण विभाग (PWD) की पृथक स्थापना की और डाक-तार व्यवस्था का विस्तार किया।<br>उपर्युक्त में से कौन-से कथन सही हैं?",
+    "q_en": "Consider Lord Dalhousie's policies and reforms:<br>1. Annexed Satara, Sambalpur, Udaipur, Jhansi and Nagpur under Doctrine of Lapse.<br>2. Awadh was annexed in 1856 on grounds of misgovernance.<br>3. First railway line in India ran between Bombay and Thane in 1853.<br>4. Wood's Despatch of 1854 is known as the Magna Carta of Indian Education.<br>5. Established a separate Public Works Department (PWD) and expanded telegraph/postal services.<br>Which of the statements given above are correct?",
+    "match_table": null,
+    "options": [
+      "केवल 1, 2, 3 और 4 / Only 1, 2, 3 and 4",
+      "केवल 2, 3 और 5 / Only 2, 3 and 5",
+      "केवल 1, 4 और 5 / Only 1, 4 and 5",
+      "1, 2, 3, 4 और 5 सभी / All 1, 2, 3, 4 and 5"
+    ],
+    "ans": 3,
+    "exp": "सभी पाँचों कथन लॉर्ड डलहौजी के कार्यकाल (1848–1856) के संदर्भ में सही हैं।"
+  },
+  {
+    "subject": "History / इतिहास",
+    "type": "Match the Following",
+    "q_hi": "सूची-I (1857 विद्रोह केंद्र) को सूची-II (नेतृत्वकर्ता) से सुमेलित कीजिए:",
+    "q_en": "Match List-I (1857 Revolt Centres) with List-II (Leaders):",
+    "match_table": [
+      [
+        "A. कानपुर / Kanpur",
+        "1. बेगम हजरत महल"
+      ],
+      [
+        "B. लखनऊ / Lucknow",
+        "2. नाना साहेब व तात्या टोपे"
+      ],
+      [
+        "C. जगदीशपुर (बिहार) / Jagdishpur",
+        "3. खान बहादुर खान"
+      ],
+      [
+        "D. बरेली / Bareilly",
+        "4. कुँवर सिंह / Kunwar Singh"
+      ]
+    ],
+    "options": [
+      "A-1, B-2, C-3, D-4",
+      "A-2, B-4, C-1, D-3",
+      "A-3, B-1, C-4, D-2",
+      "A-2, B-1, C-4, D-3"
+    ],
+    "ans": 3,
+    "exp": "कानपुर — नाना साहेब; लखनऊ — बेगम हजरत महल; जगदीशपुर — कुँवर सिंह; बरेली — खान बहादुर खान।"
+  },
+  {
+    "subject": "History / इतिहास",
+    "type": "Statement-Based",
+    "q_hi": "मौर्य साम्राज्य के प्रशासन के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:<br>1. साम्राज्य प्रमुख प्रांतों (उत्तरापथ, अवंतिपथ, कलिंग, दक्षिणापथ) में बँटा था।<br>2. मेगस्थनीज की 'इंडिका' में पाटलिपुत्र नगर प्रशासन हेतु 30 सदस्यों की 6 समितियों का उल्लेख है।<br>3. 'समाहर्ता' राजस्व संग्रह का सर्वोच्च अधिकारी और 'सन्निधाता' राजकीय कोषाध्यक्ष था।<br>4. मौर्य प्रशासन पूर्णतः विकेंद्रीकृत सामंती व्यवस्था पर आधारित था।<br>उपर्युक्त में से कौन-से कथन सही हैं?",
+    "q_en": "Consider Mauryan administration:<br>1. The empire was divided into major provinces.<br>2. Megasthenes' 'Indica' mentions 6 committees of 5 members each for Pataliputra city administration.<br>3. 'Samaharta' was collector-general of revenue and 'Sannidhata' was chief treasurer.<br>4. Mauryan administration was purely decentralized feudalism.<br>Which of the statements given above are correct?",
+    "match_table": null,
+    "options": [
+      "केवल 1, 2 और 3 / Only 1, 2 and 3",
+      "केवल 1 और 4 / Only 1 and 4",
+      "केवल 2, 3 और 4 / Only 2, 3 and 4",
+      "1, 2, 3 और 4 सभी / All 1, 2, 3 and 4"
+    ],
+    "ans": 0,
+    "exp": "कथन 1, 2 और 3 सही हैं। मौर्य शासन एक सुसंगठित केंद्रीकृत प्रशासनिक तंत्र था।"
+  },
+  {
+    "subject": "Geography / भूगोल",
+    "type": "One-Liner",
+    "q_hi": "विश्व का सबसे गहरा महासागरीय गर्त 'मेरियाना ट्रेंच' किस महासागर में स्थित है?",
+    "q_en": "In which ocean is the world's deepest oceanic trench, the 'Mariana Trench', located?",
+    "match_table": null,
+    "options": [
+      "हिंद महासागर",
+      "प्रशांत महासागर / Pacific Ocean",
+      "अटलांटिक महासागर",
+      "आर्कटिक महासागर"
+    ],
+    "ans": 1,
+    "exp": "मेरियाना ट्रेंच (चैलेंजर डीप) पश्चिमी प्रशांत महासागर में स्थित है।"
+  },
+  {
+    "subject": "Geography / भूगोल",
+    "type": "One-Liner",
+    "q_hi": "जनसंख्या संक्रमण सिद्धांत (Demographic Transition Theory) की प्रथम अवस्था की प्रमुख विशेषता क्या है?",
+    "q_en": "What is the key characteristic of the first stage of Demographic Transition Theory?",
+    "match_table": null,
+    "options": [
+      "उच्च जन्म दर और उच्च मृत्यु दर",
+      "निम्न जन्म दर और निम्न मृत्यु दर",
+      "निम्न जन्म दर और उच्च मृत्यु दर",
+      "शून्य जन्म दर"
+    ],
+    "ans": 0,
+    "exp": "प्रथम अवस्था में उच्च जन्म दर व उच्च मृत्यु दर के कारण जनसंख्या वृद्धि अत्यंत धीमी रहती है।"
+  },
+  {
+    "subject": "Geography / भूगोल",
+    "type": "Statement-Based",
+    "q_hi": "प्लेट विवर्तनिकी सिद्धांत (Plate Tectonics) के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:<br>1. स्थलमंडल अनेक बड़ी व छोटी दृढ़ प्लेटों में विभाजित है जो दुर्बलतामंडल पर गतिशील हैं।<br>2. अपसारी सीमा पर प्लेटें एक-दूसरे से दूर हटती हैं और नई भूपर्पटी का निर्माण होता है।<br>3. अभिसारी सीमा पर प्लेटें टकराती हैं जिससे वलित पर्वत या महासागरीय गर्त बनते हैं।<br>4. रूपांतर सीमा पर प्लेटें क्षैतिज रूप से एक-दूसरे के सहारे सरकती हैं।<br>5. हिमालय पर्वत की उत्पत्ति भारतीय प्लेट और यूरेशियन प्लेट के अभिसरण से हुई है।<br>उपर्युक्त में से कौन-से कथन सही हैं?",
+    "q_en": "Consider Plate Tectonics:<br>1. Lithosphere is divided into rigid plates moving over asthenosphere.<br>2. Divergent boundaries create new crust as plates move apart.<br>3. Convergent boundaries form fold mountains or trenches.<br>4. Transform boundaries involve horizontal sliding of plates.<br>5. Himalayas formed from convergence of Indian and Eurasian plates.<br>Which of the statements given above are correct?",
+    "match_table": null,
+    "options": [
+      "केवल 1, 2, 3 और 4 / Only 1, 2, 3 and 4",
+      "केवल 2, 3 और 5 / Only 2, 3 and 5",
+      "केवल 1, 4 और 5 / Only 1, 4 and 5",
+      "1, 2, 3, 4 और 5 सभी / All 1, 2, 3, 4 and 5"
+    ],
+    "ans": 3,
+    "exp": "सभी पाँचों कथन सही हैं।"
+  },
+  {
+    "subject": "Geography / भूगोल",
+    "type": "One-Liner",
+    "q_hi": "वायुमंडल की किस परत में ओजोन गैस की सर्वाधिक सांद्रता (ओजोन परत) पाई जाती है?",
+    "q_en": "In which layer of the atmosphere is the highest concentration of ozone found?",
+    "match_table": null,
+    "options": [
+      "क्षोभमंडल",
+      "समतापमंडल / Stratosphere",
+      "मध्यमंडल",
+      "बाह्यमंडल"
+    ],
+    "ans": 1,
+    "exp": "समतापमंडल (लगभग 15–35 किमी) में ओजोन परत पराबैंगनी किरणों को अवशोषित करती है।"
+  },
+  {
+    "subject": "Geography / भूगोल",
+    "type": "Match the Following",
+    "q_hi": "सूची-I (परमाणु ऊर्जा केंद्र) को सूची-II (राज्य) से सुमेलित कीजिए:",
+    "q_en": "Match List-I (Nuclear Power Plants) with List-II (States):",
+    "match_table": [
+      [
+        "A. तारापुर / Tarapur",
+        "1. उत्तर प्रदेश / Uttar Pradesh"
+      ],
+      [
+        "B. नरोरा / Narora",
+        "2. महाराष्ट्र / Maharashtra"
+      ],
+      [
+        "C. कैगा / Kaiga",
+        "3. तमिलनाडु / Tamil Nadu"
+      ],
+      [
+        "D. कलपक्कम / Kalpakkam",
+        "4. कर्नाटक / Karnataka"
+      ]
+    ],
+    "options": [
+      "A-2, B-1, C-4, D-3",
+      "A-1, B-2, C-3, D-4",
+      "A-3, B-1, C-4, D-2",
+      "A-2, B-4, C-1, D-3"
+    ],
+    "ans": 0,
+    "exp": "तारापुर — महाराष्ट्र; नरोरा — उत्तर प्रदेश; कैगा — कर्नाटक; कलपक्कम — तमिलनाडु।"
+  },
+  {
+    "subject": "Geography / भूगोल",
+    "type": "One-Liner",
+    "q_hi": "'पम्पास' (Pampas) शीतोष्ण घास के मैदान किस देश/महाद्वीप में पाए जाते हैं?",
+    "q_en": "In which country/continent are the 'Pampas' temperate grasslands found?",
+    "match_table": null,
+    "options": [
+      "उत्तरी अमेरिका",
+      "अर्जेंटीना / दक्षिण अमेरिका",
+      "ऑस्ट्रेलिया",
+      "दक्षिण अफ्रीका"
+    ],
+    "ans": 1,
+    "exp": "पम्पास घास के मैदान मुख्यतः अर्जेंटीना व उरुग्वे में फैले हैं।"
+  },
+  {
+    "subject": "Geography / भूगोल",
+    "type": "Statement-Based",
+    "q_hi": "महासागरीय लवणता एवं तापमान के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:<br>1. खुले महासागरों की औसत लवणता लगभग 35 प्रति हजार (35‰) होती है।<br>2. वाष्पीकरण की अधिकता वाले उपोष्ण कटिबंधों में लवणता अपेक्षाकृत अधिक होती है।<br>3. नदियों के मुहाने और ध्रुवीय पिघलती बर्फ वाले क्षेत्रों में लवणता कम पाई जाती है।<br>4. महासागरों में गहराई बढ़ने के साथ तापमान सतह से तल तक समान रूप से बढ़ता जाता है।<br>उपर्युक्त में से कौन-से कथन सही हैं?",
+    "q_en": "Consider ocean salinity and temperature:<br>1. Average salinity of open oceans is around 35‰.<br>2. Subtropics with high evaporation show higher salinity.<br>3. River mouths and melting ice zones have lower salinity.<br>4. Ocean temperature increases uniformly with depth from surface to floor.<br>Which of the statements given above are correct?",
+    "match_table": null,
+    "options": [
+      "केवल 1, 2 और 3 / Only 1, 2 and 3",
+      "केवल 1 और 4 / Only 1 and 4",
+      "केवल 2, 3 और 4 / Only 2, 3 and 4",
+      "1, 2, 3 और 4 सभी / All 1, 2, 3 and 4"
+    ],
+    "ans": 0,
+    "exp": "गहराई बढ़ने के साथ महासागरीय तापमान घटता है।"
+  },
+  {
+    "subject": "Geography / भूगोल",
+    "type": "Statement-Based",
+    "q_hi": "जनसंख्या भूगोल एवं भारत की जनगणना (2011) के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:<br>1. 2011 की जनगणना के अनुसार भारत में केरल का लिंगानुपात और साक्षरता दर सर्वाधिक थी।<br>2. बिहार में जनसंख्या घनत्व राज्यों में सर्वाधिक दर्ज किया गया।<br>3. अरुणाचल प्रदेश में जनसंख्या घनत्व राज्यों में सबसे कम (17 व्यक्ति/वर्ग किमी) था।<br>4. उत्तर प्रदेश जनसंख्या की दृष्टि से भारत का चौथा सबसे बड़ा राज्य था।<br>उपर्युक्त में से कौन-से कथन सही हैं?",
+    "q_en": "Consider Census of India 2011:<br>1. Kerala recorded the highest sex ratio and literacy rate among states.<br>2. Bihar recorded the highest population density among states.<br>3. Arunachal Pradesh recorded the lowest density (17 persons/sq km).<br>4. Uttar Pradesh was the fourth most populous state.<br>Which of the statements given above are correct?",
+    "match_table": null,
+    "options": [
+      "केवल 1, 2 और 3 / Only 1, 2 and 3",
+      "केवल 1 और 4 / Only 1 and 4",
+      "केवल 2, 3 और 4 / Only 2, 3 and 4",
+      "1, 2, 3 और 4 सभी / All 1, 2, 3 and 4"
+    ],
+    "ans": 0,
+    "exp": "उत्तर प्रदेश जनसंख्या की दृष्टि से भारत का प्रथम (सबसे बड़ा) राज्य है।"
+  },
+  {
+    "subject": "Geography / भूगोल",
+    "type": "One-Liner",
+    "q_hi": "'केंद्रीय शुष्क क्षेत्र अनुसंधान संस्थान' (CAZRI) कहाँ स्थित है?",
+    "q_en": "Where is the 'Central Arid Zone Research Institute' (CAZRI) located?",
+    "match_table": null,
+    "options": [
+      "बीकानेर",
+      "जोधपुर (राजस्थान)",
+      "जैसलमेर",
+      "जयपुर"
+    ],
+    "ans": 1,
+    "exp": "CAZRI जोधपुर में स्थित है।"
+  },
+  {
+    "subject": "Geography / भूगोल",
+    "type": "Statement-Based",
+    "q_hi": "भारत की स्थिति एवं विस्तार के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:<br>1. भारत का मुख्य भू-भाग 8°4'N से 37°6'N अक्षांश और 68°7'E से 97°25'E देशांतर के बीच विस्तृत है।<br>2. कर्क रेखा (23°30'N) भारत के 8 राज्यों से होकर गुजरती है।<br>3. क्षेत्रफल की दृष्टि से भारत विश्व का सातवाँ सबसे बड़ा देश है।<br>4. भारत की स्थलीय सीमा की लंबाई लगभग 7,516 किमी और तटीय सीमा की लंबाई लगभग 15,200 किमी है।<br>उपर्युक्त में से कौन-से कथन सही हैं?",
+    "q_en": "Consider India's location and extent:<br>1. Mainland extends between 8°4'N to 37°6'N and 68°7'E to 97°25'E.<br>2. Tropic of Cancer passes through 8 Indian states.<br>3. India is the 7th largest country by area.<br>4. Land frontier is ~7,516 km and coastline is ~15,200 km.<br>Which of the statements given above are correct?",
+    "match_table": null,
+    "options": [
+      "केवल 1, 2 और 3 / Only 1, 2 and 3",
+      "केवल 1 और 4 / Only 1 and 4",
+      "केवल 2, 3 और 4 / Only 2, 3 and 4",
+      "1, 2, 3 और 4 सभी / All 1, 2, 3 and 4"
+    ],
+    "ans": 0,
+    "exp": "भारत की स्थलीय सीमा लगभग 15,200 किमी तथा कुल तटरेखा लगभग 7,516.6 किमी है (कथन 4 में आँकड़े उलट दिए गए हैं)।"
+  },
+  {
+    "subject": "Geography / भूगोल",
+    "type": "One-Liner",
+    "q_hi": "भारत में 'ऑपरेशन फ्लड' (श्वेत क्रांति) का संबंध किसके उत्पादन से है?",
+    "q_en": "'Operation Flood' (White Revolution) in India is associated with the production of:",
+    "match_table": null,
+    "options": [
+      "तिलहन",
+      "दुग्ध उत्पादन / Milk Production",
+      "मत्स्य पालन",
+      "बागवानी"
+    ],
+    "ans": 1,
+    "exp": "डॉ. वर्गीज कुरियन के नेतृत्व में 1970 में दुग्ध उत्पादन बढ़ाने हेतु ऑपरेशन फ्लड प्रारंभ हुआ।"
+  },
+  {
+    "subject": "Geography / भूगोल",
+    "type": "One-Liner",
+    "q_hi": "प्रवाल भित्तियों (Coral Reefs) के विकास के लिए आदर्श समुद्री जल तापमान लगभग कितना होता है?",
+    "q_en": "What is the ideal ocean water temperature for the growth of coral reefs?",
+    "match_table": null,
+    "options": [
+      "5°C – 10°C",
+      "20°C – 25°C (उष्ण स्वच्छ उथला जल)",
+      "0°C – 4°C",
+      "40°C से अधिक"
+    ],
+    "ans": 1,
+    "exp": "प्रवाल जीव उष्णकटिबंधीय स्वच्छ उथले समुद्री जल (लगभग 20°C–25°C) में पनपते हैं।"
+  },
+  {
+    "subject": "Geography / भूगोल",
+    "type": "Statement-Based",
+    "q_hi": "भारत के प्रमुख दर्रों (Passes) के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:<br>1. जोजिला दर्रा श्रीनगर को लेह से जोड़ता है।<br>2. शिपकी ला दर्रा हिमाचल प्रदेश में स्थित है जिससे होकर सतलज नदी भारत में प्रवेश करती है।<br>3. नाथू ला और जेलेप ला सिक्किम राज्य में स्थित प्रमुख दर्रे हैं।<br>4. पालघाट दर्रा जम्मू-कश्मीर को लद्दाख से जोड़ता है।<br>उपर्युक्त में से कौन-से कथन सही हैं?",
+    "q_en": "Consider major mountain passes of India:<br>1. Zoji La connects Srinagar with Leh.<br>2. Shipki La is in Himachal Pradesh through which Sutlej enters India.<br>3. Nathu La and Jelep La are located in Sikkim.<br>4. Palghat gap connects Jammu & Kashmir with Ladakh.<br>Which of the statements given above are correct?",
+    "match_table": null,
+    "options": [
+      "केवल 1, 2 और 3 / Only 1, 2 and 3",
+      "केवल 1 और 4 / Only 1 and 4",
+      "केवल 2, 3 और 4 / Only 2, 3 and 4",
+      "1, 2, 3 और 4 सभी / All 1, 2, 3 and 4"
+    ],
+    "ans": 0,
+    "exp": "पालघाट (पलक्कड़ गैप) पश्चिमी घाट में केरल और तमिलनाडु को जोड़ता है।"
+  },
+  {
+    "subject": "Geography / भूगोल",
+    "type": "Match the Following",
+    "q_hi": "सूची-I (राष्ट्रीय उद्यान) को सूची-II (राज्य) से सुमेलित कीजिए:",
+    "q_en": "Match List-I (National Parks) with List-II (States):",
+    "match_table": [
+      [
+        "A. काजीरंगा / Kaziranga",
+        "1. मध्य प्रदेश / Madhya Pradesh"
+      ],
+      [
+        "B. कान्हा / Kanha",
+        "2. असम / Assam"
+      ],
+      [
+        "C. बांदीपुर / Bandipur",
+        "3. गुजरात / Gujarat"
+      ],
+      [
+        "D. गिर / Gir",
+        "4. कर्नाटक / Karnataka"
+      ]
+    ],
+    "options": [
+      "A-3, B-1, C-4, D-2",
+      "A-2, B-4, C-1, D-3",
+      "A-2, B-1, C-4, D-3",
+      "A-1, B-2, C-3, D-4"
+    ],
+    "ans": 2,
+    "exp": "काजीरंगा — असम; कान्हा — मध्य प्रदेश; बांदीपुर — कर्नाटक; गिर — गुजरात।"
+  },
+  {
+    "subject": "Geography / भूगोल",
+    "type": "One-Liner",
+    "q_hi": "नर्मदा और ताप्ती नदियाँ किस दिशा में प्रवाहित होकर अरब सागर में गिरती हैं?",
+    "q_en": "In which direction do the Narmada and Tapi rivers flow into the Arabian Sea?",
+    "match_table": null,
+    "options": [
+      "उत्तर से दक्षिण",
+      "पूर्व से पश्चिम (भ्रंश घाटी से होकर)",
+      "पश्चिम से पूर्व",
+      "दक्षिण से उत्तर"
+    ],
+    "ans": 1,
+    "exp": "नर्मदा और ताप्ती भ्रंश घाटियों (Rift Valleys) से बहती हुई पश्चिम की ओर अरब सागर में एश्चुअरी बनाती हैं।"
+  },
+  {
+    "subject": "Geography / भूगोल",
+    "type": "One-Liner",
+    "q_hi": "'मैंग्रोव वनस्पति' (ज्वारीय वन) भारत में सर्वाधिक किस क्षेत्र में पाई जाती है?",
+    "q_en": "In which region of India is 'Mangrove Vegetation' (Tidal Forest) most extensively found?",
+    "match_table": null,
+    "options": [
+      "सुंदरबन डेल्टा (पश्चिम बंगाल)",
+      "थार मरुस्थल",
+      "लद्दाख पठार",
+      "मालवा पठार"
+    ],
+    "ans": 0,
+    "exp": "गंगा-ब्रह्मपुत्र डेल्टा का सुंदरबन विश्व का सबसे बड़ा मैंग्रोव वन क्षेत्र है।"
+  },
+  {
+    "subject": "Geography / भूगोल",
+    "type": "One-Liner",
+    "q_hi": "स्वेज नहर किन दो सागरों को आपस में जोड़ती है?",
+    "q_en": "Which two seas are connected by the Suez Canal?",
+    "match_table": null,
+    "options": [
+      "काला सागर व भूमध्य सागर",
+      "भूमध्य सागर व लाल सागर",
+      "कैस्पियन सागर व अरल सागर",
+      "उत्तरी सागर व बाल्टिक सागर"
+    ],
+    "ans": 1,
+    "exp": "मिस्र स्थित स्वेज नहर भूमध्य सागर और लाल सागर को जोड़ती है।"
+  },
+  {
+    "subject": "Geography / भूगोल",
+    "type": "Match the Following",
+    "q_hi": "सूची-I (भौगोलिक सिद्धांत) को सूची-II (प्रतिपादक) से सुमेलित कीजिए:",
+    "q_en": "Match List-I (Geographical Theories) with List-II (Propounders):",
+    "match_table": [
+      [
+        "A. महाद्वीपीय विस्थापन सिद्धांत",
+        "1. क्रिस्टालर / Christaller"
+      ],
+      [
+        "B. केंद्रीय स्थल सिद्धांत (Central Place)",
+        "2. अल्फ्रेड वेगनर / Alfred Wegener"
+      ],
+      [
+        "C. कृषि अवस्थिति सिद्धांत",
+        "3. हैरी हेस / Harry Hess"
+      ],
+      [
+        "D. सागर नितल प्रसरण (Seafloor Spreading)",
+        "4. वॉन थ्यूनेन / Von Thunen"
+      ]
+    ],
+    "options": [
+      "A-3, B-1, C-4, D-2",
+      "A-2, B-4, C-1, D-3",
+      "A-2, B-1, C-4, D-3",
+      "A-1, B-2, C-3, D-4"
+    ],
+    "ans": 2,
+    "exp": "महाद्वीपीय विस्थापन — वेगनर; केंद्रीय स्थल — क्रिस्टालर; कृषि अवस्थिति — वॉन थ्यूनेन; सागर नितल प्रसरण — हैरी हेस।"
+  },
+  {
+    "subject": "Geography / भूगोल",
+    "type": "One-Liner",
+    "q_hi": "भारत का सबसे बड़ा कोयला क्षेत्र 'झरिया' किस राज्य में स्थित है?",
+    "q_en": "In which state is 'Jharia', India's largest coalfield, located?",
+    "match_table": null,
+    "options": [
+      "ओडिशा",
+      "झारखंड / Jharkhand",
+      "छत्तीसगढ़",
+      "पश्चिम बंगाल"
+    ],
+    "ans": 1,
+    "exp": "झारखंड का झरिया कोयला क्षेत्र उच्च कोटि के कोकिंग कोयले के लिए प्रसिद्ध है।"
+  },
+  {
+    "subject": "Geography / भूगोल",
+    "type": "Match the Following",
+    "q_hi": "सूची-I (लौह-इस्पात संयंत्र) को सूची-II (सहयोगी देश/स्थिति) से सुमेलित कीजिए:",
+    "q_en": "Match List-I (Steel Plants) with List-II (Collaborators/Location):",
+    "match_table": [
+      [
+        "A. भिलाई (छत्तीसगढ़)",
+        "1. ब्रिटेन के सहयोग से (पश्चिम बंगाल)"
+      ],
+      [
+        "B. दुर्गापुर (पश्चिम बंगाल)",
+        "2. पूर्व सोवियत संघ (USSR) के सहयोग से"
+      ],
+      [
+        "C. राउरकेला (ओडिशा)",
+        "3. पूर्व सोवियत संघ के सहयोग से (झारखंड)"
+      ],
+      [
+        "D. बोकारो (झारखंड)",
+        "4. जर्मनी के सहयोग से"
+      ]
+    ],
+    "options": [
+      "A-2, B-4, C-1, D-3",
+      "A-2, B-1, C-4, D-3",
+      "A-1, B-2, C-3, D-4",
+      "A-3, B-1, C-4, D-2"
+    ],
+    "ans": 1,
+    "exp": "भिलाई — USSR; दुर्गापुर — ब्रिटेन; राउरकेला — जर्मनी; बोकारो — USSR।"
+  },
+  {
+    "subject": "Geography / भूगोल",
+    "type": "Statement-Based",
+    "q_hi": "भारत के प्रमुख खनिज एवं ऊर्जा संसाधनों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:<br>1. छोटानागपुर पठार को भारत का 'खनिज हृदय स्थल' कहा जाता है।<br>2. बॉक्साइट एल्युमिनियम का प्रमुख अयस्क है जिसके बड़े भंडार ओडिशा में हैं।<br>3. खेतड़ी (राजस्थान) और मलाजखंड (म.प्र.) तांबा उत्पादन के लिए प्रसिद्ध हैं।<br>4. डिगबोई (असम) भारत का सबसे पुराना तेल उत्पादक क्षेत्र है।<br>5. बॉम्बे हाई अरब सागर में स्थित एक प्रमुख अपतटीय पेट्रोलियम क्षेत्र है।<br>उपर्युक्त में से कौन-से कथन सही हैं?",
+    "q_en": "Consider mineral and energy resources of India:<br>1. Chotanagpur Plateau is called the 'Mineral Heartland' of India.<br>2. Bauxite is the chief ore of aluminium with huge reserves in Odisha.<br>3. Khetri and Malanjkhand are famous for copper.<br>4. Digboi (Assam) is India's oldest oil-producing field.<br>5. Bombay High is a major offshore oilfield in the Arabian Sea.<br>Which of the statements given above are correct?",
+    "match_table": null,
+    "options": [
+      "केवल 1, 2, 3 और 4 / Only 1, 2, 3 and 4",
+      "केवल 2, 3 और 5 / Only 2, 3 and 5",
+      "केवल 1, 4 और 5 / Only 1, 4 and 5",
+      "1, 2, 3, 4 और 5 सभी / All 1, 2, 3, 4 and 5"
+    ],
+    "ans": 3,
+    "exp": "सभी पाँचों कथन सही हैं।"
+  },
+  {
+    "subject": "Geography / भूगोल",
+    "type": "One-Liner",
+    "q_hi": "नदी के युवावस्था अपरदन से निर्मित 'वी-आकार की घाटी' के अत्यंत संकरे व गहरे रूप को क्या कहते हैं?",
+    "q_en": "What is the extremely narrow and deep form of a youthful river's V-shaped valley called?",
+    "match_table": null,
+    "options": [
+      "गॉर्ज (Gorge) एवं कैनियन (Canyon)",
+      "गोखुर झील",
+      "जलोढ़ पंख",
+      "डेल्टा"
+    ],
+    "ans": 0,
+    "exp": "कठोर चट्टानों में तीव्र लंबवत कटाव से गॉर्ज व कैनियन बनते हैं।"
+  },
+  {
+    "subject": "Geography / भूगोल",
+    "type": "One-Liner",
+    "q_hi": "भारत और श्रीलंका को पृथक करने वाला जलडमरूमध्य कौन-सा है?",
+    "q_en": "Which strait separates India and Sri Lanka?",
+    "match_table": null,
+    "options": [
+      "पाक जलडमरूमध्य व मन्नार की खाड़ी",
+      "डंकन पास",
+      "10 डिग्री चैनल",
+      "8 डिग्री चैनल"
+    ],
+    "ans": 0,
+    "exp": "पाक जलसंधि भारत (तमिलनाडु) और श्रीलंका के बीच स्थित है।"
+  },
+  {
+    "subject": "Geography / भूगोल",
+    "type": "One-Liner",
+    "q_hi": "रॉकी पर्वत के पूर्वी ढाल से नीचे उतरने वाली गर्म और शुष्क स्थानीय पवन क्या कहलाती है?",
+    "q_en": "What is the warm and dry local wind descending the eastern slopes of the Rockies called?",
+    "match_table": null,
+    "options": [
+      "चिनूक (Chinook / हिमभक्षी)",
+      "फॉन",
+      "मिस्ट्रल",
+      "बोरा"
+    ],
+    "ans": 0,
+    "exp": "चिनूक पवन उत्तरी अमेरिका में बर्फ पिघलाने के कारण 'हिमभक्षी' कहलाती है।"
+  },
+  {
+    "subject": "Geography / भूगोल",
+    "type": "One-Liner",
+    "q_hi": "'लैटेराइट मृदा' (Laterite Soil) का निर्माण मुख्यतः किस प्रक्रिया के परिणामस्वरूप होता है?",
+    "q_en": "'Laterite Soil' is primarily formed as a result of which process?",
+    "match_table": null,
+    "options": [
+      "हिमानी निक्षेपण",
+      "उच्च तापमान एवं भारी वर्षा के कारण तीव्र निक्षालन (Leaching)",
+      "पवन अपरदन",
+      "ज्वालामुखी राख"
+    ],
+    "ans": 1,
+    "exp": "तीव्र निक्षालन से चूना व सिलिका बह जाने और लोहे व एल्युमिनियम के ऑक्साइड शेष रहने से लैटेराइट मृदा बनती है।"
+  },
+  {
+    "subject": "Geography / भूगोल",
+    "type": "Statement-Based",
+    "q_hi": "विश्व कृषि प्रदेशों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:<br>1. चलवासी पशुचारण शुष्क और अर्ध-शुष्क क्षेत्रों में प्रचलित पारंपरिक जीवन निर्वाह प्रणाली है।<br>2. गहन निर्वाह कृषि मानसूनी एशिया के सघन जनसंख्या वाले क्षेत्रों में की जाती है।<br>3. रोपण कृषि में चाय, कॉफी, रबर व कोको जैसी नकदी फसलें उगाई जाती हैं।<br>4. भूमध्यसागरीय कृषि मुख्यतः गन्ने और जूट के उत्पादन के लिए प्रसिद्ध है।<br>उपर्युक्त में से कौन-से कथन सही हैं?",
+    "q_en": "Consider world agricultural regions:<br>1. Nomadic herding is practised in arid and semi-arid regions.<br>2. Intensive subsistence agriculture dominates densely populated Monsoon Asia.<br>3. Plantation agriculture cultivates cash crops like tea, coffee, rubber and cocoa.<br>4. Mediterranean agriculture is mainly famous for sugarcane and jute.<br>Which of the statements given above are correct?",
+    "match_table": null,
+    "options": [
+      "केवल 1, 2 और 3 / Only 1, 2 and 3",
+      "केवल 1 और 4 / Only 1 and 4",
+      "केवल 2, 3 और 4 / Only 2, 3 and 4",
+      "1, 2, 3 और 4 सभी / All 1, 2, 3 and 4"
+    ],
+    "ans": 0,
+    "exp": "भूमध्यसागरीय कृषि अंगूर, जैतून, अंजीर व खट्टे फलों की बागवानी के लिए प्रसिद्ध है।"
+  },
+  {
+    "subject": "Geography / भूगोल",
+    "type": "One-Liner",
+    "q_hi": "किस ग्रह को पृथ्वी की 'जुड़वाँ बहन' (Earth's Twin) कहा जाता है?",
+    "q_en": "Which planet is known as 'Earth's Twin'?",
+    "match_table": null,
+    "options": [
+      "मंगल / Mars",
+      "शुक्र / Venus",
+      "बुध / Mercury",
+      "बृहस्पति / Jupiter"
+    ],
+    "ans": 1,
+    "exp": "आकार और द्रव्यमान में पृथ्वी के लगभग समान होने के कारण शुक्र को पृथ्वी की जुड़वाँ बहन कहते हैं।"
+  },
+  {
+    "subject": "Geography / भूगोल",
+    "type": "One-Liner",
+    "q_hi": "पृथ्वी की आंतरिक संरचना में 'मोहो असंबद्धता' (Moho Discontinuity) किन दो परतों को अलग करती है?",
+    "q_en": "In Earth's interior, the 'Moho Discontinuity' separates which two layers?",
+    "match_table": null,
+    "options": [
+      "भूपर्पटी (Crust) और मेंटल (Mantle)",
+      "ऊपरी मेंटल और निचला मेंटल",
+      "मेंटल और बाह्य क्रोड",
+      "बाह्य क्रोड और आंतरिक क्रोड"
+    ],
+    "ans": 0,
+    "exp": "मोहोरोविसिक असंबद्धता क्रस्ट और मेंटल के बीच सीमा बनाती है।"
+  },
+  {
+    "subject": "Geography / भूगोल",
+    "type": "One-Liner",
+    "q_hi": "अंडमान और निकोबार द्वीप समूह को कौन-सा चैनल अलग करता है?",
+    "q_en": "Which channel separates the Andaman and Nicobar Islands?",
+    "match_table": null,
+    "options": [
+      "8 डिग्री चैनल",
+      "10 डिग्री चैनल (Ten Degree Channel)",
+      "9 डिग्री चैनल",
+      "ग्रैंड चैनल"
+    ],
+    "ans": 1,
+    "exp": "10 डिग्री उत्तरी अक्षांश चैनल लिटिल अंडमान और कार निकोबार को अलग करता है।"
+  },
+  {
+    "subject": "Geography / भूगोल",
+    "type": "Match the Following",
+    "q_hi": "सूची-I (जनजाति) को सूची-II (निवास क्षेत्र) से सुमेलित कीजिए:",
+    "q_en": "Match List-I (Tribes) with List-II (Habitats):",
+    "match_table": [
+      [
+        "A. एस्किमो / Inuit",
+        "1. कालाहारी मरुस्थल"
+      ],
+      [
+        "B. बुशमैन / Bushmen",
+        "2. टुंड्रा प्रदेश (उत्तरी ध्रुवीय क्षेत्र)"
+      ],
+      [
+        "C. पिग्मी / Pygmy",
+        "3. पूर्वी अफ्रीका (केन्या-तंजानिया)"
+      ],
+      [
+        "D. मसाई / Maasai",
+        "4. कांगो बेसिन"
+      ]
+    ],
+    "options": [
+      "A-2, B-4, C-1, D-3",
+      "A-1, B-2, C-3, D-4",
+      "A-2, B-1, C-4, D-3",
+      "A-3, B-1, C-4, D-2"
+    ],
+    "ans": 2,
+    "exp": "एस्किमो — टुंड्रा; बुशमैन — कालाहारी; पिग्मी — कांगो बेसिन; मसाई — पूर्वी अफ्रीका।"
+  },
+  {
+    "subject": "Geography / भूगोल",
+    "type": "Match the Following",
+    "q_hi": "सूची-I (बंदरगाह) को सूची-II (तटीय राज्य) से सुमेलित कीजिए:",
+    "q_en": "Match List-I (Ports) with List-II (Coastal States):",
+    "match_table": [
+      [
+        "A. पारादीप / Paradip",
+        "1. केरल / Kerala"
+      ],
+      [
+        "B. कोच्चि / Kochi",
+        "2. ओडिशा / Odisha"
+      ],
+      [
+        "C. तूतीकोरिन / Tuticorin",
+        "3. आंध्र प्रदेश / Andhra Pradesh"
+      ],
+      [
+        "D. विशाखापत्तनम / Visakhapatnam",
+        "4. तमिलनाडु / Tamil Nadu"
+      ]
+    ],
+    "options": [
+      "A-2, B-4, C-1, D-3",
+      "A-3, B-1, C-4, D-2",
+      "A-1, B-2, C-3, D-4",
+      "A-2, B-1, C-4, D-3"
+    ],
+    "ans": 3,
+    "exp": "पारादीप — ओडिशा; कोच्चि — केरल; तूतीकोरिन — तमिलनाडु; विशाखापत्तनम — आंध्र प्रदेश।"
+  },
+  {
+    "subject": "Geography / भूगोल",
+    "type": "One-Liner",
+    "q_hi": "भारत की मानक मध्याह्न रेखा (82°30' पूर्वी देशांतर) किस नगर के समीप से गुजरती है?",
+    "q_en": "India's Standard Meridian (82°30' East longitude) passes near which town/city?",
+    "match_table": null,
+    "options": [
+      "भोपाल",
+      "मिर्जापुर / नैनी (प्रयागराज)",
+      "नागपुर",
+      "लखनऊ"
+    ],
+    "ans": 1,
+    "exp": "भारतीय मानक समय (IST, GMT+5:30) 82°30'E देशांतर से निर्धारित होता है।"
+  },
+  {
+    "subject": "Geography / भूगोल",
+    "type": "One-Liner",
+    "q_hi": "'रुहर औद्योगिक प्रदेश' (Ruhr Industrial Region) किस देश में स्थित है?",
+    "q_en": "In which country is the 'Ruhr Industrial Region' located?",
+    "match_table": null,
+    "options": [
+      "फ्रांस",
+      "जर्मनी / Germany",
+      "यूनाइटेड किंगडम",
+      "बेल्जियम"
+    ],
+    "ans": 1,
+    "exp": "जर्मनी का रुहर बेसिन कोयला एवं इस्पात उद्योग के लिए विश्व प्रसिद्ध है।"
+  },
+  {
+    "subject": "Geography / भूगोल",
+    "type": "Match the Following",
+    "q_hi": "सूची-I (स्थानीय पवन) को सूची-II (संबंधित क्षेत्र) से सुमेलित कीजिए:",
+    "q_en": "Match List-I (Local Winds) with List-II (Regions):",
+    "match_table": [
+      [
+        "A. फॉन / Foehn",
+        "1. सहारा से भूमध्य सागर की ओर"
+      ],
+      [
+        "B. सिरॉको / Sirocco",
+        "2. आल्प्स पर्वत क्षेत्र (यूरोप)"
+      ],
+      [
+        "C. हरमट्टन / Harmattan",
+        "3. उत्तर भारत का मैदान"
+      ],
+      [
+        "D. लू / Loo",
+        "4. पश्चिम अफ्रीका (गिनी तट — डॉक्टर विंड)"
+      ]
+    ],
+    "options": [
+      "A-2, B-4, C-1, D-3",
+      "A-3, B-1, C-4, D-2",
+      "A-2, B-1, C-4, D-3",
+      "A-1, B-2, C-3, D-4"
+    ],
+    "ans": 2,
+    "exp": "फॉन — आल्प्स; सिरॉको — सहारा से भूमध्य सागर; हरमट्टन — पश्चिम अफ्रीका; लू — उत्तर भारत।"
+  },
+  {
+    "subject": "Geography / भूगोल",
+    "type": "Statement-Based",
+    "q_hi": "चक्रवात और प्रतिचक्रवात के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:<br>1. चक्रवात के केंद्र में निम्न वायुदाब और बाहर की ओर उच्च वायुदाब होता है।<br>2. उत्तरी गोलार्ध में चक्रवाती पवनों की दिशा घड़ी की सुई के विपरीत (Anticlockwise) होती है।<br>3. दक्षिणी गोलार्ध में चक्रवाती पवनें घड़ी की सुई की दिशा (Clockwise) में घूमती हैं।<br>4. प्रतिचक्रवात के केंद्र में उच्च वायुदाब होता है और सामान्यतः स्वच्छ व शांत मौसम रहता है।<br>5. उष्णकटिबंधीय चक्रवात मुख्यतः गर्म महासागरीय सतह (27°C से अधिक) पर उत्पन्न होते हैं।<br>उपर्युक्त में से कौन-से कथन सही हैं?",
+    "q_en": "Consider cyclones and anticyclones:<br>1. Cyclones have low pressure at the centre surrounded by high pressure.<br>2. Cyclonic winds blow anticlockwise in the Northern Hemisphere.<br>3. Cyclonic winds blow clockwise in the Southern Hemisphere.<br>4. Anticyclones have high pressure at the centre with clear, calm weather.<br>5. Tropical cyclones originate over warm oceans (>27°C).<br>Which of the statements given above are correct?",
+    "match_table": null,
+    "options": [
+      "केवल 1, 2, 3 और 4 / Only 1, 2, 3 and 4",
+      "केवल 2, 3 और 5 / Only 2, 3 and 5",
+      "केवल 1, 4 और 5 / Only 1, 4 and 5",
+      "1, 2, 3, 4 और 5 सभी / All 1, 2, 3, 4 and 5"
+    ],
+    "ans": 3,
+    "exp": "सभी पाँचों कथन सही हैं।"
+  },
+  {
+    "subject": "Geography / भूगोल",
+    "type": "Match the Following",
+    "q_hi": "सूची-I (खनिज) को सूची-II (प्रमुख उत्पादक क्षेत्र) से सुमेलित कीजिए:",
+    "q_en": "Match List-I (Minerals) with List-II (Major Producing Areas):",
+    "match_table": [
+      [
+        "A. लौह अयस्क / Iron Ore",
+        "1. कोडरमा व नेल्लोर"
+      ],
+      [
+        "B. अबरख / Mica",
+        "2. बैलाडिला व कुद्रेमुख"
+      ],
+      [
+        "C. मैंगनीज / Manganese",
+        "3. जावर खदान (राजस्थान)"
+      ],
+      [
+        "D. सीसा-जस्ता / Lead-Zinc",
+        "4. बालाघाट व सुंदरगढ़"
+      ]
+    ],
+    "options": [
+      "A-1, B-2, C-3, D-4",
+      "A-2, B-4, C-1, D-3",
+      "A-3, B-1, C-4, D-2",
+      "A-2, B-1, C-4, D-3"
+    ],
+    "ans": 3,
+    "exp": "लौह अयस्क — बैलाडिला/कुद्रेमुख; अबरख — कोडरमा; मैंगनीज — बालाघाट; सीसा-जस्ता — जावर।"
+  },
+  {
+    "subject": "Geography / भूगोल",
+    "type": "Statement-Based",
+    "q_hi": "भारतीय मानसून की क्रियाविधि के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:<br>1. ग्रीष्म ऋतु में उत्तर-पश्चिमी भारत में तीव्र निम्न दाब (ITCZ का उत्तर की ओर खिसकना) बनता है।<br>2. दक्षिणी गोलार्ध की दक्षिण-पूर्वी व्यापारिक पवनें भूमध्य रेखा पार कर दक्षिण-पश्चिमी मानसून बन जाती हैं।<br>3. तमिलनाडु के कोरोमंडल तट पर शीत ऋतु में उत्तर-पूर्वी मानसून से पर्याप्त वर्षा होती है।<br>4. आम्र वर्षा और कालवैसाखी शीत ऋतु की दिसंबर-जनवरी की घटनाएँ हैं।<br>उपर्युक्त में से कौन-से कथन सही हैं?",
+    "q_en": "Consider Indian Monsoon mechanism:<br>1. Intense low pressure develops over NW India in summer with northward shift of ITCZ.<br>2. SE trade winds cross the equator to become SW monsoon.<br>3. Coromandel coast receives winter rainfall from NE monsoon.<br>4. Mango showers and Kalbaisakhi occur in Dec-Jan.<br>Which of the statements given above are correct?",
+    "match_table": null,
+    "options": [
+      "केवल 1, 2 और 3 / Only 1, 2 and 3",
+      "केवल 1 और 4 / Only 1 and 4",
+      "केवल 2, 3 और 4 / Only 2, 3 and 4",
+      "1, 2, 3 और 4 सभी / All 1, 2, 3 and 4"
+    ],
+    "ans": 0,
+    "exp": "आम्र वर्षा व कालवैसाखी मानसून-पूर्व ग्रीष्म ऋतु (अप्रैल-मई) की स्थानीय तूफानी वर्षाएँ हैं।"
+  },
+  {
+    "subject": "Geography / भूगोल",
+    "type": "Statement-Based",
+    "q_hi": "प्रायद्वीपीय भारत की प्रमुख नदियों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:<br>1. गोदावरी प्रायद्वीपीय भारत की सबसे लंबी नदी है जिसे 'दक्षिण गंगा' भी कहा जाता है।<br>2. कृष्णा नदी महाबलेश्वर के निकट से निकलती है और तुंगभद्रा व भीमा इसकी सहायक नदियाँ हैं।<br>3. कावेरी नदी कर्नाटक की ब्रह्मगिरि पहाड़ियों से निकलती है और इसमें दोनों मानसूनों से जल प्राप्त होता है।<br>4. महानदी छत्तीसगढ़ के सिहावा क्षेत्र से निकलकर ओडिशा में डेल्टा बनाती है।<br>5. लूनी नदी राजस्थान की एक अंतःस्थलीय नदी है जो कच्छ के रन में विलीन हो जाती है।<br>उपर्युक्त में से कौन-से कथन सही हैं?",
+    "q_en": "Consider Peninsular rivers of India:<br>1. Godavari is the longest Peninsular river, called 'Dakshin Ganga'.<br>2. Krishna rises near Mahabaleshwar; Tungabhadra and Bhima are tributaries.<br>3. Kaveri rises in Brahmagiri hills and receives water from both monsoons.<br>4. Mahanadi rises in Sihawa (Chhattisgarh) and forms a delta in Odisha.<br>5. Luni is an inland river of Rajasthan disappearing in Rann of Kutch.<br>Which of the statements given above are correct?",
+    "match_table": null,
+    "options": [
+      "केवल 1, 2, 3 और 4 / Only 1, 2, 3 and 4",
+      "केवल 2, 3 और 5 / Only 2, 3 and 5",
+      "केवल 1, 4 और 5 / Only 1, 4 and 5",
+      "1, 2, 3, 4 और 5 सभी / All 1, 2, 3, 4 and 5"
+    ],
+    "ans": 3,
+    "exp": "सभी पाँचों कथन सही हैं।"
+  },
+  {
+    "subject": "Geography / भूगोल",
+    "type": "One-Liner",
+    "q_hi": "पवन अपरदन द्वारा निर्मित छतरीनुमा चट्टानी आकृति को क्या कहा जाता है?",
+    "q_en": "What is the umbrella-shaped rock landform carved by wind abrasion called?",
+    "match_table": null,
+    "options": [
+      "छत्रक शिला / मशरूम रॉक (Mushroom Rock)",
+      "बरखान",
+      "लोएस",
+      "यारडांग"
+    ],
+    "ans": 0,
+    "exp": "मरुस्थल में निचले भाग के अधिक अपघर्षण से छत्रक शिला बनती है।"
+  },
+  {
+    "subject": "Geography / भूगोल",
+    "type": "One-Liner",
+    "q_hi": "'कांडला बंदरगाह' (दीनदयाल बंदरगाह) किस राज्य की तटरेखा पर स्थित एक ज्वारीय बंदरगाह है?",
+    "q_en": "On which state's coastline is 'Kandla Port' (Deendayal Port), a tidal port, located?",
+    "match_table": null,
+    "options": [
+      "महाराष्ट्र",
+      "गुजरात (कच्छ की खाड़ी)",
+      "गोवा",
+      "कर्नाटक"
+    ],
+    "ans": 1,
+    "exp": "कांडला बंदरगाह गुजरात के कच्छ की खाड़ी में स्थित है।"
+  },
+  {
+    "subject": "Geography / भूगोल",
+    "type": "Statement-Based",
+    "q_hi": "पारिस्थितिकी तंत्र एवं जैव-विविधता संरक्षण के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:<br>1. स्व-स्थाने (In-situ) संरक्षण में राष्ट्रीय उद्यान, वन्यजीव अभयारण्य और जीवमंडल आरक्षित क्षेत्र शामिल हैं।<br>2. बाह्य-स्थाने (Ex-situ) संरक्षण में चिड़ियाघर, वनस्पति उद्यान और बीज बैंक आते हैं।<br>3. पश्चिमी घाट और पूर्वी हिमालय भारत के प्रमुख जैव-विविधता हॉटस्पॉट हैं।<br>4. प्रोजेक्ट टाइगर की शुरुआत भारत में 1973 में की गई थी।<br>5. रामसर अभिसमय आर्द्रभूमियों (Wetlands) के संरक्षण से संबंधित है।<br>उपर्युक्त में से कौन-से कथन सही हैं?",
+    "q_en": "Consider ecosystem and biodiversity conservation:<br>1. In-situ conservation includes National Parks, Wildlife Sanctuaries and Biosphere Reserves.<br>2. Ex-situ conservation includes zoos, botanical gardens and seed banks.<br>3. Western Ghats and Eastern Himalayas are major biodiversity hotspots.<br>4. Project Tiger was launched in 1973.<br>5. Ramsar Convention deals with wetland conservation.<br>Which of the statements given above are correct?",
+    "match_table": null,
+    "options": [
+      "केवल 1, 2, 3 और 4 / Only 1, 2, 3 and 4",
+      "केवल 2, 3 और 5 / Only 2, 3 and 5",
+      "केवल 1, 4 और 5 / Only 1, 4 and 5",
+      "1, 2, 3, 4 और 5 सभी / All 1, 2, 3, 4 and 5"
+    ],
+    "ans": 3,
+    "exp": "सभी पाँचों कथन सही हैं।"
+  },
+  {
+    "subject": "Geography / भूगोल",
+    "type": "Statement-Based",
+    "q_hi": "वायुमंडल के संघटन एवं ऊष्मा बजट के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:<br>1. शुष्क वायु में नाइट्रोजन (~78%) और ऑक्सीजन (~21%) सर्वाधिक मात्रा में हैं।<br>2. कार्बन डाइऑक्साइड सौर विकिरण के लिए पारदर्शी परंतु पार्थिव दीर्घ-तरंग विकिरण के लिए अपारदर्शी है।<br>3. जलवाष्प की मात्रा विषुवत रेखा से ध्रुवों की ओर सामान्यतः घटती है।<br>4. धूलकण आर्द्रताग्राही नाभिक (Hygroscopic nuclei) के रूप में संघनन में सहायक होते हैं।<br>5. पृथ्वी का औसत एल्बिडो लगभग 30–35% माना जाता है।<br>उपर्युक्त में से कौन-से कथन सही हैं?",
+    "q_en": "Consider atmospheric composition and heat budget:<br>1. Nitrogen (~78%) and Oxygen (~21%) dominate dry air.<br>2. CO2 is transparent to solar radiation but opaque to terrestrial radiation.<br>3. Water vapour generally decreases from equator to poles.<br>4. Dust particles act as hygroscopic nuclei for condensation.<br>5. Earth's average albedo is roughly 30–35%.<br>Which of the statements given above are correct?",
+    "match_table": null,
+    "options": [
+      "केवल 1, 2, 3 और 4 / Only 1, 2, 3 and 4",
+      "केवल 2, 3 और 5 / Only 2, 3 and 5",
+      "केवल 1, 4 और 5 / Only 1, 4 and 5",
+      "1, 2, 3, 4 और 5 सभी / All 1, 2, 3, 4 and 5"
+    ],
+    "ans": 3,
+    "exp": "सभी पाँचों कथन सही हैं।"
+  },
+  {
+    "subject": "Geography / भूगोल",
+    "type": "Match the Following",
+    "q_hi": "सूची-I (मौसम उपकरण) को सूची-II (मापन) से सुमेलित कीजिए:",
+    "q_en": "Match List-I (Weather Instruments) with List-II (Measurements):",
+    "match_table": [
+      [
+        "A. हाइग्रोमीटर / Hygrometer",
+        "1. पवन वेग / Wind speed"
+      ],
+      [
+        "B. एनीमोमीटर / Anemometer",
+        "2. सापेक्ष आर्द्रता / Relative humidity"
+      ],
+      [
+        "C. बैरोमीटर / Barometer",
+        "3. वर्षा मात्रा / Rainfall"
+      ],
+      [
+        "D. रेनगेज / Rain Gauge",
+        "4. वायुमंडलीय दाब / Atmospheric pressure"
+      ]
+    ],
+    "options": [
+      "A-1, B-2, C-3, D-4",
+      "A-2, B-1, C-4, D-3",
+      "A-2, B-4, C-1, D-3",
+      "A-3, B-1, C-4, D-2"
+    ],
+    "ans": 1,
+    "exp": "हाइग्रोमीटर — आर्द्रता; एनीमोमीटर — पवन वेग; बैरोमीटर — वायुदाब; रेनगेज — वर्षा।"
+  },
+  {
+    "subject": "Geography / भूगोल",
+    "type": "Statement-Based",
+    "q_hi": "उद्योगों की अवस्थिति के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:<br>1. भार-ह्रास वाले कच्चे माल (लौह-अयस्क, चूना पत्थर, गन्ना) पर आधारित उद्योग प्रायः कच्चे माल के स्रोत के निकट लगते हैं।<br>2. अल्फ्रेड वेबर ने न्यूनतम परिवहन लागत के आधार पर 'औद्योगिक अवस्थिति सिद्धांत' दिया।<br>3. जमशेदपुर (TISCO) को कोयला झरिया से और लौह-अयस्क नोआमुंडी/गुरुमहिसानी से प्राप्त होता है।<br>4. सूचना प्रौद्योगिकी (IT) उद्योग को 'फुटलूज उद्योग' की श्रेणी में रखा जाता है।<br>5. डेट्रॉइट (संयुक्त राज्य अमेरिका) ऑटोमोबाइल उद्योग के लिए प्रसिद्ध रहा है।<br>उपर्युक्त में से कौन-से कथन सही हैं?",
+    "q_en": "Consider industrial location:<br>1. Weight-losing raw material industries locate near raw material sources.<br>2. Alfred Weber proposed the Least Transport Cost theory.<br>3. Jamshedpur (TISCO) gets coal from Jharia and iron ore from Noamundi/Gorumahisani.<br>4. Information Technology (IT) is categorized as a footloose industry.<br>5. Detroit (USA) is famous for the automobile industry.<br>Which of the statements given above are correct?",
+    "match_table": null,
+    "options": [
+      "केवल 1, 2, 3 और 4 / Only 1, 2, 3 and 4",
+      "केवल 2, 3 और 5 / Only 2, 3 and 5",
+      "केवल 1, 4 और 5 / Only 1, 4 and 5",
+      "1, 2, 3, 4 और 5 सभी / All 1, 2, 3, 4 and 5"
+    ],
+    "ans": 3,
+    "exp": "सभी पाँचों कथन सही हैं।"
+  },
+  {
+    "subject": "Geography / भूगोल",
+    "type": "Statement-Based",
+    "q_hi": "मानचित्र कला (Cartography) एवं भौगोलिक उपकरणों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:<br>1. समोच्च रेखाएँ (Contours) समुद्र तल से समान ऊँचाई वाले बिंदुओं को मिलाती हैं।<br>2. समदाब रेखाएँ (Isobars) समान वायुदाब वाले स्थानों को मिलाती हैं।<br>3. समवर्षा रेखाएँ (Isohyets) समान वर्षा मात्रा वाले स्थानों को मिलाती हैं।<br>4. GIS का उपयोग केवल भूकंप मापने में होता है, स्थानिक डेटा विश्लेषण में नहीं।<br>उपर्युक्त में से कौन-से कथन सही हैं?",
+    "q_en": "Consider cartography and geographical tools:<br>1. Contours join points of equal elevation above sea level.<br>2. Isobars join places of equal atmospheric pressure.<br>3. Isohyets join places of equal rainfall.<br>4. GIS is used only for measuring earthquakes, not spatial data analysis.<br>Which of the statements given above are correct?",
+    "match_table": null,
+    "options": [
+      "केवल 1, 2 और 3 / Only 1, 2 and 3",
+      "केवल 1 और 4 / Only 1 and 4",
+      "केवल 2, 3 और 4 / Only 2, 3 and 4",
+      "1, 2, 3 और 4 सभी / All 1, 2, 3 and 4"
+    ],
+    "ans": 0,
+    "exp": "GIS स्थानिक (Spatial) डेटा के संग्रहण, विश्लेषण और मानचित्रण का बहुआयामी तंत्र है।"
+  },
+  {
+    "subject": "Civics / नागरिक शास्त्र",
+    "type": "One-Liner",
+    "q_hi": "जॉन लॉक के अनुसार व्यक्ति के तीन प्रमुख 'प्राकृतिक अधिकार' कौन-से हैं?",
+    "q_en": "According to John Locke, what are the three primary 'Natural Rights' of man?",
+    "match_table": null,
+    "options": [
+      "जीवन, स्वतंत्रता और संपत्ति (Life, Liberty and Property)",
+      "शिक्षा, रोजगार और मतदान",
+      "समानता, बंधुत्व और न्याय",
+      "धर्म, भाषा और संस्कृति"
+    ],
+    "ans": 0,
+    "exp": "जॉन लॉक को उदारवाद का जनक माना जाता है; उन्होंने जीवन, स्वतंत्रता और संपत्ति को प्राकृतिक अधिकार बताया।"
+  },
+  {
+    "subject": "Civics / नागरिक शास्त्र",
+    "type": "One-Liner",
+    "q_hi": "'संप्रभुता राज्य की सर्वोच्च इच्छा है'—अद्वैतवादी/कानूनी संप्रभुता सिद्धांत के प्रमुख प्रतिपादक कौन हैं?",
+    "q_en": "Who is the chief exponent of the monistic/legal theory of sovereignty?",
+    "match_table": null,
+    "options": [
+      "जॉन ऑस्टिन (John Austin)",
+      "हेरोल्ड लास्की",
+      "मैकाइवर",
+      "लिंडसे"
+    ],
+    "ans": 0,
+    "exp": "जॉन ऑस्टिन ने 'Lectures on Jurisprudence' में कानूनी/एकलवादी संप्रभुता सिद्धांत प्रस्तुत किया।"
+  },
+  {
+    "subject": "Civics / नागरिक शास्त्र",
+    "type": "Statement-Based",
+    "q_hi": "भारतीय संविधान की प्रमुख समितियों एवं संविधान सभा के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:<br>1. संघ शक्ति समिति और संघ संविधान समिति के अध्यक्ष जवाहरलाल नेहरू थे।<br>2. प्रांतीय संविधान समिति और मौलिक अधिकार व अल्पसंख्यक समिति के अध्यक्ष सरदार वल्लभभाई पटेल थे।<br>3. संचालन समिति और प्रक्रिया नियम समिति के अध्यक्ष डॉ. राजेंद्र प्रसाद थे।<br>4. संविधान सभा की पहली बैठक 9 दिसंबर 1946 को नई दिल्ली में हुई थी।<br>5. संविधान निर्माण में कुल 2 वर्ष, 11 माह और 18 दिन का समय लगा।<br>उपर्युक्त में से कौन-से कथन सही हैं?",
+    "q_en": "Consider Constituent Assembly and its Committees:<br>1. Jawaharlal Nehru chaired Union Powers and Union Constitution Committees.<br>2. Sardar Patel chaired Provincial Constitution and Fundamental Rights/Minorities Committees.<br>3. Dr. Rajendra Prasad chaired Steering and Rules of Procedure Committees.<br>4. First meeting was held on 9 December 1946.<br>5. Constitution-making took 2 years, 11 months and 18 days.<br>Which of the statements given above are correct?",
+    "match_table": null,
+    "options": [
+      "केवल 1, 2, 3 और 4 / Only 1, 2, 3 and 4",
+      "केवल 2, 3 और 5 / Only 2, 3 and 5",
+      "केवल 1, 4 और 5 / Only 1, 4 and 5",
+      "1, 2, 3, 4 और 5 सभी / All 1, 2, 3, 4 and 5"
+    ],
+    "ans": 3,
+    "exp": "सभी पाँचों कथन सही हैं।"
+  },
+  {
+    "subject": "Civics / नागरिक शास्त्र",
+    "type": "Statement-Based",
+    "q_hi": "स्वतंत्रता (Liberty) की नकारात्मक और सकारात्मक अवधारणा के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:<br>1. नकारात्मक स्वतंत्रता का अर्थ बाहरी प्रतिबंधों का अभाव है (इसाया बर्लिन ने इसकी प्रमुख व्याख्या की)।<br>2. सकारात्मक स्वतंत्रता व्यक्ति के आत्म-विकास और विवेकपूर्ण आत्म-नियंत्रण से जुड़ी है (टी. एच. ग्रीन आदि)।<br>3. कानून और स्वतंत्रता परस्पर विरोधी होने के बजाय एक-दूसरे के पूरक हो सकते हैं।<br>4. स्वच्छंदता (License) का अर्थ है कि व्यक्ति बिना किसी सामाजिक नियम के दूसरों को हानि पहुँचाने के लिए स्वतंत्र है।<br>उपर्युक्त में से कौन-से कथन सही हैं?",
+    "q_en": "Consider Negative and Positive Liberty:<br>1. Negative liberty means absence of external restraints (Isaiah Berlin).<br>2. Positive liberty relates to self-realization and rational self-mastery (T.H. Green).<br>3. Law and liberty can complement rather than contradict each other.<br>4. License is considered true liberty allowing harm to others without rules.<br>Which of the statements given above are correct?",
+    "match_table": null,
+    "options": [
+      "केवल 1, 2 और 3 / Only 1, 2 and 3",
+      "केवल 1 और 4 / Only 1 and 4",
+      "केवल 2, 3 और 4 / Only 2, 3 and 4",
+      "1, 2, 3 और 4 सभी / All 1, 2, 3 and 4"
+    ],
+    "ans": 0,
+    "exp": "स्वच्छंदता को वास्तविक स्वतंत्रता नहीं माना जाता; स्वतंत्रता में दूसरों के समान अधिकारों का सम्मान निहित है।"
+  },
+  {
+    "subject": "Civics / नागरिक शास्त्र",
+    "type": "Statement-Based",
+    "q_hi": "लोकतंत्र (Democracy) के सिद्धांतों एवं प्रकारों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:<br>1. प्रत्यक्ष लोकतंत्र में नागरिक स्वयं कानून निर्माण में भाग लेते हैं।<br>2. अप्रत्यक्ष या प्रतिनिधि लोकतंत्र में जनता अपने निर्वाचित प्रतिनिधियों के माध्यम से शासन करती है।<br>3. स्वतंत्र एवं निष्पक्ष चुनाव, विधि का शासन और नागरिक स्वतंत्रताएँ लोकतंत्र के आधार स्तंभ हैं।<br>4. लोकतंत्र में अल्पसंख्यकों के अधिकारों की कोई संवैधानिक सुरक्षा नहीं होती।<br>उपर्युक्त में से कौन-से कथन सही हैं?",
+    "q_en": "Consider principles and types of Democracy:<br>1. In direct democracy, citizens directly participate in law-making.<br>2. In representative democracy, people govern through elected representatives.<br>3. Free elections, Rule of Law and civil liberties are pillars of democracy.<br>4. Democracy provides no constitutional protection to minority rights.<br>Which of the statements given above are correct?",
+    "match_table": null,
+    "options": [
+      "केवल 1, 2 और 3 / Only 1, 2 and 3",
+      "केवल 1 और 4 / Only 1 and 4",
+      "केवल 2, 3 और 4 / Only 2, 3 and 4",
+      "1, 2, 3 और 4 सभी / All 1, 2, 3 and 4"
+    ],
+    "ans": 0,
+    "exp": "संवैधानिक लोकतंत्र में बहुमत के शासन के साथ अल्पसंख्यकों के अधिकारों का संरक्षण आवश्यक होता है।"
+  },
+  {
+    "subject": "Civics / नागरिक शास्त्र",
+    "type": "Statement-Based",
+    "q_hi": "संप्रभुता के बहुलवादी सिद्धांत के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:<br>1. हेरोल्ड लास्की, मैकाइवर, फिगिस और जी. डी. एच. कोल इसके प्रमुख समर्थक रहे हैं।<br>2. बहुलवाद राज्य को समाज के अन्य संघों के समान एक महत्वपूर्ण संघ मानता है।<br>3. यह ऑस्टिन के निरंकुश व अविभाज्य संप्रभुता सिद्धांत की आलोचना करता है।<br>4. बहुलवाद के अनुसार राज्य की सत्ता पूर्णतः असीमित, निरंकुश और सर्वव्यापी होनी चाहिए।<br>उपर्युक्त में से कौन-से कथन सही हैं?",
+    "q_en": "Consider the Pluralist Theory of Sovereignty:<br>1. Harold Laski, MacIver, Figgis and G.D.H. Cole are key exponents.<br>2. Views the State as one among many associations in society.<br>3. Criticizes Austin's absolute and indivisible sovereignty.<br>4. Advocates unlimited, absolute and omnipotent State power.<br>Which of the statements given above are correct?",
+    "match_table": null,
+    "options": [
+      "केवल 1, 2 और 3 / Only 1, 2 and 3",
+      "केवल 1 और 4 / Only 1 and 4",
+      "केवल 2, 3 और 4 / Only 2, 3 and 4",
+      "1, 2, 3 और 4 सभी / All 1, 2, 3 and 4"
+    ],
+    "ans": 0,
+    "exp": "बहुलवाद राज्य की निरंकुशता के बजाय सत्ता के विकेंद्रीकरण और संघों की स्वायत्तता का समर्थन करता है।"
+  },
+  {
+    "subject": "Civics / नागरिक शास्त्र",
+    "type": "One-Liner",
+    "q_hi": "'आनुपातिक समानता' (Proportional Equality) की अवधारणा किस प्राचीन यूनानी दार्शनिक ने दी थी?",
+    "q_en": "Which ancient Greek philosopher gave the concept of 'Proportional Equality'?",
+    "match_table": null,
+    "options": [
+      "अरस्तू / Aristotle",
+      "सुकरात",
+      "एपिक्यूरस",
+      "जेनो"
+    ],
+    "ans": 0,
+    "exp": "अरस्तू ने कहा कि समानों के साथ समान और असमानों के साथ उनके गुण/योगदान के अनुपात में व्यवहार होना चाहिए।"
+  },
+  {
+    "subject": "Civics / नागरिक शास्त्र",
+    "type": "One-Liner",
+    "q_hi": "गांधीजी के राजनीतिक विचार में 'सर्वोदय' का मुख्य अर्थ क्या है?",
+    "q_en": "What is the core meaning of 'Sarvodaya' in Gandhiji's political thought?",
+    "match_table": null,
+    "options": [
+      "सबका उदय / समाज के अंतिम व्यक्ति सहित सभी का समग्र कल्याण",
+      "केवल बहुसंख्यक वर्ग का कल्याण",
+      "राज्य का पूर्ण केंद्रीकरण",
+      "भारी औद्योगीकरण"
+    ],
+    "ans": 0,
+    "exp": "जॉन रस्किन की पुस्तक 'Unto This Last' से प्रेरित होकर गांधीजी ने सर्वोदय का दर्शन दिया।"
+  },
+  {
+    "subject": "Civics / नागरिक शास्त्र",
+    "type": "One-Liner",
+    "q_hi": "संसद में 'शून्यकाल' (Zero Hour) किस देश की संसदीय नवाचार परंपरा की देन माना जाता है?",
+    "q_en": "'Zero Hour' in Parliament is an innovation originating in which country?",
+    "match_table": null,
+    "options": [
+      "भारत / India",
+      "ब्रिटेन",
+      "अमेरिका",
+      "कनाडा"
+    ],
+    "ans": 0,
+    "exp": "प्रश्नकाल के तुरंत बाद का समय 'शून्यकाल' भारतीय संसदीय प्रणाली की देन है।"
+  },
+  {
+    "subject": "Civics / नागरिक शास्त्र",
+    "type": "Match the Following",
+    "q_hi": "सूची-I (भारतीय राजनीतिक विचारक) को सूची-II (अवधारणा) से सुमेलित कीजिए:",
+    "q_en": "Match List-I (Indian Political Thinkers) with List-II (Concepts):",
+    "match_table": [
+      [
+        "A. जयप्रकाश नारायण",
+        "1. चौखंभा राज्य व सप्तक्रांति"
+      ],
+      [
+        "B. राममनोहर लोहिया",
+        "2. संपूर्ण क्रांति (Total Revolution)"
+      ],
+      [
+        "C. एम. एन. रॉय",
+        "3. एकात्म मानववाद (Integral Humanism)"
+      ],
+      [
+        "D. दीनदयाल उपाध्याय",
+        "4. नव-मानववाद (Radical Humanism)"
+      ]
+    ],
+    "options": [
+      "A-3, B-1, C-4, D-2",
+      "A-2, B-1, C-4, D-3",
+      "A-2, B-4, C-1, D-3",
+      "A-1, B-2, C-3, D-4"
+    ],
+    "ans": 1,
+    "exp": "जे. पी. नारायण — संपूर्ण क्रांति; लोहिया — चौखंभा राज्य; एम. एन. रॉय — नव-मानववाद; दीनदयाल उपाध्याय — एकात्म मानववाद।"
+  },
+  {
+    "subject": "Civics / नागरिक शास्त्र",
+    "type": "Statement-Based",
+    "q_hi": "राज्यपाल (Governor) की शक्तियों एवं स्थिति के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:<br>1. अनुच्छेद 153 के अनुसार प्रत्येक राज्य के लिए एक राज्यपाल होगा।<br>2. अनुच्छेद 213 के अंतर्गत राज्यपाल को विधानमंडल के सत्र में न होने पर अध्यादेश जारी करने की शक्ति है।<br>3. अनुच्छेद 200 के तहत राज्यपाल किसी विधेयक को राष्ट्रपति के विचारार्थ आरक्षित रख सकता है।<br>4. राज्यपाल को भी राष्ट्रपति के समान मृत्युदंड को पूर्णतः क्षमा करने और सैन्य न्यायालय के दंड को माफ करने की शक्ति प्राप्त है।<br>उपर्युक्त में से कौन-से कथन सही हैं?",
+    "q_en": "Consider powers of the Governor:<br>1. Under Art. 153, there shall be a Governor for each State.<br>2. Under Art. 213, Governor can promulgate ordinances during recess of Legislature.<br>3. Under Art. 200, Governor can reserve a bill for President's consideration.<br>4. Governor can pardon a death sentence and court-martial sentences like the President.<br>Which of the statements given above are correct?",
+    "match_table": null,
+    "options": [
+      "केवल 1, 2 और 3 / Only 1, 2 and 3",
+      "केवल 1 और 4 / Only 1 and 4",
+      "केवल 2, 3 और 4 / Only 2, 3 and 4",
+      "1, 2, 3 और 4 सभी / All 1, 2, 3 and 4"
+    ],
+    "ans": 0,
+    "exp": "मृत्युदंड को पूर्णतः क्षमा करने तथा कोर्ट-मार्शल के मामलों में क्षमादान की शक्ति केवल राष्ट्रपति को प्राप्त है।"
+  },
+  {
+    "subject": "Civics / नागरिक शास्त्र",
+    "type": "Match the Following",
+    "q_hi": "सूची-I (महत्वपूर्ण अनुच्छेद) को सूची-II (विषय) से सुमेलित कीजिए:",
+    "q_en": "Match List-I (Articles) with List-II (Subjects):",
+    "match_table": [
+      [
+        "A. अनुच्छेद 112 / Art. 112",
+        "1. सर्वोच्च न्यायालय का परामर्श क्षेत्राधिकार"
+      ],
+      [
+        "B. अनुच्छेद 143 / Art. 143",
+        "2. वार्षिक वित्तीय विवरण (बजट)"
+      ],
+      [
+        "C. अनुच्छेद 356 / Art. 356",
+        "3. अस्पृश्यता का अंत"
+      ],
+      [
+        "D. अनुच्छेद 17 / Art. 17",
+        "4. राज्यों में राष्ट्रपति शासन"
+      ]
+    ],
+    "options": [
+      "A-3, B-1, C-4, D-2",
+      "A-2, B-1, C-4, D-3",
+      "A-1, B-2, C-3, D-4",
+      "A-2, B-4, C-1, D-3"
+    ],
+    "ans": 1,
+    "exp": "अनुच्छेद 112 — बजट; अनुच्छेद 143 — परामर्श क्षेत्राधिकार; अनुच्छेद 356 — राष्ट्रपति शासन; अनुच्छेद 17 — अस्पृश्यता अंत।"
+  },
+  {
+    "subject": "Civics / नागरिक शास्त्र",
+    "type": "Statement-Based",
+    "q_hi": "भारत के प्रधानमंत्री एवं मंत्रिपरिषद के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:<br>1. अनुच्छेद 74 के अनुसार राष्ट्रपति को सहायता और सलाह देने के लिए प्रधानमंत्री के नेतृत्व में मंत्रिपरिषद होगी।<br>2. अनुच्छेद 75 के अनुसार प्रधानमंत्री की नियुक्ति राष्ट्रपति करता है।<br>3. मंत्रिपरिषद सामूहिक रूप से लोकसभा के प्रति उत्तरदायी होती है।<br>4. कोई मंत्री यदि संसद के किसी भी सदन का सदस्य नहीं है, तो वह बिना सदस्य बने 2 वर्ष तक मंत्री रह सकता है।<br>उपर्युक्त में से कौन-से कथन सही हैं?",
+    "q_en": "Consider the Prime Minister and Council of Ministers:<br>1. Art. 74 provides for a Council of Ministers headed by PM to aid and advise the President.<br>2. Under Art. 75, the PM is appointed by the President.<br>3. Council of Ministers is collectively responsible to the Lok Sabha.<br>4. A non-MP can continue as minister for 2 years without getting elected.<br>Which of the statements given above are correct?",
+    "match_table": null,
+    "options": [
+      "केवल 1, 2 और 3 / Only 1, 2 and 3",
+      "केवल 1 और 4 / Only 1 and 4",
+      "केवल 2, 3 और 4 / Only 2, 3 and 4",
+      "1, 2, 3 और 4 सभी / All 1, 2, 3 and 4"
+    ],
+    "ans": 0,
+    "exp": "अनुच्छेद 75(5) के अनुसार वह अधिकतम 6 महीने तक ही बिना संसद सदस्य बने मंत्री रह सकता है।"
+  },
+  {
+    "subject": "Civics / नागरिक शास्त्र",
+    "type": "Statement-Based",
+    "q_hi": "राष्ट्रीय आपातकाल (अनुच्छेद 352) के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:<br>1. इसकी उद्घोषणा युद्ध, बाह्य आक्रमण या सशस्त्र विद्रोह के आधार पर राष्ट्रपति द्वारा की जा सकती है।<br>2. राष्ट्रपति यह घोषणा केवल मंत्रिमंडल (Cabinet) की लिखित सिफारिश प्राप्त होने पर ही कर सकता है।<br>3. आपातकाल की उद्घोषणा को संसद के दोनों सदनों द्वारा 1 माह के भीतर विशेष बहुमत से अनुमोदित होना आवश्यक है।<br>4. राष्ट्रीय आपातकाल के दौरान अनुच्छेद 19 की स्वतंत्रताएँ स्वतः निलंबित हो जाती हैं (यदि आधार युद्ध या बाह्य आक्रमण हो)।<br>5. अनुच्छेद 20 और अनुच्छेद 21 के मौलिक अधिकार राष्ट्रीय आपातकाल के दौरान भी निलंबित नहीं किए जा सकते।<br>उपर्युक्त में से कौन-से कथन सही हैं?",
+    "q_en": "Consider National Emergency (Article 352):<br>1. Proclaimed on grounds of war, external aggression or armed rebellion.<br>2. Requires written recommendation of the Cabinet.<br>3. Must be approved by both Houses within 1 month by special majority.<br>4. Freedoms under Art. 19 are automatically suspended during war/external aggression.<br>5. Rights under Art. 20 and 21 can never be suspended.<br>Which of the statements given above are correct?",
+    "match_table": null,
+    "options": [
+      "केवल 1, 2, 3 और 4 / Only 1, 2, 3 and 4",
+      "केवल 2, 3 और 5 / Only 2, 3 and 5",
+      "केवल 1, 4 और 5 / Only 1, 4 and 5",
+      "1, 2, 3, 4 और 5 सभी / All 1, 2, 3, 4 and 5"
+    ],
+    "ans": 3,
+    "exp": "सभी पाँचों कथन सही हैं।"
+  },
+  {
+    "subject": "Civics / नागरिक शास्त्र",
+    "type": "One-Liner",
+    "q_hi": "भारत के उपराष्ट्रपति के निर्वाचक मंडल में कौन शामिल होते हैं?",
+    "q_en": "Who constitutes the Electoral College for the election of the Vice-President of India?",
+    "match_table": null,
+    "options": [
+      "संसद के दोनों सदनों के सभी (निर्वाचित एवं मनोनीत) सदस्य",
+      "केवल लोकसभा के निर्वाचित सदस्य",
+      "संसद व राज्य विधानसभाओं के निर्वाचित सदस्य",
+      "केवल राज्यसभा के सदस्य"
+    ],
+    "ans": 0,
+    "exp": "अनुच्छेद 66 के अनुसार उपराष्ट्रपति के चुनाव में संसद के दोनों सदनों के सभी सदस्य भाग लेते हैं।"
+  },
+  {
+    "subject": "Civics / नागरिक शास्त्र",
+    "type": "Statement-Based",
+    "q_hi": "महात्मा गांधी के राजनीतिक एवं सामाजिक विचारों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:<br>1. गांधीजी 'साध्य और साधन की पवित्रता' पर बल देते थे।<br>2. 'सत्याग्रह' का अर्थ सत्य के प्रति आग्रह और अहिंसक प्रतिरोध है।<br>3. 'ट्रस्टीशिप' सिद्धांत के अनुसार धनवानों को अपनी अतिरिक्त संपत्ति का समाज के ट्रस्टी के रूप में उपयोग करना चाहिए।<br>4. गांधीजी ग्राम स्वराज और कुटीर उद्योगों के विकेंद्रीकृत विकास के समर्थक थे।<br>5. उन्होंने राज्य को एक 'आत्मविहीन यंत्र' कहा और अहिंसक राज्यविहीन समाज को आदर्श माना।<br>उपर्युक्त में से कौन-से कथन सही हैं?",
+    "q_en": "Consider Mahatma Gandhi's political ideas:<br>1. Emphasized purity of ends and means.<br>2. Satyagraha means insistence on truth and non-violent resistance.<br>3. Trusteeship urges the wealthy to hold surplus wealth in trust for society.<br>4. Advocated Gram Swaraj and decentralized cottage industries.<br>5. Described the State as a 'soulless machine' and idealized a non-violent stateless society.<br>Which of the statements given above are correct?",
+    "match_table": null,
+    "options": [
+      "केवल 1, 2, 3 और 4 / Only 1, 2, 3 and 4",
+      "केवल 2, 3 और 5 / Only 2, 3 and 5",
+      "केवल 1, 4 और 5 / Only 1, 4 and 5",
+      "1, 2, 3, 4 और 5 सभी / All 1, 2, 3, 4 and 5"
+    ],
+    "ans": 3,
+    "exp": "सभी पाँचों कथन सही हैं।"
+  },
+  {
+    "subject": "Civics / नागरिक शास्त्र",
+    "type": "One-Liner",
+    "q_hi": "'समान नागरिक संहिता' (Uniform Civil Code) का उल्लेख संविधान के किस अनुच्छेद में है?",
+    "q_en": "In which Article of the Constitution is 'Uniform Civil Code' mentioned?",
+    "match_table": null,
+    "options": [
+      "अनुच्छेद 41",
+      "अनुच्छेद 44 / Art. 44",
+      "अनुच्छेद 46",
+      "अनुच्छेद 49"
+    ],
+    "ans": 1,
+    "exp": "अनुच्छेद 44 पूरे देश में नागरिकों के लिए समान नागरिक संहिता का प्रयास करने का निर्देश देता है।"
+  },
+  {
+    "subject": "Civics / नागरिक शास्त्र",
+    "type": "One-Liner",
+    "q_hi": "भारतीय संविधान की प्रस्तावना में 'समाजवादी', 'पंथनिरपेक्ष' और 'अखंडता' शब्द किस संशोधन द्वारा जोड़े गए?",
+    "q_en": "By which amendment were 'Socialist', 'Secular' and 'Integrity' added to the Preamble?",
+    "match_table": null,
+    "options": [
+      "42वाँ संविधान संशोधन (1976)",
+      "44वाँ संविधान संशोधन (1978)",
+      "24वाँ संविधान संशोधन (1971)",
+      "1ला संविधान संशोधन (1951)"
+    ],
+    "ans": 0,
+    "exp": "42वें संशोधन अधिनियम, 1976 द्वारा प्रस्तावना में ये तीन शब्द जोड़े गए।"
+  },
+  {
+    "subject": "Civics / नागरिक शास्त्र",
+    "type": "One-Liner",
+    "q_hi": "अंतर-राज्यीय परिषद (Inter-State Council) का गठन किस अनुच्छेद के अंतर्गत किया जाता है?",
+    "q_en": "Under which Article is the Inter-State Council constituted?",
+    "match_table": null,
+    "options": [
+      "अनुच्छेद 262",
+      "अनुच्छेद 263 / Art. 263",
+      "अनुच्छेद 280",
+      "अनुच्छेद 312"
+    ],
+    "ans": 1,
+    "exp": "अनुच्छेद 263 केंद्र-राज्य और अंतर-राज्यीय समन्वय हेतु अंतर-राज्यीय परिषद की व्यवस्था करता है।"
+  },
+  {
+    "subject": "Civics / नागरिक शास्त्र",
+    "type": "Match the Following",
+    "q_hi": "सूची-I (अंतर्राष्ट्रीय संगठन) को सूची-II (मुख्यालय) से सुमेलित कीजिए:",
+    "q_en": "Match List-I (International Organizations) with List-II (Headquarters):",
+    "match_table": [
+      [
+        "A. सार्क (SAARC)",
+        "1. जकार्ता (इंडोनेशिया)"
+      ],
+      [
+        "B. आसियान (ASEAN)",
+        "2. काठमांडू (नेपाल)"
+      ],
+      [
+        "C. यूनेस्को (UNESCO)",
+        "3. न्यूयॉर्क (संयुक्त राज्य अमेरिका)"
+      ],
+      [
+        "D. संयुक्त राष्ट्र मुख्यालय (UN HQ)",
+        "4. पेरिस (फ्रांस)"
+      ]
+    ],
+    "options": [
+      "A-3, B-1, C-4, D-2",
+      "A-1, B-2, C-3, D-4",
+      "A-2, B-1, C-4, D-3",
+      "A-2, B-4, C-1, D-3"
+    ],
+    "ans": 2,
+    "exp": "SAARC — काठमांडू; ASEAN — जकार्ता; UNESCO — पेरिस; UN HQ — न्यूयॉर्क।"
+  },
+  {
+    "subject": "Civics / नागरिक शास्त्र",
+    "type": "One-Liner",
+    "q_hi": "'लोक लेखा समिति' (Public Accounts Committee) में कुल कितने सदस्य होते हैं?",
+    "q_en": "How many total members are there in the 'Public Accounts Committee'?",
+    "match_table": null,
+    "options": [
+      "15",
+      "22 (15 लोकसभा + 7 राज्यसभा)",
+      "30",
+      "25"
+    ],
+    "ans": 1,
+    "exp": "लोक लेखा समिति में 22 सदस्य होते हैं और यह CAG की रिपोर्टों की जाँच करती है।"
+  },
+  {
+    "subject": "Civics / नागरिक शास्त्र",
+    "type": "Match the Following",
+    "q_hi": "सूची-I (संसदीय प्रस्ताव/प्रक्रिया) को सूची-II (अर्थ) से सुमेलित कीजिए:",
+    "q_en": "Match List-I (Parliamentary Terms) with List-II (Meanings):",
+    "match_table": [
+      [
+        "A. स्थगन प्रस्ताव / Adjournment Motion",
+        "1. सदन की बैठक अनिश्चितकाल के लिए समाप्त करना"
+      ],
+      [
+        "B. सत्रावसान / Prorogation",
+        "2. अविलंबनीय लोक महत्व के मामले पर चर्चा"
+      ],
+      [
+        "C. कोरम / गणपूर्ति (Quorum)",
+        "3. अनुदान मांगों में कटौती का प्रस्ताव"
+      ],
+      [
+        "D. कटौती प्रस्ताव / Cut Motion",
+        "4. कुल सदस्य संख्या का 1/10 भाग"
+      ]
+    ],
+    "options": [
+      "A-2, B-4, C-1, D-3",
+      "A-2, B-1, C-4, D-3",
+      "A-3, B-1, C-4, D-2",
+      "A-1, B-2, C-3, D-4"
+    ],
+    "ans": 1,
+    "exp": "स्थगन प्रस्ताव — लोक महत्व चर्चा; सत्रावसान — सत्र समाप्ति; कोरम — 1/10; कटौती प्रस्ताव — अनुदान कटौती।"
+  },
+  {
+    "subject": "Civics / नागरिक शास्त्र",
+    "type": "Statement-Based",
+    "q_hi": "भारतीय संविधान की प्रस्तावना (Preamble) के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:<br>1. यह जवाहरलाल नेहरू द्वारा प्रस्तुत 'उद्देश्य प्रस्ताव' पर आधारित है।<br>2. इसमें न्याय (सामाजिक, आर्थिक और राजनीतिक), स्वतंत्रता, समता और बंधुत्व के आदर्श निहित हैं।<br>3. केशवानंद भारती वाद (1973) में सर्वोच्च न्यायालय ने माना कि प्रस्तावना संविधान का अभिन्न अंग है।<br>4. प्रस्तावना न्यायालय में सीधे प्रवर्तनीय (Justiciable) नहीं है।<br>5. इसमें अब तक केवल एक बार (42वें संशोधन, 1976 द्वारा) संशोधन किया गया है।<br>उपर्युक्त में से कौन-से कथन सही हैं?",
+    "q_en": "Consider the Preamble of the Indian Constitution:<br>1. Based on Nehru's Objectives Resolution.<br>2. Enshrines Justice, Liberty, Equality and Fraternity.<br>3. Kesavananda Bharati case (1973) held it to be an integral part of the Constitution.<br>4. It is not directly enforceable in courts.<br>5. Amended only once so far (42nd Amendment, 1976).<br>Which of the statements given above are correct?",
+    "match_table": null,
+    "options": [
+      "केवल 1, 2, 3 और 4 / Only 1, 2, 3 and 4",
+      "केवल 2, 3 और 5 / Only 2, 3 and 5",
+      "केवल 1, 4 और 5 / Only 1, 4 and 5",
+      "1, 2, 3, 4 और 5 सभी / All 1, 2, 3, 4 and 5"
+    ],
+    "ans": 3,
+    "exp": "सभी पाँचों कथन सही हैं।"
+  },
+  {
+    "subject": "Civics / नागरिक शास्त्र",
+    "type": "One-Liner",
+    "q_hi": "भारत के नियंत्रक एवं महालेखा परीक्षक (CAG) की नियुक्ति किस अनुच्छेद के अंतर्गत की जाती है?",
+    "q_en": "Under which Article is the Comptroller and Auditor General (CAG) of India appointed?",
+    "match_table": null,
+    "options": [
+      "अनुच्छेद 148 / Art. 148",
+      "अनुच्छेद 153",
+      "अनुच्छेद 165",
+      "अनुच्छेद 280"
+    ],
+    "ans": 0,
+    "exp": "अनुच्छेद 148 के तहत राष्ट्रपति द्वारा CAG की नियुक्ति होती है।"
+  },
+  {
+    "subject": "Civics / नागरिक शास्त्र",
+    "type": "One-Liner",
+    "q_hi": "86वें संविधान संशोधन अधिनियम (2002) द्वारा कौन-सा नया अनुच्छेद जोड़कर शिक्षा को मौलिक अधिकार बनाया गया?",
+    "q_en": "Which Article was inserted by the 86th Amendment (2002) making education a Fundamental Right?",
+    "match_table": null,
+    "options": [
+      "अनुच्छेद 21-क / Art. 21-A",
+      "अनुच्छेद 19-क",
+      "अनुच्छेद 30-क",
+      "अनुच्छेद 32-क"
+    ],
+    "ans": 0,
+    "exp": "अनुच्छेद 21-A 6 से 14 वर्ष के बच्चों की शिक्षा को मौलिक अधिकार का दर्जा देता है।"
+  },
+  {
+    "subject": "Civics / नागरिक शास्त्र",
+    "type": "One-Liner",
+    "q_hi": "भारतीय संविधान में 'मौलिक कर्तव्य' (अनुच्छेद 51-क) किस समिति की सिफारिश पर शामिल किए गए?",
+    "q_en": "On whose recommendation were Fundamental Duties (Art. 51-A) added to the Indian Constitution?",
+    "match_table": null,
+    "options": [
+      "सरदार स्वर्ण सिंह समिति",
+      "सरकारिया आयोग",
+      "राजमन्नार समिति",
+      "कोठारी आयोग"
+    ],
+    "ans": 0,
+    "exp": "स्वर्ण सिंह समिति की अनुशंसा पर 42वें संशोधन (1976) से भाग 4-क जोड़ा गया।"
+  },
+  {
+    "subject": "Civics / नागरिक शास्त्र",
+    "type": "One-Liner",
+    "q_hi": "भारत में 'अखिल भारतीय सेवाओं' (All India Services) के सृजन का अधिकार किसे प्राप्त है?",
+    "q_en": "Who has the authority to create new 'All India Services' in India?",
+    "match_table": null,
+    "options": [
+      "राज्यसभा के 2/3 बहुमत प्रस्ताव के आधार पर संसद को (अनुच्छेद 312)",
+      "केवल राष्ट्रपति के अध्यादेश को",
+      "केवल सर्वोच्च न्यायालय को",
+      "नीति आयोग को"
+    ],
+    "ans": 0,
+    "exp": "अनुच्छेद 312 के तहत राज्यसभा विशेष बहुमत से प्रस्ताव पारित कर नई अखिल भारतीय सेवा के सृजन का मार्ग खोलती है।"
+  },
+  {
+    "subject": "Civics / नागरिक शास्त्र",
+    "type": "Statement-Based",
+    "q_hi": "राज्यसभा (Council of States) की शक्तियों एवं संरचना के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:<br>1. राज्यसभा एक स्थायी सदन है जिसका कभी विघटन नहीं होता, इसके एक-तिहाई सदस्य प्रति दूसरे वर्ष सेवानिवृत्त होते हैं।<br>2. भारत का उपराष्ट्रपति राज्यसभा का पदेन सभापति होता है।<br>3. राज्यसभा की अधिकतम निर्धारित सदस्य संख्या 250 है।<br>4. धन विधेयक को राज्यसभा अधिकतम 14 दिनों तक रोक सकती है।<br>5. अनुच्छेद 249 और अनुच्छेद 312 के अंतर्गत राज्यसभा को विशेष अनन्य शक्तियाँ प्राप्त हैं।<br>उपर्युक्त में से कौन-से कथन सही हैं?",
+    "q_en": "Consider Rajya Sabha:<br>1. Permanent house not subject to dissolution; one-third members retire every second year.<br>2. Vice-President of India is ex-officio Chairman.<br>3. Maximum strength is fixed at 250.<br>4. Can detain a Money Bill for at most 14 days.<br>5. Enjoys special exclusive powers under Art. 249 and Art. 312.<br>Which of the statements given above are correct?",
+    "match_table": null,
+    "options": [
+      "केवल 1, 2, 3 और 4 / Only 1, 2, 3 and 4",
+      "केवल 2, 3 और 5 / Only 2, 3 and 5",
+      "केवल 1, 4 और 5 / Only 1, 4 and 5",
+      "1, 2, 3, 4 और 5 सभी / All 1, 2, 3, 4 and 5"
+    ],
+    "ans": 3,
+    "exp": "सभी पाँचों कथन सही हैं।"
+  },
+  {
+    "subject": "Civics / नागरिक शास्त्र",
+    "type": "One-Liner",
+    "q_hi": "गुटनिरपेक्ष आंदोलन (NAM) का प्रथम शिखर सम्मेलन 1961 में कहाँ आयोजित हुआ था?",
+    "q_en": "Where was the first summit of the Non-Aligned Movement (NAM) held in 1961?",
+    "match_table": null,
+    "options": [
+      "बेलग्रेड (यूगोस्लाविया) / Belgrade",
+      "नई दिल्ली",
+      "काहिरा",
+      "बांडुंग"
+    ],
+    "ans": 0,
+    "exp": "1961 में बेलग्रेड में नेहरू, नासिर, टीटो आदि नेताओं के नेतृत्व में प्रथम NAM सम्मेलन हुआ।"
+  },
+  {
+    "subject": "Civics / नागरिक शास्त्र",
+    "type": "Match the Following",
+    "q_hi": "सूची-I (रिट / लेख) को सूची-II (शाब्दिक अर्थ) से सुमेलित कीजिए:",
+    "q_en": "Match List-I (Writs) with List-II (Literal Meanings):",
+    "match_table": [
+      [
+        "A. बंदी प्रत्यक्षीकरण / Habeas Corpus",
+        "1. हम आदेश देते हैं / We command"
+      ],
+      [
+        "B. परमादेश / Mandamus",
+        "2. सशरीर प्रस्तुत किया जाए / To have the body"
+      ],
+      [
+        "C. अधिकार पृच्छा / Quo Warranto",
+        "3. मना करना / To forbid"
+      ],
+      [
+        "D. प्रतिषेध / Prohibition",
+        "4. किस प्राधिकार से / By what authority"
+      ]
+    ],
+    "options": [
+      "A-1, B-2, C-3, D-4",
+      "A-3, B-1, C-4, D-2",
+      "A-2, B-4, C-1, D-3",
+      "A-2, B-1, C-4, D-3"
+    ],
+    "ans": 3,
+    "exp": "Habeas Corpus — सशरीर प्रस्तुत करना; Mandamus — हम आदेश देते हैं; Quo Warranto — किस प्राधिकार से; Prohibition — मना करना।"
+  },
+  {
+    "subject": "Civics / नागरिक शास्त्र",
+    "type": "One-Liner",
+    "q_hi": "राज्य की उत्पत्ति का कौन-सा सिद्धांत सबसे अधिक वैज्ञानिक और सर्वमान्य माना जाता है?",
+    "q_en": "Which theory of the origin of the State is considered most scientific and widely accepted?",
+    "match_table": null,
+    "options": [
+      "दैवी उत्पत्ति सिद्धांत",
+      "ऐतिहासिक / विकासवादी सिद्धांत (Historical/Evolutionary Theory)",
+      "शक्ति सिद्धांत",
+      "पितृसत्तात्मक सिद्धांत"
+    ],
+    "ans": 1,
+    "exp": "विकासवादी सिद्धांत के अनुसार राज्य रक्त संबंध, धर्म, शक्ति, आर्थिक व राजनीतिक चेतना के क्रमिक विकास का परिणाम है।"
+  },
+  {
+    "subject": "Civics / नागरिक शास्त्र",
+    "type": "Match the Following",
+    "q_hi": "सूची-I (संवैधानिक संशोधन) को सूची-II (प्रावधान) से सुमेलित कीजिए:",
+    "q_en": "Match List-I (Constitutional Amendments) with List-II (Provisions):",
+    "match_table": [
+      [
+        "A. 1ला संशोधन (1951)",
+        "1. मतदान आयु 21 से घटाकर 18 वर्ष"
+      ],
+      [
+        "B. 61वाँ संशोधन (1988)",
+        "2. 9वीं अनुसूची का समावेश"
+      ],
+      [
+        "C. 86वाँ संशोधन (2002)",
+        "3. ईडब्ल्यूएस (EWS) 10% आरक्षण"
+      ],
+      [
+        "D. 103वाँ संशोधन (2019)",
+        "4. अनुच्छेद 21-क (शिक्षा का अधिकार)"
+      ]
+    ],
+    "options": [
+      "A-1, B-2, C-3, D-4",
+      "A-2, B-4, C-1, D-3",
+      "A-2, B-1, C-4, D-3",
+      "A-3, B-1, C-4, D-2"
+    ],
+    "ans": 2,
+    "exp": "1ला — 9वीं अनुसूची; 61वाँ — मतदान आयु 18; 86वाँ — शिक्षा अधिकार; 103वाँ — EWS आरक्षण।"
+  },
+  {
+    "subject": "Civics / नागरिक शास्त्र",
+    "type": "Statement-Based",
+    "q_hi": "भारत के निर्वाचन आयोग के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:<br>1. यह अनुच्छेद 324 के अंतर्गत एक स्थायी एवं स्वतंत्र संवैधानिक निकाय है।<br>2. यह संसद, राज्य विधानमंडलों, राष्ट्रपति और उपराष्ट्रपति के चुनावों का संचालन करता है।<br>3. मुख्य निर्वाचन आयुक्त को हटाने की प्रक्रिया सर्वोच्च न्यायालय के न्यायाधीश को हटाने की प्रक्रिया के समान है।<br>4. राजनीतिक दलों को मान्यता प्रदान करना और चुनाव चिह्न आवंटित करना इसके प्रमुख कार्यों में शामिल है।<br>5. आदर्श आचार संहिता चुनाव तिथियों की घोषणा के साथ प्रभावी होती है।<br>उपर्युक्त में से कौन-से कथन सही हैं?",
+    "q_en": "Consider Election Commission of India:<br>1. Permanent independent constitutional body under Art. 324.<br>2. Conducts elections to Parliament, State Legislatures, President and Vice-President.<br>3. CEC is removed in the same manner as a Supreme Court judge.<br>4. Recognizes political parties and allots election symbols.<br>5. Model Code of Conduct comes into force on announcement of election schedule.<br>Which of the statements given above are correct?",
+    "match_table": null,
+    "options": [
+      "केवल 1, 2, 3 और 4 / Only 1, 2, 3 and 4",
+      "केवल 2, 3 और 5 / Only 2, 3 and 5",
+      "केवल 1, 4 और 5 / Only 1, 4 and 5",
+      "1, 2, 3, 4 और 5 सभी / All 1, 2, 3, 4 and 5"
+    ],
+    "ans": 3,
+    "exp": "सभी पाँचों कथन सही हैं।"
+  },
+  {
+    "subject": "Civics / नागरिक शास्त्र",
+    "type": "Statement-Based",
+    "q_hi": "73वें संविधान संशोधन अधिनियम (1992) के प्रमुख प्रावधानों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:<br>1. संविधान में भाग-9 और 11वीं अनुसूची (29 विषय) जोड़ी गई।<br>2. पंचायतों का कार्यकाल प्रथम अधिवेशन से 5 वर्ष निर्धारित किया गया।<br>3. महिलाओं के लिए कुल स्थानों में कम से कम एक-तिहाई (1/3) आरक्षण अनिवार्य किया गया।<br>4. प्रत्येक 5 वर्ष में पंचायतों की वित्तीय स्थिति की समीक्षा हेतु राज्य वित्त आयोग के गठन की व्यवस्था हुई।<br>5. पंचायत चुनाव लड़ने के लिए न्यूनतम आयु 21 वर्ष निर्धारित की गई।<br>उपर्युक्त में से कौन-से कथन सही हैं?",
+    "q_en": "Consider the 73rd Constitutional Amendment Act (1992):<br>1. Added Part IX and 11th Schedule (29 subjects).<br>2. Fixed 5-year term for Panchayats.<br>3. Mandated at least one-third reservation for women.<br>4. Provided for State Finance Commission every 5 years.<br>5. Minimum age to contest Panchayat elections fixed at 21 years.<br>Which of the statements given above are correct?",
+    "match_table": null,
+    "options": [
+      "केवल 1, 2, 3 और 4 / Only 1, 2, 3 and 4",
+      "केवल 2, 3 और 5 / Only 2, 3 and 5",
+      "केवल 1, 4 और 5 / Only 1, 4 and 5",
+      "1, 2, 3, 4 और 5 सभी / All 1, 2, 3, 4 and 5"
+    ],
+    "ans": 3,
+    "exp": "सभी पाँचों कथन सही हैं।"
+  },
+  {
+    "subject": "Civics / नागरिक शास्त्र",
+    "type": "One-Liner",
+    "q_hi": "भारतीय संविधान के किस अनुच्छेद के अंतर्गत राष्ट्रपति को 'वित्तीय आपातकाल' घोषित करने की शक्ति प्राप्त है?",
+    "q_en": "Under which Article can the President proclaim a 'Financial Emergency'?",
+    "match_table": null,
+    "options": [
+      "अनुच्छेद 352",
+      "अनुच्छेद 360 / Art. 360",
+      "अनुच्छेद 356",
+      "अनुच्छेद 365"
+    ],
+    "ans": 1,
+    "exp": "अनुच्छेद 360 वित्तीय आपातकाल से संबंधित है, जो भारत में अब तक कभी लागू नहीं हुआ है।"
+  },
+  {
+    "subject": "Civics / नागरिक शास्त्र",
+    "type": "Statement-Based",
+    "q_hi": "भारतीय संविधान के स्रोतों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:<br>1. संसदीय शासन प्रणाली, एकल नागरिकता और विधि का शासन ब्रिटेन के संविधान से लिए गए हैं।<br>2. मौलिक अधिकार, न्यायिक पुनर्विलोकन और उपराष्ट्रपति का पद अमेरिका के संविधान से प्रेरित हैं।<br>3. राज्य के नीति निदेशक तत्व (DPSP) आयरलैंड के संविधान से लिए गए हैं।<br>4. समवर्ती सूची और संसद के दोनों सदनों की संयुक्त बैठक का प्रावधान दक्षिण अफ्रीका से लिया गया है।<br>उपर्युक्त में से कौन-से कथन सही हैं?",
+    "q_en": "Consider sources of the Indian Constitution:<br>1. Parliamentary system, single citizenship and Rule of Law from UK.<br>2. Fundamental Rights, Judicial Review and Vice-President from USA.<br>3. DPSP borrowed from Ireland.<br>4. Concurrent List and Joint Sitting borrowed from South Africa.<br>Which of the statements given above are correct?",
+    "match_table": null,
+    "options": [
+      "केवल 1, 2 और 3 / Only 1, 2 and 3",
+      "केवल 1 और 4 / Only 1 and 4",
+      "केवल 2, 3 और 4 / Only 2, 3 and 4",
+      "1, 2, 3 और 4 सभी / All 1, 2, 3 and 4"
+    ],
+    "ans": 0,
+    "exp": "समवर्ती सूची और संयुक्त बैठक ऑस्ट्रेलिया के संविधान से प्रेरित हैं।"
+  },
+  {
+    "subject": "Civics / नागरिक शास्त्र",
+    "type": "Statement-Based",
+    "q_hi": "दबाव समूह (Pressure Groups) और राजनीतिक दलों के अंतर के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:<br>1. राजनीतिक दल चुनाव लड़कर प्रत्यक्ष रूप से राजनीतिक सत्ता प्राप्त करने का प्रयास करते हैं।<br>2. दबाव समूह स्वयं चुनाव नहीं लड़ते बल्कि बाहर से सरकारी नीतियों को प्रभावित करते हैं।<br>3. दबाव समूह सामान्यतः किसी विशिष्ट वर्ग या हित का प्रतिनिधित्व करते हैं।<br>4. लोकतांत्रिक व्यवस्था में दबाव समूह पूर्णतः असंवैधानिक और प्रतिबंधित होते हैं।<br>उपर्युक्त में से कौन-से कथन सही हैं?",
+    "q_en": "Consider Pressure Groups vs Political Parties:<br>1. Political parties contest elections to capture political power.<br>2. Pressure groups do not contest elections; they influence policies from outside.<br>3. Pressure groups generally represent specific interests.<br>4. Pressure groups are unconstitutional and banned in democracies.<br>Which of the statements given above are correct?",
+    "match_table": null,
+    "options": [
+      "केवल 1, 2 और 3 / Only 1, 2 and 3",
+      "केवल 1 और 4 / Only 1 and 4",
+      "केवल 2, 3 और 4 / Only 2, 3 and 4",
+      "1, 2, 3 और 4 सभी / All 1, 2, 3 and 4"
+    ],
+    "ans": 0,
+    "exp": "लोकतंत्र में दबाव समूह हित अभिव्यक्ति के वैध माध्यम माने जाते हैं।"
+  },
+  {
+    "subject": "Civics / नागरिक शास्त्र",
+    "type": "Match the Following",
+    "q_hi": "सूची-I (राजनीतिक विचारक) को सूची-II (प्रमुख ग्रंथ) से सुमेलित कीजिए:",
+    "q_en": "Match List-I (Political Thinkers) with List-II (Major Works):",
+    "match_table": [
+      [
+        "A. कार्ल मार्क्स / Karl Marx",
+        "1. ए ग्रामर ऑफ पॉलिटिक्स"
+      ],
+      [
+        "B. हेरोल्ड लास्की / Harold Laski",
+        "2. दास कैपिटल / Das Kapital"
+      ],
+      [
+        "C. जॉन लॉक / John Locke",
+        "3. द रिपब्लिक / The Republic"
+      ],
+      [
+        "D. प्लेटो / Plato",
+        "4. टू ट्रीटाइजेज ऑफ गवर्नमेंट"
+      ]
+    ],
+    "options": [
+      "A-2, B-4, C-1, D-3",
+      "A-1, B-2, C-3, D-4",
+      "A-2, B-1, C-4, D-3",
+      "A-3, B-1, C-4, D-2"
+    ],
+    "ans": 2,
+    "exp": "मार्क्स — दास कैपिटल; लास्की — ए ग्रामर ऑफ पॉलिटिक्स; लॉक — टू ट्रीटाइजेज; प्लेटो — द रिपब्लिक।"
+  },
+  {
+    "subject": "Civics / नागरिक शास्त्र",
+    "type": "One-Liner",
+    "q_hi": "संयुक्त राष्ट्र सुरक्षा परिषद (UN Security Council) में कुल कितने सदस्य होते हैं?",
+    "q_en": "How many total members are there in the UN Security Council?",
+    "match_table": null,
+    "options": [
+      "10",
+      "15 (5 स्थायी + 10 अस्थायी)",
+      "12",
+      "20"
+    ],
+    "ans": 1,
+    "exp": "सुरक्षा परिषद में 5 स्थायी तथा 2 वर्ष के लिए निर्वाचित 10 अस्थायी सदस्य होते हैं।"
+  },
+  {
+    "subject": "Civics / नागरिक शास्त्र",
+    "type": "Match the Following",
+    "q_hi": "सूची-I (आयोग / समिति) को सूची-II (संबंधित क्षेत्र) से सुमेलित कीजिए:",
+    "q_en": "Match List-I (Commissions/Committees) with List-II (Subjects):",
+    "match_table": [
+      [
+        "A. सरकारिया आयोग (1983)",
+        "1. चुनाव सुधार / Electoral Reforms"
+      ],
+      [
+        "B. दिनेश गोस्वामी समिति (1990)",
+        "2. केंद्र-राज्य संबंध / Centre-State Relations"
+      ],
+      [
+        "C. अशोक मेहता समिति (1977)",
+        "3. अन्य पिछड़ा वर्ग (OBC) आरक्षण"
+      ],
+      [
+        "D. मंडल आयोग (1979)",
+        "4. पंचायती राज (द्विस्तरीय सुझाव)"
+      ]
+    ],
+    "options": [
+      "A-3, B-1, C-4, D-2",
+      "A-2, B-4, C-1, D-3",
+      "A-2, B-1, C-4, D-3",
+      "A-1, B-2, C-3, D-4"
+    ],
+    "ans": 2,
+    "exp": "सरकारिया — केंद्र-राज्य; दिनेश गोस्वामी — चुनाव सुधार; अशोक मेहता — पंचायती राज; मंडल — OBC आरक्षण।"
+  },
+  {
+    "subject": "Civics / नागरिक शास्त्र",
+    "type": "Match the Following",
+    "q_hi": "सूची-I (संवैधानिक स्रोत) को सूची-II (देश) से सुमेलित कीजिए:",
+    "q_en": "Match List-I (Constitutional Features) with List-II (Source Countries):",
+    "match_table": [
+      [
+        "A. मौलिक कर्तव्य / Fundamental Duties",
+        "1. कनाडा / Canada"
+      ],
+      [
+        "B. सशक्त केंद्र के साथ संघीय व्यवस्था",
+        "2. पूर्व सोवियत संघ (USSR)"
+      ],
+      [
+        "C. संविधान संशोधन की प्रक्रिया",
+        "3. जर्मनी (वाइमर संविधान)"
+      ],
+      [
+        "D. आपातकाल में मौलिक अधिकारों का स्थगन",
+        "4. दक्षिण अफ्रीका / South Africa"
+      ]
+    ],
+    "options": [
+      "A-1, B-2, C-3, D-4",
+      "A-2, B-4, C-1, D-3",
+      "A-2, B-1, C-4, D-3",
+      "A-3, B-1, C-4, D-2"
+    ],
+    "ans": 2,
+    "exp": "मौलिक कर्तव्य — USSR; सशक्त केंद्र संघ — कनाडा; संविधान संशोधन — दक्षिण अफ्रीका; आपातकाल स्थगन — जर्मनी।"
+  },
+  {
+    "subject": "Civics / नागरिक शास्त्र",
+    "type": "One-Liner",
+    "q_hi": "सर्वोच्च न्यायालय ने किस ऐतिहासिक वाद में 'संविधान के मूल ढांचे' (Basic Structure Doctrine) का सिद्धांत प्रतिपादित किया?",
+    "q_en": "In which landmark case did the Supreme Court propound the 'Basic Structure Doctrine'?",
+    "match_table": null,
+    "options": [
+      "गोलकनाथ वाद (1967)",
+      "केशवानंद भारती बनाम केरल राज्य (1973)",
+      "मिनर्वा मिल्स वाद (1980)",
+      "ए. के. गोपालन वाद (1950)"
+    ],
+    "ans": 1,
+    "exp": "24 अप्रैल 1973 को 13 न्यायाधीशों की पीठ ने केशवानंद भारती वाद में मूल ढांचे का सिद्धांत दिया।"
+  },
+  {
+    "subject": "Civics / नागरिक शास्त्र",
+    "type": "One-Liner",
+    "q_hi": "संविधान के किस अनुच्छेद में 'ग्राम पंचायतों के संगठन' का निर्देश राज्य को दिया गया है?",
+    "q_en": "Which Article directs the State to organize 'Village Panchayats'?",
+    "match_table": null,
+    "options": [
+      "अनुच्छेद 40 / Art. 40",
+      "अनुच्छेद 44",
+      "अनुच्छेद 48",
+      "अनुच्छेद 50"
+    ],
+    "ans": 0,
+    "exp": "राज्य के नीति निदेशक तत्वों के अंतर्गत अनुच्छेद 40 ग्राम पंचायतों के संगठन से संबंधित है।"
+  },
+  {
+    "subject": "Civics / नागरिक शास्त्र",
+    "type": "One-Liner",
+    "q_hi": "'सप्तांग सिद्धांत' (राज्य के सात अंग: स्वामी, अमात्य, जनपद, दुर्ग, कोष, दंड, मित्र) किस ग्रंथ में वर्णित है?",
+    "q_en": "In which ancient text is the 'Saptanga Theory' of the State described?",
+    "match_table": null,
+    "options": [
+      "कौटिल्य का अर्थशास्त्र / Kautilya's Arthashastra",
+      "मुद्राराक्षस",
+      "मालविकाग्निमित्रम्",
+      "राजतरंगिणी"
+    ],
+    "ans": 0,
+    "exp": "कौटिल्य ने अर्थशास्त्र में राज्य के सात प्रकृतियों (अंगों) का सिद्धांत प्रतिपादित किया।"
+  },
+  {
+    "subject": "Civics / नागरिक शास्त्र",
+    "type": "One-Liner",
+    "q_hi": "'धन विधेयक' (Money Bill) की परिभाषा भारतीय संविधान के किस अनुच्छेद में दी गई है?",
+    "q_en": "In which Article of the Indian Constitution is 'Money Bill' defined?",
+    "match_table": null,
+    "options": [
+      "अनुच्छेद 108",
+      "अनुच्छेद 110 / Art. 110",
+      "अनुच्छेद 112",
+      "अनुच्छेद 117"
+    ],
+    "ans": 1,
+    "exp": "अनुच्छेद 110 में धन विधेयक की परिभाषा है और कोई विधेयक धन विधेयक है या नहीं, इसका अंतिम निर्णय लोकसभा अध्यक्ष करता है।"
+  },
+  {
+    "subject": "Economics / अर्थशास्त्र",
+    "type": "Statement-Based",
+    "q_hi": "अंतर्राष्ट्रीय मुद्रा कोष (IMF) और विश्व बैंक के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:<br>1. दोनों संस्थाओं की स्थापना 1944 के ब्रेटन वुड्स सम्मेलन के परिणामस्वरूप हुई।<br>2. दोनों का मुख्यालय वाशिंगटन डी.सी. (संयुक्त राज्य अमेरिका) में स्थित है।<br>3. IMF सदस्य देशों को अल्पकालीन भुगतान संतुलन संकट से उबरने हेतु सहायता देता है।<br>4. विश्व बैंक मुख्यतः दीर्घकालीन विकासात्मक परियोजनाओं और गरीबी न्यूनीकरण हेतु ऋण देता है।<br>उपर्युक्त में से कौन-से कथन सही हैं?",
+    "q_en": "Consider IMF and World Bank:<br>1. Both were established following the 1944 Bretton Woods Conference.<br>2. Both are headquartered in Washington, D.C.<br>3. IMF assists member countries facing short-term Balance of Payments crises.<br>4. World Bank provides long-term developmental loans and poverty reduction aid.<br>Which of the statements given above are correct?",
+    "match_table": null,
+    "options": [
+      "केवल 1, 2 और 3 / Only 1, 2 and 3",
+      "केवल 1 और 4 / Only 1 and 4",
+      "केवल 2, 3 और 4 / Only 2, 3 and 4",
+      "1, 2, 3 और 4 सभी / All 1, 2, 3 and 4"
+    ],
+    "ans": 3,
+    "exp": "सभी चारों कथन सही हैं।"
+  },
+  {
+    "subject": "Economics / अर्थशास्त्र",
+    "type": "Statement-Based",
+    "q_hi": "एकाधिकार (Monopoly) और कीमत विभेदीकरण के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:<br>1. एकाधिकार बाजार में एक ही विक्रेता होता है और वस्तु का कोई निकट स्थानापन्न नहीं होता।<br>2. एकाधिकारी फर्म का मांग वक्र नीचे की ओर गिरता हुआ (ऋणात्मक ढाल का) होता है।<br>3. कीमत विभेदीकरण में एक ही वस्तु विभिन्न क्रेताओं को अलग-अलग कीमतों पर बेची जाती है।<br>4. एकाधिकार में सीमांत आगम (MR) सदैव औसत आगम (AR) से अधिक होता है।<br>उपर्युक्त में से कौन-से कथन सही हैं?",
+    "q_en": "Consider Monopoly and Price Discrimination:<br>1. Single seller with no close substitutes.<br>2. Downward-sloping demand curve.<br>3. Price discrimination charges different prices to different buyers for the same product.<br>4. Marginal Revenue (MR) is always greater than Average Revenue (AR) in monopoly.<br>Which of the statements given above are correct?",
+    "match_table": null,
+    "options": [
+      "केवल 1, 2 और 3 / Only 1, 2 and 3",
+      "केवल 1 और 4 / Only 1 and 4",
+      "केवल 2, 3 और 4 / Only 2, 3 and 4",
+      "1, 2, 3 और 4 सभी / All 1, 2, 3 and 4"
+    ],
+    "ans": 0,
+    "exp": "गिरते हुए मांग वक्र के कारण एकाधिकार में MR सदैव AR से कम (MR < AR) होता है।"
+  },
+  {
+    "subject": "Economics / अर्थशास्त्र",
+    "type": "Statement-Based",
+    "q_hi": "जनसंख्या सिद्धांतों एवं जनांकिकीय लाभांश के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:<br>1. थॉमस माल्थस के अनुसार जनसंख्या ज्यामितीय दर से और खाद्यान्न अंकगणितीय दर से बढ़ता है।<br>2. 'अनुकूलतम जनसंख्या सिद्धांत' एडविन कैनन आदि अर्थशास्त्रियों से जुड़ा है।<br>3. 'जनांकिकीय लाभांश' कार्यशील आयु वर्ग (15–64 वर्ष) की जनसंख्या में वृद्धि से उत्पन्न आर्थिक विकास की संभावना है।<br>4. भारत की जनगणना प्रत्येक 5 वर्ष के अंतराल पर आयोजित की जाती है।<br>उपर्युक्त में से कौन-से कथन सही हैं?",
+    "q_en": "Consider Population Theories and Demographic Dividend:<br>1. Malthus stated population grows geometrically while food grows arithmetically.<br>2. Optimum Population Theory is associated with Edwin Cannan.<br>3. Demographic Dividend stems from growth in working-age population (15–64 yrs).<br>4. Census of India is conducted every 5 years.<br>Which of the statements given above are correct?",
+    "match_table": null,
+    "options": [
+      "केवल 1, 2 और 3 / Only 1, 2 and 3",
+      "केवल 1 और 4 / Only 1 and 4",
+      "केवल 2, 3 और 4 / Only 2, 3 and 4",
+      "1, 2, 3 और 4 सभी / All 1, 2, 3 and 4"
+    ],
+    "ans": 0,
+    "exp": "भारत में दशकीय जनगणना प्रत्येक 10 वर्ष के अंतराल पर होती है।"
+  },
+  {
+    "subject": "Economics / अर्थशास्त्र",
+    "type": "Match the Following",
+    "q_hi": "सूची-I (समिति) को सूची-II (संबंधित विषय) से सुमेलित कीजिए:",
+    "q_en": "Match List-I (Committees) with List-II (Subjects):",
+    "match_table": [
+      [
+        "A. चेलैया समिति / Chelliah Committee",
+        "1. पूंजी खाता परिवर्तनीयता"
+      ],
+      [
+        "B. तारापोर समिति / Tarapore Committee",
+        "2. कर सुधार (Tax Reforms)"
+      ],
+      [
+        "C. आबिद हुसैन समिति",
+        "3. अप्रत्यक्ष कर / GST ढांचा"
+      ],
+      [
+        "D. विजय केलकर कार्यबल",
+        "4. लघु उद्योग सुधार"
+      ]
+    ],
+    "options": [
+      "A-3, B-1, C-4, D-2",
+      "A-1, B-2, C-3, D-4",
+      "A-2, B-1, C-4, D-3",
+      "A-2, B-4, C-1, D-3"
+    ],
+    "ans": 2,
+    "exp": "चेलैया — कर सुधार; तारापोर — पूंजी खाता परिवर्तनीयता; आबिद हुसैन — लघु उद्योग; विजय केलकर — GST/कर सुधार।"
+  },
+  {
+    "subject": "Economics / अर्थशास्त्र",
+    "type": "One-Liner",
+    "q_hi": "अर्थशास्त्र को 'धन का विज्ञान' (Science of Wealth) किस शास्त्रीय अर्थशास्त्री ने परिभाषित किया?",
+    "q_en": "Which classical economist defined Economics as the 'Science of Wealth'?",
+    "match_table": null,
+    "options": [
+      "एडम स्मिथ / Adam Smith",
+      "अल्फ्रेड मार्शल",
+      "लियोनेल रॉबिंस",
+      "पॉल सैमुअल्सन"
+    ],
+    "ans": 0,
+    "exp": "एडम स्मिथ ने 1776 की अपनी प्रसिद्ध कृति 'The Wealth of Nations' में यह परिभाषा दी।"
+  },
+  {
+    "subject": "Economics / अर्थशास्त्र",
+    "type": "Match the Following",
+    "q_hi": "सूची-I (अर्थशास्त्र का सिद्धांत) को सूची-II (प्रतिपादक) से सुमेलित कीजिए:",
+    "q_en": "Match List-I (Economic Theories) with List-II (Propounders):",
+    "match_table": [
+      [
+        "A. मांग का नियम एवं लोच",
+        "1. जे. एम. कीन्स / J. M. Keynes"
+      ],
+      [
+        "B. प्रभावपूर्ण मांग सिद्धांत",
+        "2. अल्फ्रेड मार्शल / Alfred Marshall"
+      ],
+      [
+        "C. नवप्रवर्तन लाभ सिद्धांत",
+        "3. फ्रैंक नाइट / Frank Knight"
+      ],
+      [
+        "D. अनिश्चितता वहन लाभ सिद्धांत",
+        "4. जोसेफ शुम्पीटर / Joseph Schumpeter"
+      ]
+    ],
+    "options": [
+      "A-1, B-2, C-3, D-4",
+      "A-2, B-4, C-1, D-3",
+      "A-2, B-1, C-4, D-3",
+      "A-3, B-1, C-4, D-2"
+    ],
+    "ans": 2,
+    "exp": "मांग का नियम — मार्शल; प्रभावपूर्ण मांग — कीन्स; नवप्रवर्तन लाभ — शुम्पीटर; अनिश्चितता लाभ — नाइट।"
+  },
+  {
+    "subject": "Economics / अर्थशास्त्र",
+    "type": "One-Liner",
+    "q_hi": "'अवमूल्यन' (Devaluation) का मुख्य उद्देश्य क्या होता है?",
+    "q_en": "What is the primary objective of currency 'Devaluation'?",
+    "match_table": null,
+    "options": [
+      "निर्यात को सस्ता व प्रोत्साहित करना तथा आयात को महंगा कर भुगतान संतुलन सुधारना",
+      "आयात को सस्ता करना",
+      "घरेलू कर बढ़ाना",
+      "विदेशी मुद्रा भंडार घटाना"
+    ],
+    "ans": 0,
+    "exp": "घरेलू मुद्रा का बाह्य मूल्य घटाने से निर्यात प्रतिस्पर्धी बनते हैं।"
+  },
+  {
+    "subject": "Economics / अर्थशास्त्र",
+    "type": "One-Liner",
+    "q_hi": "'तरलता जाल' (Liquidity Trap) की स्थिति में सट्टा मुद्रा मांग वक्र कैसा हो जाता है?",
+    "q_en": "In a 'Liquidity Trap', what is the shape of the speculative money demand curve?",
+    "match_table": null,
+    "options": [
+      "ऊर्ध्वाधर (पूर्णतया बेलोचदार)",
+      "क्षैतिज (पूर्णतया लोचदार)",
+      "ऊपर की ओर उठता हुआ",
+      "ऋणात्मक ढाल का"
+    ],
+    "ans": 1,
+    "exp": "अत्यंत निम्न ब्याज दर पर लोग संपूर्ण अतिरिक्त मुद्रा नकद रूप में रखना चाहते हैं जिससे वक्र क्षैतिज हो जाता है।"
+  },
+  {
+    "subject": "Economics / अर्थशास्त्र",
+    "type": "Statement-Based",
+    "q_hi": "सार्वजनिक वित्त एवं कराधान के सिद्धांतों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:<br>1. एडम स्मिथ ने कराधान के चार प्रसिद्ध नियम—समानता, निश्चितता, सुविधा और मितव्ययिता—प्रतिपादित किए।<br>2. प्रत्यक्ष कर (आयकर, निगम कर) का कराघात और करापात एक ही व्यक्ति पर पड़ता है।<br>3. अप्रत्यक्ष कर (GST, सीमा शुल्क) का भार अंतिम उपभोक्ता पर विवर्तित किया जा सकता है।<br>4. 'शून्य आधारित बजट' (Zero-Based Budgeting) की अवधारणा पीटर पायर से जुड़ी है।<br>5. FRBM अधिनियम 2003 राजकोषीय अनुशासन सुनिश्चित करने हेतु पारित हुआ।<br>उपर्युक्त में से कौन-से कथन सही हैं?",
+    "q_en": "Consider Public Finance and Taxation:<br>1. Adam Smith gave 4 canons of taxation: equality, certainty, convenience, economy.<br>2. Direct taxes have impact and incidence on the same person.<br>3. Indirect taxes can be shifted onto final consumers.<br>4. Zero-Based Budgeting is associated with Peter Pyhrr.<br>5. FRBM Act 2003 aimed at fiscal discipline.<br>Which of the statements given above are correct?",
+    "match_table": null,
+    "options": [
+      "केवल 1, 2, 3 और 4 / Only 1, 2, 3 and 4",
+      "केवल 2, 3 और 5 / Only 2, 3 and 5",
+      "केवल 1, 4 और 5 / Only 1, 4 and 5",
+      "1, 2, 3, 4 और 5 सभी / All 1, 2, 3, 4 and 5"
+    ],
+    "ans": 3,
+    "exp": "सभी पाँचों कथन सही हैं।"
+  },
+  {
+    "subject": "Economics / अर्थशास्त्र",
+    "type": "Match the Following",
+    "q_hi": "सूची-I (अंतर्राष्ट्रीय आर्थिक संगठन) को सूची-II (मुख्य कार्य) से सुमेलित कीजिए:",
+    "q_en": "Match List-I (International Economic Organizations) with List-II (Functions):",
+    "match_table": [
+      [
+        "A. IDA (अंतर्राष्ट्रीय विकास संघ)",
+        "1. बहुपक्षीय व्यापार नियमों का संचालन"
+      ],
+      [
+        "B. WTO (विश्व व्यापार संगठन)",
+        "2. गरीब देशों को रियायती (Soft Loan) सहायता"
+      ],
+      [
+        "C. UNCTAD",
+        "3. विकासशील देशों में निजी क्षेत्र को वित्तपोषण"
+      ],
+      [
+        "D. IFC (अंतर्राष्ट्रीय वित्त निगम)",
+        "4. व्यापार एवं विकास पर संयुक्त राष्ट्र सम्मेलन"
+      ]
+    ],
+    "options": [
+      "A-3, B-1, C-4, D-2",
+      "A-1, B-2, C-3, D-4",
+      "A-2, B-4, C-1, D-3",
+      "A-2, B-1, C-4, D-3"
+    ],
+    "ans": 3,
+    "exp": "IDA — Soft Loan Window; WTO — बहुपक्षीय व्यापार नियम; UNCTAD — व्यापार एवं विकास सम्मेलन; IFC — निजी क्षेत्र वित्तपोषण।"
+  },
+  {
+    "subject": "Economics / अर्थशास्त्र",
+    "type": "Statement-Based",
+    "q_hi": "रिकार्डो के लगान सिद्धांत के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:<br>1. लगान भूमि की मौलिक और अविनाशी शक्तियों के उपयोग के बदले भूस्वामी को दिया जाने वाला भुगतान है।<br>2. यह भूमि की उर्वरता और स्थिति के अंतर (Differential Rent) के कारण उत्पन्न होता है।<br>3. 'सीमांत भूमि' (No-rent land) पर कोई आर्थिक लगान उत्पन्न नहीं होता।<br>4. लगान कीमत का निर्धारक नहीं बल्कि कीमत द्वारा निर्धारित होता है।<br>5. मार्शल ने अल्पकाल में मानव-निर्मित उपकरणों से प्राप्त अधिशेष के लिए 'आभास लगान' (Quasi-Rent) की अवधारणा दी।<br>उपर्युक्त में से कौन-से कथन सही हैं?",
+    "q_en": "Consider Ricardian Theory of Rent:<br>1. Payment for original and indestructible powers of the soil.<br>2. Arises due to differences in fertility and location.<br>3. Marginal (no-rent) land earns zero economic rent.<br>4. Rent is price-determined, not price-determining.<br>5. Marshall introduced 'Quasi-Rent' for short-run surplus from man-made appliances.<br>Which of the statements given above are correct?",
+    "match_table": null,
+    "options": [
+      "केवल 1, 2, 3 और 4 / Only 1, 2, 3 and 4",
+      "केवल 2, 3 और 5 / Only 2, 3 and 5",
+      "केवल 1, 4 और 5 / Only 1, 4 and 5",
+      "1, 2, 3, 4 और 5 सभी / All 1, 2, 3, 4 and 5"
+    ],
+    "ans": 3,
+    "exp": "सभी पाँचों कथन सही हैं।"
+  },
+  {
+    "subject": "Economics / अर्थशास्त्र",
+    "type": "One-Liner",
+    "q_hi": "'प्रच्छन्न बेरोजगारी' (Disguised Unemployment) भारत में मुख्यतः किस क्षेत्र में पाई जाती है?",
+    "q_en": "'Disguised Unemployment' in India is predominantly found in which sector?",
+    "match_table": null,
+    "options": [
+      "कृषि क्षेत्र (ग्रामीण अर्थव्यवस्था)",
+      "सॉफ्टवेयर उद्योग",
+      "विमानन क्षेत्र",
+      "बैंकिंग क्षेत्र"
+    ],
+    "ans": 0,
+    "exp": "कृषि में आवश्यकता से अधिक श्रमिक लगे होने के कारण अतिरिक्त श्रमिकों की सीमांत उत्पादकता शून्य होती है।"
+  },
+  {
+    "subject": "Economics / अर्थशास्त्र",
+    "type": "Statement-Based",
+    "q_hi": "राष्ट्रीय आय की गणना की विधियों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:<br>1. उत्पाद विधि में सभी क्षेत्रों के सकल मूल्य वर्धन (GVA) को जोड़ा जाता है।<br>2. आय विधि में लगान, मजदूरी, ब्याज और लाभ (साधन आय) का योग किया जाता है।<br>3. व्यय विधि में निजी अंतिम उपभोग व्यय, सरकारी अंतिम उपभोग व्यय, सकल पूंजी निर्माण और शुद्ध निर्यात जोड़े जाते हैं।<br>4. वृद्धावस्था पेंशन और छात्रवृत्ति जैसे 'हस्तांतरण भुगतान' राष्ट्रीय आय में शामिल किए जाते हैं।<br>उपर्युक्त में से कौन-से कथन सही हैं?",
+    "q_en": "Consider methods of National Income accounting:<br>1. Product method sums Gross Value Added (GVA) across sectors.<br>2. Income method sums factor incomes (rent, wages, interest, profit).<br>3. Expenditure method sums C + G + I + (X - M).<br>4. Transfer payments like old-age pensions and scholarships are included in National Income.<br>Which of the statements given above are correct?",
+    "match_table": null,
+    "options": [
+      "केवल 1, 2 और 3 / Only 1, 2 and 3",
+      "केवल 1 और 4 / Only 1 and 4",
+      "केवल 2, 3 और 4 / Only 2, 3 and 4",
+      "1, 2, 3 और 4 सभी / All 1, 2, 3 and 4"
+    ],
+    "ans": 0,
+    "exp": "हस्तांतरण भुगतान बिना किसी वर्तमान उत्पादक सेवा के प्राप्त होते हैं, अतः इन्हें राष्ट्रीय आय में शामिल नहीं किया जाता।"
+  },
+  {
+    "subject": "Economics / अर्थशास्त्र",
+    "type": "Match the Following",
+    "q_hi": "सूची-I (मुद्रा समुच्चय) को सूची-II (घटक) से सुमेलित कीजिए:",
+    "q_en": "Match List-I (Money Aggregates) with List-II (Components):",
+    "match_table": [
+      [
+        "A. M1 (संकीर्ण मुद्रा)",
+        "1. M1 + बैंकों की सावधि जमाएँ (व्यापक मुद्रा)"
+      ],
+      [
+        "B. M3 (Broad Money)",
+        "2. जनता के पास करेंसी + मांग जमाएँ + RBI के पास अन्य जमाएँ"
+      ],
+      [
+        "C. M0 (आरक्षित मुद्रा)",
+        "3. M1 + डाकघर बचत बैंक जमाएँ"
+      ],
+      [
+        "D. M2",
+        "4. चलन में करेंसी + RBI के पास बैंकों की जमाएँ + अन्य जमाएँ"
+      ]
+    ],
+    "options": [
+      "A-2, B-4, C-1, D-3",
+      "A-1, B-2, C-3, D-4",
+      "A-2, B-1, C-4, D-3",
+      "A-3, B-1, C-4, D-2"
+    ],
+    "ans": 2,
+    "exp": "M1 — संकीर्ण मुद्रा; M3 — व्यापक मुद्रा; M0 — आरक्षित मुद्रा; M2 — M1 + डाकघर बचत।"
+  },
+  {
+    "subject": "Economics / अर्थशास्त्र",
+    "type": "One-Liner",
+    "q_hi": "'दुर्लभता संबंधी परिभाषा' (अर्थशास्त्र को साध्यों और दुर्लभ साधनों के बीच मानव व्यवहार का अध्ययन) किसने दी?",
+    "q_en": "Who gave the 'Scarcity Definition' of Economics?",
+    "match_table": null,
+    "options": [
+      "जे. एस. मिल",
+      "लियोनेल रॉबिंस / Lionel Robbins",
+      "कीन्स",
+      "पीगू"
+    ],
+    "ans": 1,
+    "exp": "लियोनेल रॉबिंस ने 1932 में दुर्लभता और चयन (Scarcity & Choice) पर आधारित परिभाषा दी।"
+  },
+  {
+    "subject": "Economics / अर्थशास्त्र",
+    "type": "One-Liner",
+    "q_hi": "'ग्रेशम का नियम' (Gresham's Law) मुद्राशास्त्र में क्या बताता है?",
+    "q_en": "What does 'Gresham's Law' state in monetary economics?",
+    "match_table": null,
+    "options": [
+      "बुरी मुद्रा अच्छी मुद्रा को चलन से बाहर कर देती है",
+      "अच्छी मुद्रा बुरी मुद्रा को बाहर कर देती है",
+      "मुद्रा आपूर्ति बढ़ने से ब्याज दर बढ़ती है",
+      "स्वर्ण मानक सदैव स्थिर रहता है"
+    ],
+    "ans": 0,
+    "exp": "समान अंकित मूल्य पर चलन में होने पर लोग अच्छी मुद्रा संचित कर लेते हैं और बुरी मुद्रा प्रचलन में छोड़ देते हैं।"
+  },
+  {
+    "subject": "Economics / अर्थशास्त्र",
+    "type": "Statement-Based",
+    "q_hi": "पूर्ण प्रतियोगिता बाजार (Perfect Competition) की विशेषताओं के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:<br>1. बाजार में क्रेताओं और विक्रेताओं की संख्या बहुत अधिक होती है।<br>2. सभी फर्में समरूप (Homogeneous) वस्तु का उत्पादन करती हैं।<br>3. फर्मों के प्रवेश और बहिर्गमन की पूर्ण स्वतंत्रता होती है।<br>4. क्रेताओं और विक्रेताओं को बाजार दशाओं का पूर्ण ज्ञान होता है।<br>5. दीर्घकाल में पूर्ण प्रतियोगी फर्म केवल 'सामान्य लाभ' अर्जित करती है।<br>उपर्युक्त में से कौन-से कथन सही हैं?",
+    "q_en": "Consider Perfect Competition:<br>1. Large number of buyers and sellers.<br>2. Homogeneous products.<br>3. Free entry and exit of firms.<br>4. Perfect knowledge of market conditions.<br>5. Firms earn only normal profit in the long run.<br>Which of the statements given above are correct?",
+    "match_table": null,
+    "options": [
+      "केवल 1, 2, 3 और 4 / Only 1, 2, 3 and 4",
+      "केवल 2, 3 और 5 / Only 2, 3 and 5",
+      "केवल 1, 4 और 5 / Only 1, 4 and 5",
+      "1, 2, 3, 4 और 5 सभी / All 1, 2, 3, 4 and 5"
+    ],
+    "ans": 3,
+    "exp": "सभी पाँचों कथन सही हैं।"
+  },
+  {
+    "subject": "Economics / अर्थशास्त्र",
+    "type": "Match the Following",
+    "q_hi": "सूची-I (बजट शब्दावली) को सूची-II (अर्थ) से सुमेलित कीजिए:",
+    "q_en": "Match List-I (Budget Terms) with List-II (Meanings):",
+    "match_table": [
+      [
+        "A. पूंजीगत व्यय / Capital Expenditure",
+        "1. वे प्राप्तियाँ जिनसे देयता नहीं बढ़ती (जैसे कर)"
+      ],
+      [
+        "B. राजस्व प्राप्तियाँ / Revenue Receipts",
+        "2. वह व्यय जिससे परिसंपत्तियों का सृजन हो"
+      ],
+      [
+        "C. विनिवेश / Disinvestment",
+        "3. सार्वजनिक ऋण पर वार्षिक ब्याज का भुगतान"
+      ],
+      [
+        "D. ब्याज भुगतान (राजस्व व्यय)",
+        "4. सरकारी उपक्रमों की हिस्सेदारी बेचना"
+      ]
+    ],
+    "options": [
+      "A-3, B-1, C-4, D-2",
+      "A-2, B-1, C-4, D-3",
+      "A-1, B-2, C-3, D-4",
+      "A-2, B-4, C-1, D-3"
+    ],
+    "ans": 1,
+    "exp": "पूंजीगत व्यय — परिसंपत्ति सृजन; राजस्व प्राप्तियाँ — कर आदि; विनिवेश — हिस्सेदारी बेचना; ब्याज भुगतान — राजस्व व्यय।"
+  },
+  {
+    "subject": "Economics / अर्थशास्त्र",
+    "type": "One-Liner",
+    "q_hi": "कीन्स के तरलता अधिमान सिद्धांत के अनुसार मुद्रा मांग के तीन उद्देश्य कौन-से हैं?",
+    "q_en": "According to Keynes' Liquidity Preference Theory, what are the three motives for holding money?",
+    "match_table": null,
+    "options": [
+      "लेन-देन, सतर्कता और सट्टा उद्देश्य",
+      "उपभोग, बचत और निर्यात",
+      "कर, ऋण और निवेश",
+      "उत्पादन, वितरण और विनिमय"
+    ],
+    "ans": 0,
+    "exp": "कीन्स ने मुद्रा की मांग को लेन-देन, सतर्कता और सट्टा उद्देश्यों से जोड़ा।"
+  },
+  {
+    "subject": "Economics / अर्थशास्त्र",
+    "type": "Match the Following",
+    "q_hi": "सूची-I (पंचवर्षीय योजना) को सूची-II (प्रमुख उद्देश्य/मॉडल) से सुमेलित कीजिए:",
+    "q_en": "Match List-I (Five-Year Plans) with List-II (Objectives/Models):",
+    "match_table": [
+      [
+        "A. प्रथम योजना (1951–56)",
+        "1. महालनोबिस मॉडल (भारी उद्योग)"
+      ],
+      [
+        "B. द्वितीय योजना (1956–61)",
+        "2. हैरोड-डोमर मॉडल (कृषि व सिंचाई)"
+      ],
+      [
+        "C. पाँचवीं योजना (1974–78)",
+        "3. तीव्रतर व अधिक समावेशी विकास"
+      ],
+      [
+        "D. ग्यारहवीं योजना (2007–12)",
+        "4. गरीबी उन्मूलन व आत्मनिर्भरता"
+      ]
+    ],
+    "options": [
+      "A-2, B-4, C-1, D-3",
+      "A-3, B-1, C-4, D-2",
+      "A-2, B-1, C-4, D-3",
+      "A-1, B-2, C-3, D-4"
+    ],
+    "ans": 2,
+    "exp": "प्रथम — हैरोड-डोमर; द्वितीय — महालनोबिस; पाँचवीं — गरीबी उन्मूलन; ग्यारहवीं — समावेशी विकास।"
+  },
+  {
+    "subject": "Economics / अर्थशास्त्र",
+    "type": "One-Liner",
+    "q_hi": "भारत में '14 प्रमुख वाणिज्यिक बैंकों का राष्ट्रीयकरण' किस वर्ष किया गया था?",
+    "q_en": "In which year were 14 major commercial banks nationalized in India?",
+    "match_table": null,
+    "options": [
+      "1955",
+      "1969 (19 जुलाई 1969)",
+      "1980",
+      "1991"
+    ],
+    "ans": 1,
+    "exp": "19 जुलाई 1969 को 50 करोड़ रुपये या अधिक जमा वाले 14 बैंकों का राष्ट्रीयकरण हुआ।"
+  },
+  {
+    "subject": "Economics / अर्थशास्त्र",
+    "type": "Match the Following",
+    "q_hi": "सूची-I (बाजार रूप) को सूची-II (विशेषता) से सुमेलित कीजिए:",
+    "q_en": "Match List-I (Market Forms) with List-II (Characteristics):",
+    "match_table": [
+      [
+        "A. एकाधिकारात्मक प्रतियोगिता",
+        "1. एक क्रेता और एक विक्रेता"
+      ],
+      [
+        "B. द्विपक्षीय एकाधिकार",
+        "2. वस्तु विभेदीकरण (Product Differentiation)"
+      ],
+      [
+        "C. पूर्ण प्रतियोगिता",
+        "3. कुछ बड़ी फर्में व परस्पर निर्भरता"
+      ],
+      [
+        "D. अल्पाधिकार (Oligopoly)",
+        "4. समरूप वस्तु व कीमत स्वीकारक फर्म"
+      ]
+    ],
+    "options": [
+      "A-2, B-1, C-4, D-3",
+      "A-2, B-4, C-1, D-3",
+      "A-3, B-1, C-4, D-2",
+      "A-1, B-2, C-3, D-4"
+    ],
+    "ans": 0,
+    "exp": "एकाधिकारात्मक — वस्तु विभेदीकरण; द्विपक्षीय एकाधिकार — एक क्रेता व एक विक्रेता; पूर्ण प्रतियोगिता — समरूप वस्तु; अल्पाधिकार — परस्पर निर्भरता।"
+  },
+  {
+    "subject": "Economics / अर्थशास्त्र",
+    "type": "Statement-Based",
+    "q_hi": "कृषि विपणन एवं ग्रामीण साख के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:<br>1. नाबार्ड (NABARD) की स्थापना 12 जुलाई 1982 को शिवरामन समिति की सिफारिश पर हुई।<br>2. किसान क्रेडिट कार्ड (KCC) योजना 1998 में किसानों को अल्पकालिक ऋण उपलब्ध कराने हेतु शुरू हुई।<br>3. ई-नाम (e-NAM) एक अखिल भारतीय इलेक्ट्रॉनिक व्यापार पोर्टल है जो कृषि उपज मंडियों को जोड़ता है।<br>4. नाबार्ड सीधे आम शहरी नागरिकों के बचत खाते खोलकर व्यक्तिगत कार व गृह ऋण वितरित करता है।<br>उपर्युक्त में से कौन-से कथन सही हैं?",
+    "q_en": "Consider agricultural marketing and rural credit:<br>1. NABARD was established on 12 July 1982 on Sivaraman Committee recommendation.<br>2. Kisan Credit Card (KCC) scheme was launched in 1998.<br>3. e-NAM is a pan-India electronic trading portal networking APMC mandis.<br>4. NABARD directly opens retail savings accounts and gives personal car/home loans.<br>Which of the statements given above are correct?",
+    "match_table": null,
+    "options": [
+      "केवल 1, 2 और 3 / Only 1, 2 and 3",
+      "केवल 1 और 4 / Only 1 and 4",
+      "केवल 2, 3 और 4 / Only 2, 3 and 4",
+      "1, 2, 3 और 4 सभी / All 1, 2, 3 and 4"
+    ],
+    "ans": 0,
+    "exp": "नाबार्ड एक शीर्ष पुनर्वित्त (Refinance) व विकास संस्था है, खुदरा वाणिज्यिक बैंक नहीं।"
+  },
+  {
+    "subject": "Economics / अर्थशास्त्र",
+    "type": "Statement-Based",
+    "q_hi": "मुद्रास्फीति (Inflation) के कारणों एवं प्रभावों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:<br>1. मांग-प्रेरित मुद्रास्फीति तब उत्पन्न होती है जब समग्र मांग समग्र पूर्ति से अधिक हो जाती है।<br>2. लागत-जन्य मुद्रास्फीति कच्चे माल, मजदूरी या ऊर्जा लागतों में वृद्धि से उत्पन्न होती है।<br>3. मुद्रास्फीति के दौरान निश्चित आय वाले वेतनभोगी वर्ग की क्रय शक्ति घटती है।<br>4. सामान्यतः मुद्रास्फीति से ऋणी (Debtor) को लाभ और ऋणदाता (Creditor) को हानि होती है।<br>5. रेंगती हुई मुद्रास्फीति की तुलना में अति-मुद्रास्फीति (Hyperinflation) अर्थव्यवस्था के लिए अत्यंत विनाशकारी होती है।<br>उपर्युक्त में से कौन-से कथन सही हैं?",
+    "q_en": "Consider causes and effects of Inflation:<br>1. Demand-pull inflation arises when aggregate demand exceeds aggregate supply.<br>2. Cost-push inflation arises from rising input/wage costs.<br>3. Fixed-income earners lose purchasing power.<br>4. Debtors generally gain while creditors lose.<br>5. Hyperinflation is far more disruptive than creeping inflation.<br>Which of the statements given above are correct?",
+    "match_table": null,
+    "options": [
+      "केवल 1, 2, 3 और 4 / Only 1, 2, 3 and 4",
+      "केवल 2, 3 और 5 / Only 2, 3 and 5",
+      "केवल 1, 4 और 5 / Only 1, 4 and 5",
+      "1, 2, 3, 4 और 5 सभी / All 1, 2, 3, 4 and 5"
+    ],
+    "ans": 3,
+    "exp": "सभी पाँचों कथन सही हैं।"
+  },
+  {
+    "subject": "Economics / अर्थशास्त्र",
+    "type": "One-Liner",
+    "q_hi": "'किंक्ड डिमांड कर्व' (विकुंचित मांग वक्र) किस बाजार संरचना में कीमत दृढ़ता की व्याख्या करता है?",
+    "q_en": "In which market structure does the 'Kinked Demand Curve' explain price rigidity?",
+    "match_table": null,
+    "options": [
+      "पूर्ण प्रतियोगिता",
+      "अल्पाधिकार (Oligopoly)",
+      "एकाधिकार",
+      "द्विपक्षीय एकाधिकार"
+    ],
+    "ans": 1,
+    "exp": "पॉल स्वीजी ने अल्पाधिकार बाजार में कीमत स्थिरता समझाने हेतु विकुंचित मांग वक्र प्रस्तुत किया।"
+  },
+  {
+    "subject": "Economics / अर्थशास्त्र",
+    "type": "One-Liner",
+    "q_hi": "'सम-उत्पाद वक्र' (Isoquant Curve) क्या दर्शाता है?",
+    "q_en": "What does an 'Isoquant Curve' represent?",
+    "match_table": null,
+    "options": [
+      "दो आगतों (श्रम व पूंजी) के वे विभिन्न संयोग जिनसे समान उत्पादन स्तर प्राप्त होता है",
+      "दो वस्तुओं से समान उपयोगिता",
+      "समान कुल लागत",
+      "अधिकतम लाभ बिंदु"
+    ],
+    "ans": 0,
+    "exp": "सम-उत्पाद वक्र उत्पादन सिद्धांत में समान उत्पादन देने वाले साधन संयोगों को दर्शाता है।"
+  },
+  {
+    "subject": "Economics / अर्थशास्त्र",
+    "type": "One-Liner",
+    "q_hi": "भारत में 'मौद्रिक नीति समिति' (Monetary Policy Committee - MPC) में कुल कितने सदस्य होते हैं?",
+    "q_en": "How many members are there in India's Monetary Policy Committee (MPC)?",
+    "match_table": null,
+    "options": [
+      "4",
+      "6 (3 RBI से + 3 भारत सरकार द्वारा नामित)",
+      "8",
+      "10"
+    ],
+    "ans": 1,
+    "exp": "6 सदस्यीय MPC की अध्यक्षता RBI गवर्नर करते हैं और यह नीतिगत रेपो दर का निर्धारण करती है।"
+  },
+  {
+    "subject": "Economics / अर्थशास्त्र",
+    "type": "One-Liner",
+    "q_hi": "'लाफर वक्र' (Laffer Curve) किसके बीच संबंध प्रदर्शित करता है?",
+    "q_en": "The 'Laffer Curve' shows the relationship between:",
+    "match_table": null,
+    "options": [
+      "कर की दर (Tax Rate) और कुल कर राजस्व (Tax Revenue)",
+      "निर्यात और आयात",
+      "बचत और निवेश",
+      "मुद्रा आपूर्ति और कीमत स्तर"
+    ],
+    "ans": 0,
+    "exp": "लाफर वक्र दर्शाता है कि एक इष्टतम स्तर के बाद कर दर बहुत अधिक बढ़ाने पर कर राजस्व घटने लगता है।"
+  },
+  {
+    "subject": "Economics / अर्थशास्त्र",
+    "type": "One-Liner",
+    "q_hi": "जब कुल उपयोगिता (TU) अधिकतम होती है, तब सीमांत उपयोगिता (MU) का मान कितना होता है?",
+    "q_en": "When Total Utility (TU) is maximum, what is the value of Marginal Utility (MU)?",
+    "match_table": null,
+    "options": [
+      "धनात्मक",
+      "शून्य (Zero)",
+      "ऋणात्मक",
+      "अनंत"
+    ],
+    "ans": 1,
+    "exp": "पूर्ण तृप्ति बिंदु पर TU अधिकतम होती है और MU शून्य हो जाती है।"
+  },
+  {
+    "subject": "Economics / अर्थशास्त्र",
+    "type": "One-Liner",
+    "q_hi": "भारत में 'हरित क्रांति के जनक' के रूप में किसे जाना जाता है?",
+    "q_en": "Who is known as the 'Father of Green Revolution in India'?",
+    "match_table": null,
+    "options": [
+      "डॉ. एम. एस. स्वामीनाथन",
+      "डॉ. वर्गीज कुरियन",
+      "डॉ. नॉर्मन बोरलॉग",
+      "सी. सुब्रमण्यम"
+    ],
+    "ans": 0,
+    "exp": "भारत में उच्च उपज किस्मों के प्रसार व हरित क्रांति के नेतृत्व हेतु डॉ. एम. एस. स्वामीनाथन को जाना जाता है।"
+  },
+  {
+    "subject": "Economics / अर्थशास्त्र",
+    "type": "Statement-Based",
+    "q_hi": "भारत की 1991 की नई आर्थिक नीति (LPG सुधार) के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:<br>1. उदारीकरण के तहत औद्योगिक लाइसेंसिंग प्रणाली को अधिकांश उद्योगों से समाप्त किया गया।<br>2. निजीकरण के तहत सार्वजनिक क्षेत्र के उपक्रमों में विनिवेश और निजी भागीदारी को बढ़ावा दिया गया।<br>3. वैश्वीकरण के तहत आयात शुल्कों में कमी और विदेशी निवेश के नियमों को सरल बनाया गया।<br>4. 1991 के सुधारों के समय भारत के वित्त मंत्री पी. चिदंबरम और प्रधानमंत्री अटल बिहारी वाजपेयी थे।<br>उपर्युक्त में से कौन-से कथन सही हैं?",
+    "q_en": "Consider India's 1991 Economic Reforms (LPG):<br>1. Liberalization abolished industrial licensing for most industries.<br>2. Privatization promoted disinvestment and private participation.<br>3. Globalization reduced tariffs and eased FDI norms.<br>4. P. Chidambaram was Finance Minister and A.B. Vajpayee was PM in July 1991.<br>Which of the statements given above are correct?",
+    "match_table": null,
+    "options": [
+      "केवल 1, 2 और 3 / Only 1, 2 and 3",
+      "केवल 1 और 4 / Only 1 and 4",
+      "केवल 2, 3 और 4 / Only 2, 3 and 4",
+      "1, 2, 3 और 4 सभी / All 1, 2, 3 and 4"
+    ],
+    "ans": 0,
+    "exp": "जुलाई 1991 के आर्थिक सुधारों के समय प्रधानमंत्री पी. वी. नरसिम्हा राव और वित्त मंत्री डॉ. मनमोहन सिंह थे।"
+  },
+  {
+    "subject": "Economics / अर्थशास्त्र",
+    "type": "One-Liner",
+    "q_hi": "'तेंदुलकर समिति' और 'रंगराजन समिति' का संबंध भारत में किस विषय के आकलन से रहा है?",
+    "q_en": "The 'Tendulkar Committee' and 'Rangarajan Committee' were associated with estimating:",
+    "match_table": null,
+    "options": [
+      "गरीबी रेखा एवं निर्धनता आकलन (Poverty Estimation)",
+      "मौद्रिक नीति",
+      "औद्योगिक लाइसेंसिंग",
+      "विदेशी विनिमय दर"
+    ],
+    "ans": 0,
+    "exp": "इन समितियों ने भारत में गरीबी रेखा के निर्धारण हेतु कार्यप्रणाली प्रस्तुत की।"
+  },
+  {
+    "subject": "Economics / अर्थशास्त्र",
+    "type": "One-Liner",
+    "q_hi": "'न्यूनतम समर्थन मूल्य' (MSP) की सिफारिश भारत सरकार को कौन-सी संस्था करती है?",
+    "q_en": "Which body recommends Minimum Support Prices (MSP) to the Government of India?",
+    "match_table": null,
+    "options": [
+      "कृषि लागत एवं मूल्य आयोग (CACP)",
+      "भारतीय खाद्य निगम (FCI)",
+      "नाबार्ड (NABARD)",
+      "नीति आयोग"
+    ],
+    "ans": 0,
+    "exp": "CACP की संस्तुतियों पर आर्थिक मामलों की मंत्रिमंडलीय समिति (CCEA) MSP की घोषणा करती है।"
+  },
+  {
+    "subject": "Economics / अर्थशास्त्र",
+    "type": "Statement-Based",
+    "q_hi": "भारत में गरीबी उन्मूलन एवं रोजगार योजनाओं के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:<br>1. मनरेगा (MGNREGA, 2005) ग्रामीण परिवारों को एक वित्तीय वर्ष में कम से कम 100 दिनों के अकुशल श्रम की गारंटी देता है।<br>2. मनरेगा के तहत लाभार्थियों में कम से कम एक-तिहाई महिलाओं की भागीदारी का प्रावधान है।<br>3. DAY-NRLM स्वयं सहायता समूहों (SHGs) को सशक्त बनाता है।<br>4. प्रधानमंत्री आवास योजना का उद्देश्य सभी के लिए पक्के आवास की सुविधा उपलब्ध कराना है।<br>5. आयुष्मान भारत (PM-JAY) पात्र परिवारों को द्वितीयक व तृतीयक स्वास्थ्य देखभाल हेतु स्वास्थ्य बीमा कवरेज प्रदान करता है।<br>उपर्युक्त में से कौन-से कथन सही हैं?",
+    "q_en": "Consider poverty alleviation and employment schemes in India:<br>1. MGNREGA (2005) guarantees at least 100 days of unskilled wage employment per year.<br>2. At least one-third of MGNREGA beneficiaries must be women.<br>3. DAY-NRLM empowers rural Self-Help Groups (SHGs).<br>4. Pradhan Mantri Awas Yojana aims at Housing for All.<br>5. Ayushman Bharat (PM-JAY) provides health insurance coverage for secondary and tertiary care.<br>Which of the statements given above are correct?",
+    "match_table": null,
+    "options": [
+      "केवल 1, 2, 3 और 4 / Only 1, 2, 3 and 4",
+      "केवल 2, 3 और 5 / Only 2, 3 and 5",
+      "केवल 1, 4 और 5 / Only 1, 4 and 5",
+      "1, 2, 3, 4 और 5 सभी / All 1, 2, 3, 4 and 5"
+    ],
+    "ans": 3,
+    "exp": "सभी पाँचों कथन सही हैं।"
+  },
+  {
+    "subject": "Economics / अर्थशास्त्र",
+    "type": "Match the Following",
+    "q_hi": "सूची-I (मांग की कीमत लोच का मान) को सूची-II (लोच का प्रकार) से सुमेलित कीजिए:",
+    "q_en": "Match List-I (Price Elasticity Values) with List-II (Types of Elasticity):",
+    "match_table": [
+      [
+        "A. Ed = 0",
+        "1. पूर्णतया लोचदार / Perfectly Elastic"
+      ],
+      [
+        "B. Ed = ∞",
+        "2. पूर्णतया बेलोचदार / Perfectly Inelastic"
+      ],
+      [
+        "C. Ed = 1",
+        "3. बेलोचदार / Inelastic"
+      ],
+      [
+        "D. Ed < 1",
+        "4. इकाई लोचदार / Unitary Elastic"
+      ]
+    ],
+    "options": [
+      "A-1, B-2, C-3, D-4",
+      "A-2, B-4, C-1, D-3",
+      "A-3, B-1, C-4, D-2",
+      "A-2, B-1, C-4, D-3"
+    ],
+    "ans": 3,
+    "exp": "Ed=0 पूर्णतया बेलोचदार; Ed=∞ पूर्णतया लोचदार; Ed=1 इकाई लोचदार; Ed<1 बेलोचदार।"
+  },
+  {
+    "subject": "Economics / अर्थशास्त्र",
+    "type": "Match the Following",
+    "q_hi": "सूची-I (क्रांति / योजना) को सूची-II (संबंधित उत्पादन क्षेत्र) से सुमेलित कीजिए:",
+    "q_en": "Match List-I (Revolutions) with List-II (Production Sectors):",
+    "match_table": [
+      [
+        "A. नीली क्रांति / Blue Revolution",
+        "1. तिलहन उत्पादन / Oilseeds"
+      ],
+      [
+        "B. पीली क्रांति / Yellow Revolution",
+        "2. मत्स्य पालन / Fisheries"
+      ],
+      [
+        "C. सुनहरी क्रांति / Golden Revolution",
+        "3. उर्वरक उत्पादन / Fertilizers"
+      ],
+      [
+        "D. भूरी क्रांति / Grey Revolution",
+        "4. बागवानी व शहद / Horticulture & Honey"
+      ]
+    ],
+    "options": [
+      "A-3, B-1, C-4, D-2",
+      "A-2, B-4, C-1, D-3",
+      "A-2, B-1, C-4, D-3",
+      "A-1, B-2, C-3, D-4"
+    ],
+    "ans": 2,
+    "exp": "नीली — मत्स्य; पीली — तिलहन; सुनहरी — बागवानी/शहद; भूरी — उर्वरक।"
+  },
+  {
+    "subject": "Economics / अर्थशास्त्र",
+    "type": "One-Liner",
+    "q_hi": "'नरसिम्हम समिति' (1991 एवं 1998) का संबंध मुख्यतः किस क्षेत्र के सुधारों से था?",
+    "q_en": "The 'Narasimham Committee' (1991 & 1998) was primarily related to reforms in:",
+    "match_table": null,
+    "options": [
+      "बैंकिंग एवं वित्तीय क्षेत्र सुधार",
+      "कृषि मूल्य नीति",
+      "कर प्रशासन",
+      "रेलवे पुनर्गठन"
+    ],
+    "ans": 0,
+    "exp": "एम. नरसिम्हम समिति की सिफारिशों से बैंकिंग क्षेत्र सुधारों की नींव पड़ी।"
+  },
+  {
+    "subject": "Economics / अर्थशास्त्र",
+    "type": "One-Liner",
+    "q_hi": "'विश्व व्यापार संगठन' (WTO) की स्थापना किस वर्ष हुई थी (जिसने GATT का स्थान लिया)?",
+    "q_en": "In which year was the World Trade Organization (WTO) established?",
+    "match_table": null,
+    "options": [
+      "1948",
+      "1995 (1 जनवरी 1995)",
+      "1991",
+      "2001"
+    ],
+    "ans": 1,
+    "exp": "मराकेश समझौते के तहत 1 जनवरी 1995 को WTO बना।"
+  },
+  {
+    "subject": "Economics / अर्थशास्त्र",
+    "type": "One-Liner",
+    "q_hi": "भारत में 'वस्तु एवं सेवा कर' (GST) कब से लागू किया गया?",
+    "q_en": "When was Goods and Services Tax (GST) implemented in India?",
+    "match_table": null,
+    "options": [
+      "1 अप्रैल 2016",
+      "1 जुलाई 2017",
+      "8 नवंबर 2016",
+      "1 जनवरी 2018"
+    ],
+    "ans": 1,
+    "exp": "'एक राष्ट्र, एक कर' के तहत 1 जुलाई 2017 से GST लागू हुआ।"
+  },
+  {
+    "subject": "Economics / अर्थशास्त्र",
+    "type": "One-Liner",
+    "q_hi": "मांग की आड़ी लोच (Cross Elasticity of Demand) किन वस्तुओं के मामले में धनात्मक होती है?",
+    "q_en": "For which goods is Cross Elasticity of Demand positive?",
+    "match_table": null,
+    "options": [
+      "स्थानापन्न वस्तुएँ (Substitute Goods, जैसे चाय और कॉफी)",
+      "पूरक वस्तुएँ (जैसे कार और पेट्रोल)",
+      "असंबंधित वस्तुएँ",
+      "निकृष्ट वस्तुएँ"
+    ],
+    "ans": 0,
+    "exp": "कॉफी की कीमत बढ़ने पर चाय की मांग बढ़ती है, अतः स्थानापन्न वस्तुओं की आड़ी लोच धनात्मक होती है।"
+  },
+  {
+    "subject": "Economics / अर्थशास्त्र",
+    "type": "Statement-Based",
+    "q_hi": "भारत की पंचवर्षीय योजनाओं के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:<br>1. प्रथम पंचवर्षीय योजना (1951–56) हैरोड-डोमर मॉडल पर आधारित थी और इसमें कृषि व सिंचाई को प्राथमिकता दी गई।<br>2. द्वितीय पंचवर्षीय योजना (1956–61) महालनोबिस मॉडल पर आधारित थी जिसमें भारी उद्योगों पर बल दिया गया।<br>3. पाँचवीं पंचवर्षीय योजना में 'गरीबी उन्मूलन' और आत्मनिर्भरता को प्रमुख उद्देश्य बनाया गया।<br>4. 1966 से 1969 की अवधि को 'योजना अवकाश' (Plan Holiday) के रूप में जाना जाता है।<br>5. 12वीं पंचवर्षीय योजना (2012–17) भारत की अंतिम पंचवर्षीय योजना थी।<br>उपर्युक्त में से कौन-से कथन सही हैं?",
+    "q_en": "Consider Five-Year Plans of India:<br>1. First Plan (1951–56) was based on Harrod-Domar model prioritizing agriculture.<br>2. Second Plan (1956–61) followed Mahalanobis model focusing on heavy industries.<br>3. Fifth Plan emphasized poverty eradication and self-reliance.<br>4. 1966–69 is known as the 'Plan Holiday'.<br>5. 12th Plan (2012–17) was India's last Five-Year Plan.<br>Which of the statements given above are correct?",
+    "match_table": null,
+    "options": [
+      "केवल 1, 2, 3 और 4 / Only 1, 2, 3 and 4",
+      "केवल 2, 3 और 5 / Only 2, 3 and 5",
+      "केवल 1, 4 और 5 / Only 1, 4 and 5",
+      "1, 2, 3, 4 और 5 सभी / All 1, 2, 3, 4 and 5"
+    ],
+    "ans": 3,
+    "exp": "सभी पाँचों कथन सही हैं।"
+  },
+  {
+    "subject": "Economics / अर्थशास्त्र",
+    "type": "Statement-Based",
+    "q_hi": "उपभोक्ता व्यवहार के क्रमवाचक दृष्टिकोण (Ordinal Utility Approach) के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:<br>1. हिक्स और एलन ने वरीयता क्रम पर आधारित तटस्थता वक्र विश्लेषण विकसित किया।<br>2. तटस्थता वक्र बाएँ से दाएँ नीचे की ओर गिरता हुआ होता है।<br>3. सीमांत प्रतिस्थापन दर (MRS) घटती हुई होने के कारण तटस्थता वक्र मूल बिंदु की ओर उन्नतोदर (Convex) होता है।<br>4. उपभोक्ता संतुलन उस बिंदु पर होता है जहाँ बजट रेखा तटस्थता वक्र को स्पर्श करती है।<br>5. दो पूर्ण स्थानापन्न वस्तुओं के मामले में तटस्थता वक्र L-आकार (समकोण) का होता है।<br>उपर्युक्त में से कौन-से कथन सही हैं?",
+    "q_en": "Consider Ordinal Utility Approach:<br>1. Hicks and Allen developed Indifference Curve analysis based on preference ordering.<br>2. Indifference curves slope downwards from left to right.<br>3. Diminishing MRS makes indifference curves convex to the origin.<br>4. Consumer equilibrium occurs where budget line is tangent to indifference curve.<br>5. For two perfect substitutes, the indifference curve is L-shaped.<br>Which of the statements given above are correct?",
+    "match_table": null,
+    "options": [
+      "केवल 1, 2, 3 और 4 / Only 1, 2, 3 and 4",
+      "केवल 1, 3 और 5 / Only 1, 3 and 5",
+      "केवल 2, 4 और 5 / Only 2, 4 and 5",
+      "1, 2, 3, 4 और 5 सभी / All 1, 2, 3, 4 and 5"
+    ],
+    "ans": 0,
+    "exp": "पूर्ण पूरक वस्तुओं के मामले में तटस्थता वक्र L-आकार का होता है (पूर्ण स्थानापन्न में सीधी रेखा)।"
+  },
+  {
+    "subject": "Economics / अर्थशास्त्र",
+    "type": "Statement-Based",
+    "q_hi": "भारतीय रिज़र्व बैंक (RBI) के साख नियंत्रण उपकरणों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:<br>1. बैंक दर और रेपो दर में वृद्धि कर RBI साख विस्तार को नियंत्रित करता है।<br>2. खुले बाजार की क्रियाओं (OMO) के तहत सरकारी प्रतिभूतियों की बिक्री से बाजार की तरलता घटती है।<br>3. CRR और SLR में वृद्धि करने से वाणिज्यिक बैंकों की ऋण देने की क्षमता कम होती है।<br>4. 'नैतिक दबाव' और 'चयनित साख नियंत्रण' गुणात्मक (चयनात्मक) उपकरण हैं।<br>उपर्युक्त में से कौन-से कथन सही हैं?",
+    "q_en": "Consider RBI's credit control instruments:<br>1. Raising Bank Rate and Repo Rate curbs credit expansion.<br>2. Selling government securities under OMO absorbs market liquidity.<br>3. Hiking CRR and SLR reduces banks' lending capacity.<br>4. Moral Suasion and Selective Credit Control are qualitative instruments.<br>Which of the statements given above are correct?",
+    "match_table": null,
+    "options": [
+      "केवल 1, 2 और 3 / Only 1, 2 and 3",
+      "केवल 1 और 4 / Only 1 and 4",
+      "केवल 2, 3 और 4 / Only 2, 3 and 4",
+      "1, 2, 3 और 4 सभी / All 1, 2, 3 and 4"
+    ],
+    "ans": 3,
+    "exp": "सभी चारों कथन सही हैं।"
+  },
+  {
+    "subject": "Economics / अर्थशास्त्र",
+    "type": "One-Liner",
+    "q_hi": "'लोरेंज वक्र' (Lorenz Curve) का उपयोग मुख्यतः किसे मापने के लिए किया जाता है?",
+    "q_en": "The 'Lorenz Curve' is primarily used to measure:",
+    "match_table": null,
+    "options": [
+      "मुद्रास्फीति",
+      "आय एवं संपत्ति के वितरण की असमानता",
+      "जनसंख्या वृद्धि",
+      "व्यापार संतुलन"
+    ],
+    "ans": 1,
+    "exp": "लोरेंज वक्र समता रेखा (45° रेखा) से वास्तविक आय वितरण के विचलन को दर्शाता है।"
+  },
+  {
+    "subject": "Economics / अर्थशास्त्र",
+    "type": "One-Liner",
+    "q_hi": "'फिलिप्स वक्र' (Phillips Curve) किन दो समष्टि आर्थिक चरों के बीच अल्पकालीन व्युत्क्रम संबंध दर्शाता है?",
+    "q_en": "The 'Phillips Curve' depicts an inverse short-run relationship between which two variables?",
+    "match_table": null,
+    "options": [
+      "मुद्रास्फीति की दर और बेरोजगारी की दर",
+      "आय और उपभोग",
+      "ब्याज दर और निवेश",
+      "कर दर और कर राजस्व"
+    ],
+    "ans": 0,
+    "exp": "ए. डब्ल्यू. फिलिप्स ने बेरोजगारी दर और मौद्रिक मजदूरी/मुद्रास्फीति दर के बीच व्युत्क्रम संबंध दिखाया।"
+  }
+];
+
+let currentIdx = 0;
+let userAnswers = new Array(questions.length).fill(null);
+let statusArr = new Array(questions.length).fill('not_visited');
+let timeLeft = 90 * 60;
+let timerInterval;
+
+function startTest() {
+  const nameInput = document.getElementById('ja-candidate-name').value.trim();
+  if (!nameInput) {
+    alert("कृपया परीक्षा शुरू करने से पहले अपना नाम दर्ज करें!");
+    return;
+  }
+  document.getElementById('ja-start-screen').style.display = 'none';
+  document.getElementById('ja-quiz-screen').style.display = 'block';
+  document.getElementById('ja-timer-container').style.display = 'block';
+
+  buildPalette();
+  loadQuestion(0);
+  startTimer();
+}
+
+function startTimer() {
+  timerInterval = setInterval(() => {
+    timeLeft--;
+    let mins = Math.floor(timeLeft / 60);
+    let secs = timeLeft % 60;
+    document.getElementById('ja-timer').innerText =
+      `${mins < 10 ? '0' : ''}${mins}:${secs < 10 ? '0' : ''}${secs}`;
+
+    if (timeLeft <= 0) {
+      clearInterval(timerInterval);
+      alert("समय समाप्त! आपका टेस्ट स्वतः सबमिट हो रहा है।");
+      submitTest();
+    }
+  }, 1000);
+}
+
+function jumpSection(idx) {
+  loadQuestion(idx);
+}
+
+function updateSectionTabs(idx) {
+  for (let t = 0; t < 4; t++) {
+    document.getElementById(`tab-${t}`).classList.remove('active');
+  }
+  const activeTab = Math.floor(idx / 45);
+  document.getElementById(`tab-${activeTab}`).classList.add('active');
+}
+
+function buildPalette() {
+  const pal = document.getElementById('ja-palette');
+  pal.innerHTML = '';
+  questions.forEach((_, i) => {
+    const btn = document.createElement('button');
+    btn.className = 'ja-p-btn';
+    btn.id = `p-btn-${i}`;
+    btn.innerText = i + 1;
+    btn.onclick = () => loadQuestion(i);
+    pal.appendChild(btn);
+  });
+}
+
+function updatePaletteUI() {
+  questions.forEach((_, i) => {
+    const btn = document.getElementById(`p-btn-${i}`);
+    btn.className = 'ja-p-btn';
+    if (i === currentIdx) btn.classList.add('current');
+    if (statusArr[i] === 'answered') btn.classList.add('answered');
+    else if (statusArr[i] === 'marked') btn.classList.add('marked');
+    else if (statusArr[i] === 'visited') btn.classList.add('visited');
+  });
+}
+
+function renderMatchTableHTML(tblRows) {
+  if (!tblRows || !tblRows.length) return '';
+  let rowsHtml = tblRows.map(r => `<tr><td><strong>${r[0]}</strong></td><td>${r[1]}</td></tr>`).join('');
+  return `
+    <table class="ja-match-table">
+      <thead>
+        <tr>
+          <th>सूची-I / List-I</th>
+          <th>सूची-II / List-II</th>
+        </tr>
+      </thead>
+      <tbody>${rowsHtml}</tbody>
+    </table>
+  `;
+}
+
+function loadQuestion(idx) {
+  currentIdx = idx;
+  if (statusArr[idx] === 'not_visited') {
+    statusArr[idx] = 'visited';
+  }
+
+  updateSectionTabs(idx);
+  const q = questions[idx];
+  document.getElementById('ja-q-subject').innerText = q.subject;
+  document.getElementById('ja-q-type').innerText = q.type;
+  document.getElementById('ja-q-number').innerText = `Question ${idx + 1} of ${questions.length}`;
+  document.getElementById('ja-q-text').innerHTML = `${q.q_hi} <span class="ja-q-en">${q.q_en}</span>`;
+  document.getElementById('ja-match-table-box').innerHTML = renderMatchTableHTML(q.match_table);
+
+  const optBox = document.getElementById('ja-options-box');
+  optBox.innerHTML = '';
+  const labels = ['A', 'B', 'C', 'D'];
+
+  q.options.forEach((opt, oIdx) => {
+    const div = document.createElement('div');
+    div.className = 'ja-opt' + (userAnswers[idx] === oIdx ? ' selected' : '');
+    div.onclick = () => selectOption(oIdx);
+    div.innerHTML = `<span class="ja-opt-circle">${labels[oIdx]}</span><span>${opt}</span>`;
+    optBox.appendChild(div);
+  });
+
+  updatePaletteUI();
+}
+
+function selectOption(oIdx) {
+  userAnswers[currentIdx] = oIdx;
+  statusArr[currentIdx] = 'answered';
+  loadQuestion(currentIdx);
+}
+
+function clearResponse() {
+  userAnswers[currentIdx] = null;
+  statusArr[currentIdx] = 'visited';
+  loadQuestion(currentIdx);
+}
+
+function markForReview() {
+  statusArr[currentIdx] = 'marked';
+  if (currentIdx < questions.length - 1) loadQuestion(currentIdx + 1);
+  else updatePaletteUI();
+}
+
+function nextQuestion() {
+  if (currentIdx < questions.length - 1) {
+    loadQuestion(currentIdx + 1);
+  }
+}
+
+function prevQuestion() {
+  if (currentIdx > 0) {
+    loadQuestion(currentIdx - 1);
+  }
+}
+
+function confirmSubmit() {
+  const answeredCount = userAnswers.filter(a => a !== null).length;
+  if (confirm(`आपने ${questions.length} में से ${answeredCount} प्रश्नों के उत्तर दिए हैं। क्या आप वाकई टेस्ट सबमिट करना चाहते हैं?`)) {
+    submitTest();
+  }
+}
+
+function submitTest() {
+  clearInterval(timerInterval);
+  document.getElementById('ja-quiz-screen').style.display = 'none';
+  document.getElementById('ja-timer-container').style.display = 'none';
+  document.getElementById('ja-result-screen').style.display = 'block';
+
+  const candName = document.getElementById('ja-candidate-name').value.trim();
+  document.getElementById('ja-res-candidate').innerText = `Candidate: ${candName} | Date: ${new Date().toLocaleDateString('hi-IN')}`;
+
+  let correct = 0, wrong = 0, unattempted = 0;
+  questions.forEach((q, idx) => {
+    const uAns = userAnswers[idx];
+    if (uAns === null) unattempted++;
+    else if (uAns === q.ans) correct++;
+    else wrong++;
+  });
+
+  const totalScore = (correct * 3) - (wrong * 1);
+  const attempted = correct + wrong;
+  const accuracy = attempted > 0 ? Math.round((correct / attempted) * 100) : 0;
+
+  document.getElementById('res-score').innerText = `${totalScore} / ${questions.length * 3}`;
+  document.getElementById('res-correct').innerText = correct;
+  document.getElementById('res-wrong').innerText = wrong;
+  document.getElementById('res-unattempted').innerText = unattempted;
+  document.getElementById('res-accuracy').innerText = `${accuracy}%`;
+
+  filterSolutions('all');
+}
+
+function filterSolutions(mode) {
+  const solList = document.getElementById('ja-solutions-list');
+  solList.innerHTML = '';
+  const labels = ['A', 'B', 'C', 'D'];
+
+  questions.forEach((q, idx) => {
+    const uAns = userAnswers[idx];
+    const isCorrect = (uAns !== null && uAns === q.ans);
+    const isWrong = (uAns !== null && uAns !== q.ans);
+
+    if (mode === 'correct' && !isCorrect) return;
+    if (mode === 'wrong' && !isWrong) return;
+
+    let statusBadge = '';
+    if (uAns === null) statusBadge = `<span style="color:#64748b; font-weight:700;">⚪ Unattempted (0)</span>`;
+    else if (isCorrect) statusBadge = `<span style="color:var(--success); font-weight:700;">✅ Correct (+3)</span>`;
+    else statusBadge = `<span style="color:var(--danger); font-weight:700;">❌ Incorrect (-1)</span>`;
+
+    const item = document.createElement('div');
+    item.className = 'ja-review-item';
+    item.innerHTML = `
+      <div style="display:flex; justify-content:space-between; margin-bottom:8px; font-size:0.85rem;">
+        <span style="font-weight:700; color:var(--primary);">Q.${idx + 1} [${q.subject} • ${q.type}]</span>
+        ${statusBadge}
+      </div>
+      <div style="font-weight:600; margin-bottom:10px;">${q.q_hi}<br><span style="color:#475569; font-size:0.92rem;">${q.q_en}</span></div>
+      ${renderMatchTableHTML(q.match_table)}
+      <div style="font-size:0.9rem; margin-bottom:6px;">
+        <strong>आपका उत्तर (Your Answer):</strong> ${uAns !== null ? labels[uAns] + '. ' + q.options[uAns] : 'Not Answered'}
+      </div>
+      <div style="font-size:0.9rem; color:var(--success);">
+        <strong>सही उत्तर (Correct Answer):</strong> ${labels[q.ans]}. ${q.options[q.ans]}
+      </div>
+      <div class="ja-exp-box"><strong>व्याख्या (Explanation):</strong> ${q.exp}</div>
+    `;
+    solList.appendChild(item);
+  });
+}
+</script>
+</body>
+</html>
